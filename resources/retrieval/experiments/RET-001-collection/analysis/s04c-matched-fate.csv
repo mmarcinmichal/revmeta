@@ -1,0 +1,63 @@
+fate,facet,term,document_id,series_A_state,series_B_state
+rejected in at least one series,claimsContributionType,revmeta:claimsContributionType.ArgumentativeContribution,4,positive,rejected
+rejected in at least one series,claimsContributionType,revmeta:claimsContributionType.BenchmarkContribution,76,non_positive,rejected
+rejected in at least one series,claimsContributionType,revmeta:claimsContributionType.ConceptualContribution,4,positive,rejected
+rejected in at least one series,claimsContributionType,revmeta:claimsContributionType.FrameworkContribution,42,positive,rejected
+rejected in at least one series,claimsContributionType,revmeta:claimsContributionType.ResourceContribution,6,positive,rejected
+rejected in at least one series,claimsContributionType,revmeta:claimsContributionType.TaxonomyContribution,10,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Algorithm,60,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Benchmark,60,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.BibliographicMetadata,57,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.ComputationalModel,60,rejected,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Concept,42,rejected,non_positive
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Dataset,60,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.EffectEstimate,36,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Indicator,47,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.InterventionOrProgramme,62,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.MeasurementInstrument,37,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Mechanism,43,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Practice,71,rejected,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Repository,84,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.ResearchTradition,4,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.SoftwareTool,64,rejected,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Standard,80,rejected,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Study,72,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Taxonomy,83,positive,rejected
+rejected in at least one series,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Theory,4,positive,rejected
+rejected in at least one series,hasCorpusComposition,revmeta:hasCorpusComposition.AcademicLiteratureCorpus,45,positive,rejected
+rejected in at least one series,hasEvidenceSourceRole,revmeta:hasEvidenceSourceRole.PracticeBasedSource,14,positive,rejected
+rejected in at least one series,hasPublicationFunction,revmeta:hasPublicationFunction.CriticalSynthesisFunction,37,positive,rejected
+rejected in at least one series,hasPublicationFunction,revmeta:hasPublicationFunction.PerspectiveFunction,4,non_positive,rejected
+rejected in at least one series,hasPublicationFunction,revmeta:hasPublicationFunction.ProtocolFunction,67,positive,rejected
+rejected in at least one series,hasPublicationFunction,revmeta:hasPublicationFunction.StateOfTheArtFunction,2,positive,rejected
+rejected in at least one series,hasReviewDesign,revmeta:hasReviewDesign.MetaNarrativeReviewDesign,4,positive,rejected
+rejected in at least one series,hasReviewDesign,revmeta:hasReviewDesign.UmbrellaReviewDesign,5,rejected,positive
+rejected in at least one series,hasSourceDocumentType,revmeta:hasSourceDocumentType.Documentation,76,positive,rejected
+rejected in at least one series,hasSourceDocumentType,revmeta:hasSourceDocumentType.JournalArticle,8,rejected,rejected
+rejected in at least one series,producesOutputArtifact,revmeta:producesOutputArtifact.BenchmarkArtifact,76,non_positive,rejected
+rejected in at least one series,producesOutputArtifact,revmeta:producesOutputArtifact.ConceptualModelArtifact,43,rejected,rejected
+rejected in at least one series,producesOutputArtifact,revmeta:producesOutputArtifact.DesignArtifact,42,rejected,non_positive
+rejected in at least one series,producesOutputArtifact,revmeta:producesOutputArtifact.EvidenceMap,6,rejected,rejected
+rejected in at least one series,producesOutputArtifact,revmeta:producesOutputArtifact.FrameworkArtifact,42,rejected,positive
+rejected in at least one series,producesOutputArtifact,revmeta:producesOutputArtifact.ResearchAgenda,58,rejected,positive
+rejected in at least one series,producesOutputArtifact,revmeta:producesOutputArtifact.ResearchResource,57,rejected,non_positive
+rejected in at least one series,producesOutputArtifact,revmeta:producesOutputArtifact.TaxonomyArtifact,10,rejected,positive
+rejected in at least one series,usesSynthesisMethod,revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis,57,positive,rejected
+rejected in at least one series,usesSynthesisMethod,revmeta:usesSynthesisMethod.FrameworkSynthesis,41,positive,rejected
+rejected in at least one series,usesSynthesisMethod,revmeta:usesSynthesisMethod.MetaAnalysis,72,rejected,positive
+rejected in at least one series,usesSynthesisMethod,revmeta:usesSynthesisMethod.MetaNarrativeSynthesis,4,rejected,positive
+rejected in at least one series,usesSynthesisMethod,revmeta:usesSynthesisMethod.NarrativeSynthesis,47,rejected,positive
+rejected in at least one series,usesSynthesisMethod,revmeta:usesSynthesisMethod.QualitativeContentAnalysis,14,rejected,rejected
+rejected in at least one series,usesSynthesisMethod,revmeta:usesSynthesisMethod.QualitativeMetaSynthesis,85,rejected,positive
+rejected in at least one series,usesSynthesisMethod,revmeta:usesSynthesisMethod.RealistSynthesis,77,rejected,positive
+rejected in at least one series,usesSynthesisMethod,revmeta:usesSynthesisMethod.ThematicSynthesis,42,rejected,positive
+discordant,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.Architecture,57,non_positive,positive
+discordant,hasExecutionMode,revmeta:hasExecutionMode.RapidExecutionMode,1,non_positive,positive
+discordant,hasSourceDocumentType,revmeta:hasSourceDocumentType.Thesis,53,non_positive,positive
+discordant,usesSynthesisMethod,revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis,57,non_positive,positive
+both non-positive,claimsContributionType,revmeta:claimsContributionType.DesignArtifactContribution,42,non_positive,non_positive
+both non-positive,hasAnalyticalObjectType,revmeta:hasAnalyticalObjectType.ExistingSurvey,41,non_positive,non_positive
+both non-positive,hasEvidenceSourceRole,revmeta:hasEvidenceSourceRole.ExistingSurvey,4,non_positive,non_positive
+both non-positive,hasPublicationFunction,revmeta:hasPublicationFunction.PositionFunction,43,non_positive,non_positive
+unresolved,hasSourceDocumentType,revmeta:hasSourceDocumentType.BookOrChapter,4,positive,unresolved
+positive (no consensus non-candidate),claimsContributionType,revmeta:claimsContributionType.ResearchAgendaContribution,49,positive,positive

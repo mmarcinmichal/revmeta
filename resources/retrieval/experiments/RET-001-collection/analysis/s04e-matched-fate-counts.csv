@@ -1,0 +1,6 @@
+fate,label,concepts,share
+rejected in at least one series,Rejected by the structural validator in at least one series,52,0.83870967741935487
+discordant,The two series disagree,4,0.064516129032258063
+both non-positive,Both series: concept does not apply,4,0.064516129032258063
+unresolved,Unresolved in at least one series,1,0.016129032258064516
+positive (no consensus non-candidate),"Agreed positive, but no consensus non-candidate",1,0.016129032258064516

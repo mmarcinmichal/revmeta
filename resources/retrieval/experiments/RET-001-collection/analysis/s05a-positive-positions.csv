@@ -1,0 +1,106 @@
+facet,term,model,q1,q2,q3,stable
+Contribution type,revmeta:claimsContributionType.MethodologicalContribution,M1,2,2,2,True
+Contribution type,revmeta:claimsContributionType.MethodologicalContribution,M2,2,1,1,False
+Contribution type,revmeta:claimsContributionType.MethodologicalContribution,M3,1,2,1,False
+Analytical object type,revmeta:hasAnalyticalObjectType.ExistingReview,M1,2,2,1,False
+Analytical object type,revmeta:hasAnalyticalObjectType.ExistingReview,M2,2,1,1,False
+Analytical object type,revmeta:hasAnalyticalObjectType.ExistingReview,M3,1,1,1,True
+Analytical object type,revmeta:hasAnalyticalObjectType.Finding,M1,1,1,1,True
+Analytical object type,revmeta:hasAnalyticalObjectType.Finding,M2,2,1,2,False
+Analytical object type,revmeta:hasAnalyticalObjectType.Finding,M3,2,2,2,True
+Analytical object type,revmeta:hasAnalyticalObjectType.Framework,M1,1,2,1,False
+Analytical object type,revmeta:hasAnalyticalObjectType.Framework,M2,1,1,1,True
+Analytical object type,revmeta:hasAnalyticalObjectType.Framework,M3,1,1,1,True
+Analytical object type,revmeta:hasAnalyticalObjectType.ResearchMethod,M1,1,1,1,True
+Analytical object type,revmeta:hasAnalyticalObjectType.ResearchMethod,M2,1,2,1,False
+Analytical object type,revmeta:hasAnalyticalObjectType.ResearchMethod,M3,1,1,1,True
+Corpus composition,revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus,M1,2,2,1,False
+Corpus composition,revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus,M2,2,2,2,True
+Corpus composition,revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus,M3,2,2,2,True
+Corpus composition,revmeta:hasCorpusComposition.GreyLiteratureCorpus,M1,1,1,1,True
+Corpus composition,revmeta:hasCorpusComposition.GreyLiteratureCorpus,M2,1,2,2,False
+Corpus composition,revmeta:hasCorpusComposition.GreyLiteratureCorpus,M3,2,2,2,True
+Evidence source role,revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource,M1,1,2,1,False
+Evidence source role,revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource,M2,1,1,1,True
+Evidence source role,revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource,M3,1,1,1,True
+Evidence source role,revmeta:hasEvidenceSourceRole.PrimaryStudyReport,M1,3,3,1,False
+Evidence source role,revmeta:hasEvidenceSourceRole.PrimaryStudyReport,M2,3,3,2,False
+Evidence source role,revmeta:hasEvidenceSourceRole.PrimaryStudyReport,M3,3,3,2,False
+Evidence source role,revmeta:hasEvidenceSourceRole.SecondaryStudyReport,M1,3,2,2,False
+Evidence source role,revmeta:hasEvidenceSourceRole.SecondaryStudyReport,M2,3,1,1,False
+Evidence source role,revmeta:hasEvidenceSourceRole.SecondaryStudyReport,M3,1,2,1,False
+Publication function,revmeta:hasPublicationFunction.AgendaSettingFunction,M1,1,2,1,False
+Publication function,revmeta:hasPublicationFunction.AgendaSettingFunction,M2,1,1,1,True
+Publication function,revmeta:hasPublicationFunction.AgendaSettingFunction,M3,1,1,1,True
+Publication function,revmeta:hasPublicationFunction.SurveyFunction,M1,1,1,1,True
+Publication function,revmeta:hasPublicationFunction.SurveyFunction,M2,2,2,2,True
+Publication function,revmeta:hasPublicationFunction.SurveyFunction,M3,2,2,2,True
+Publication function,revmeta:hasPublicationFunction.TutorialFunction,M1,3,2,2,False
+Publication function,revmeta:hasPublicationFunction.TutorialFunction,M2,3,3,3,True
+Publication function,revmeta:hasPublicationFunction.TutorialFunction,M3,3,3,3,True
+Publication function,revmeta:hasPublicationFunction.VisionFunction,M1,1,1,1,True
+Publication function,revmeta:hasPublicationFunction.VisionFunction,M2,3,3,2,False
+Publication function,revmeta:hasPublicationFunction.VisionFunction,M3,1,3,1,False
+Registration status,revmeta:hasRegistrationStatus.ExplicitlyNotRegistered,M1,2,1,1,False
+Registration status,revmeta:hasRegistrationStatus.ExplicitlyNotRegistered,M2,1,1,1,True
+Registration status,revmeta:hasRegistrationStatus.ExplicitlyNotRegistered,M3,1,1,1,True
+Registration status,revmeta:hasRegistrationStatus.Registered,M1,2,3,2,False
+Registration status,revmeta:hasRegistrationStatus.Registered,M2,3,3,3,True
+Registration status,revmeta:hasRegistrationStatus.Registered,M3,2,3,3,False
+Review design,revmeta:hasReviewDesign.IntegrativeReviewDesign,M1,2,2,2,True
+Review design,revmeta:hasReviewDesign.IntegrativeReviewDesign,M2,1,1,1,True
+Review design,revmeta:hasReviewDesign.IntegrativeReviewDesign,M3,1,1,1,True
+Review design,revmeta:hasReviewDesign.NarrativeReviewDesign,M1,2,1,1,False
+Review design,revmeta:hasReviewDesign.NarrativeReviewDesign,M2,1,1,1,True
+Review design,revmeta:hasReviewDesign.NarrativeReviewDesign,M3,1,1,1,True
+Review design,revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign,M1,2,3,3,False
+Review design,revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign,M2,1,1,1,True
+Review design,revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign,M3,1,1,2,False
+Review design,revmeta:hasReviewDesign.RealistReviewDesign,M1,1,1,1,True
+Review design,revmeta:hasReviewDesign.RealistReviewDesign,M2,1,1,1,True
+Review design,revmeta:hasReviewDesign.RealistReviewDesign,M3,1,1,1,True
+Review design,revmeta:hasReviewDesign.ScopingReviewDesign,M1,2,3,2,False
+Review design,revmeta:hasReviewDesign.ScopingReviewDesign,M2,1,1,1,True
+Review design,revmeta:hasReviewDesign.ScopingReviewDesign,M3,2,1,1,False
+Review design,revmeta:hasReviewDesign.SystematicMappingDesign,M1,1,1,1,True
+Review design,revmeta:hasReviewDesign.SystematicMappingDesign,M2,1,1,1,True
+Review design,revmeta:hasReviewDesign.SystematicMappingDesign,M3,1,1,1,True
+Review design,revmeta:hasReviewDesign.SystematicReviewDesign,M1,1,1,1,True
+Review design,revmeta:hasReviewDesign.SystematicReviewDesign,M2,2,2,2,True
+Review design,revmeta:hasReviewDesign.SystematicReviewDesign,M3,2,1,1,False
+Review design,revmeta:hasReviewDesign.SystematizedReviewDesign,M1,1,2,1,False
+Review design,revmeta:hasReviewDesign.SystematizedReviewDesign,M2,3,3,3,True
+Review design,revmeta:hasReviewDesign.SystematizedReviewDesign,M3,2,2,2,True
+Source document type,revmeta:hasSourceDocumentType.BlogPost,M1,1,2,1,False
+Source document type,revmeta:hasSourceDocumentType.BlogPost,M2,1,2,1,False
+Source document type,revmeta:hasSourceDocumentType.BlogPost,M3,3,3,3,True
+Source document type,revmeta:hasSourceDocumentType.ConferencePaper,M1,1,1,1,True
+Source document type,revmeta:hasSourceDocumentType.ConferencePaper,M2,1,1,1,True
+Source document type,revmeta:hasSourceDocumentType.ConferencePaper,M3,1,1,2,False
+Source document type,revmeta:hasSourceDocumentType.EditorialCommentary,M1,2,1,2,False
+Source document type,revmeta:hasSourceDocumentType.EditorialCommentary,M2,2,2,2,True
+Source document type,revmeta:hasSourceDocumentType.EditorialCommentary,M3,2,2,1,False
+Source document type,revmeta:hasSourceDocumentType.Guideline,M1,3,1,1,False
+Source document type,revmeta:hasSourceDocumentType.Guideline,M2,1,1,1,True
+Source document type,revmeta:hasSourceDocumentType.Guideline,M3,3,2,2,False
+Source document type,revmeta:hasSourceDocumentType.Preprint,M1,2,1,1,False
+Source document type,revmeta:hasSourceDocumentType.Preprint,M2,3,3,2,False
+Source document type,revmeta:hasSourceDocumentType.Preprint,M3,2,3,3,False
+Source document type,revmeta:hasSourceDocumentType.ProgrammeManual,M1,1,2,1,False
+Source document type,revmeta:hasSourceDocumentType.ProgrammeManual,M2,2,2,2,True
+Source document type,revmeta:hasSourceDocumentType.ProgrammeManual,M3,1,1,1,True
+Source document type,revmeta:hasSourceDocumentType.Standard,M1,1,2,1,False
+Source document type,revmeta:hasSourceDocumentType.Standard,M2,1,1,1,True
+Source document type,revmeta:hasSourceDocumentType.Standard,M3,1,1,1,True
+Source document type,revmeta:hasSourceDocumentType.TechnicalReport,M1,3,3,2,False
+Source document type,revmeta:hasSourceDocumentType.TechnicalReport,M2,3,3,3,True
+Source document type,revmeta:hasSourceDocumentType.TechnicalReport,M3,3,2,2,False
+Source document type,revmeta:hasSourceDocumentType.WhitePaper,M1,1,1,1,True
+Source document type,revmeta:hasSourceDocumentType.WhitePaper,M2,1,1,1,True
+Source document type,revmeta:hasSourceDocumentType.WhitePaper,M3,1,1,1,True
+Update mode,revmeta:hasUpdateMode.LivingUpdateMode,M1,1,1,3,False
+Update mode,revmeta:hasUpdateMode.LivingUpdateMode,M2,2,3,2,False
+Update mode,revmeta:hasUpdateMode.LivingUpdateMode,M3,2,1,2,False
+Synthesis method,revmeta:usesSynthesisMethod.MixedMethodsSynthesis,M1,2,1,3,False
+Synthesis method,revmeta:usesSynthesisMethod.MixedMethodsSynthesis,M2,1,1,2,False
+Synthesis method,revmeta:usesSynthesisMethod.MixedMethodsSynthesis,M3,2,1,3,False

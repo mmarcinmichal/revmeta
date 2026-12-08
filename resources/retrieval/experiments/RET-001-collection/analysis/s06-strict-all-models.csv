@@ -1,0 +1,4 @@
+facet,term
+Review design,revmeta:hasReviewDesign.RealistReviewDesign
+Review design,revmeta:hasReviewDesign.SystematicMappingDesign
+Source document type,revmeta:hasSourceDocumentType.WhitePaper

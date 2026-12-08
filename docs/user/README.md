@@ -4,7 +4,7 @@ RevMeta (*Review Metadata*) is a controlled vocabulary for describing methodolog
 
 This single guide is the user-facing entry point. It covers rebuilding the artifacts, interpreting the vocabulary and coding rules, reading SSSOM mappings, and checking provenance. The three diagrams below are illustrations of the resource and coding workflow, not empirical results.
 
-**Resource identity:** `VERSION=1.0.0` identifies the reproducible resource version. The author licenses RevMeta project-owned sources, generator and figures under Apache-2.0. Publication status is determined by a specific tagged **public GitHub Release**, not by the build manifest. The registered namespace [`https://w3id.org/revmeta/`](https://w3id.org/revmeta/) passed representative live HTTP 303/200/MIME checks on 2026-11-16; this does not claim independent scientific validation, a final tagged GitHub Release, DOI registration or a publication-profile exporter.
+**Resource identity:** `VERSION=1.0.0` identifies the reproducible resource version. The author licenses RevMeta project-owned sources, generator and figures under Apache-2.0. Publication status is determined by a specific tagged **public GitHub Release**, not by the build manifest. Verify the actual `https://w3id.org/revmeta/` registration and redirects before relying on persistent URI resolution; this guide does not claim independent scientific validation, DOI registration or a publication-profile exporter.
 
 ![RevMeta sources, deterministic build and eight resulting artifacts](assets/revmeta-artifacts.svg)
 
@@ -26,31 +26,31 @@ This single guide is the user-facing entry point. It covers rebuilding the artif
 
 These commands rebuild the current resource. Running them does not publish or license the result.
 
-Requirements: Python 3.12, Python dependencies declared in `pyproject.toml`, and the three authoritative source files in `resources/inputs/vocabulary/`.
+Requirements: Python 3.12, Python dependencies declared in `pyproject.toml`, and the three authoritative source files in `resources/vocabulary/inputs/`.
 
 From the repository root:
 
 ```bash
 python -m pip install -e ".[validation]"
-PYTHONPATH=src python -m unittest discover -s tests/build -v
+PYTHONPATH=src python -m unittest discover -s tests/vocabulary/build -v
 python -m revmeta build --require-complete
-python -m pyshacl -s src/revmeta/build/shapes/vocabulary.shacl.ttl -df turtle -sf turtle resources/outputs/vocabulary/vocabulary.ttl
-sssom validate resources/outputs/vocabulary/mappings.sssom.tsv
+python -m pyshacl -s src/revmeta/vocabulary/shapes/vocabulary.shacl.ttl -df turtle -sf turtle resources/vocabulary/outputs/vocabulary.ttl
+sssom validate resources/vocabulary/outputs/mappings.sssom.tsv
 ```
 
 Outputs:
-- `resources/outputs/vocabulary/index.html`: static, source-backed HTML documentation with valid facet and concept anchors.
-- `resources/outputs/vocabulary/vocabulary.ttl`: SKOS graph enriched with all 691 Codebook coding items, 14 defined facet collections, source fingerprints and resource version (see [machine-readable Codebook contract](#machine-readable-codebook)).
-- `resources/outputs/vocabulary/vocabulary.jsonld`: RDF-isomorphic alternate serialization including every source-derived Codebook item.
-- `resources/outputs/vocabulary/decision-states.ttl`: seven epistemic coding states in a separate SKOS scheme, not part of the 102 methodological terms. See the [decision-state coding guide](#seven-coding-decision-states) for definitions and evidence requirements.
-- `resources/outputs/vocabulary/mappings.sssom.tsv`: full 141 source mapping records, including 34 unmatched sentinels.
-- `resources/outputs/vocabulary/mappings.sssom.ttl`: 141 metadata-bearing SSSOM/RDF mapping records, including 34 unmatched records, without direct SKOS triples.
-- `resources/outputs/vocabulary/alignments.ttl`: 107 concrete RDF/SKOS mapping statements only.
-- `resources/outputs/vocabulary/manifest.json`: input/output SHA-256 hashes and completeness flag.
+- `resources/vocabulary/outputs/index.html`: static, source-backed HTML documentation with valid facet and concept anchors.
+- `resources/vocabulary/outputs/vocabulary.ttl`: SKOS graph enriched with all 691 Codebook coding items, 14 defined facet collections, source fingerprints and resource version (see [machine-readable Codebook contract](#machine-readable-codebook)).
+- `resources/vocabulary/outputs/vocabulary.jsonld`: RDF-isomorphic alternate serialization including every source-derived Codebook item.
+- `resources/vocabulary/outputs/decision-states.ttl`: seven epistemic coding states in a separate SKOS scheme, not part of the 102 methodological terms. See the [decision-state coding guide](#seven-coding-decision-states) for definitions and evidence requirements.
+- `resources/vocabulary/outputs/mappings.sssom.tsv`: full 141 source mapping records, including 34 unmatched sentinels.
+- `resources/vocabulary/outputs/mappings.sssom.ttl`: 141 metadata-bearing SSSOM/RDF mapping records, including 34 unmatched records, without direct SKOS triples.
+- `resources/vocabulary/outputs/alignments.ttl`: 107 concrete RDF/SKOS mapping statements only.
+- `resources/vocabulary/outputs/manifest.json`: input/output SHA-256 hashes and completeness flag.
 
 The canonical Codebook is required even for development RDF builds; generation fails closed if it is missing or cannot be parsed. Builds without a mappings workbook may be incomplete and are **not release-ready**. Generated artifacts are never hand edited.
 
-The canonical IRI prefix is the registered [`https://w3id.org/revmeta/`](https://w3id.org/revmeta/) namespace. W3ID resolves vocabulary IRIs to the published HTML/Turtle/JSON-LD representations; representative live 303/200 and MIME checks passed on 2026-11-16. The version number alone is not a DOI or independent quality certification.
+The canonical IRI prefix is `https://w3id.org/revmeta/`; it only becomes an operational persistent identifier after registration and verification of live redirects. The version number alone is not a DOI or independent quality certification.
 
 See [provenance, version and license status](#provenance-licensing-and-release-status) and the [mapping interpretation policy](#mapping-and-interpretation-policy). An offline **candidate** may be staged with `revmeta release stage --output /absolute/path/outside/repo`; this is not a publication action. A verified public GitHub Release/tag establishes publication status; W3ID resolution must be checked independently.
 
@@ -59,8 +59,8 @@ See [provenance, version and license status](#provenance-licensing-and-release-s
 ## Machine-readable Codebook
 
 The full, frozen term-specific Codebook is exported into the **same RDF
-graph** as the methodological vocabulary: `resources/outputs/vocabulary/vocabulary.ttl`
-and `resources/outputs/vocabulary/vocabulary.jsonld`. Both serializations are
+graph** as the methodological vocabulary: `resources/vocabulary/outputs/vocabulary.ttl`
+and `resources/vocabulary/outputs/vocabulary.jsonld`. Both serializations are
 RDF-isomorphic. This is a data/documentation representation, **not**
 a publication-level reasoning ontology or a new scientific source revision.
 
@@ -122,7 +122,7 @@ not in current published-resource metadata.
 
 ### Validation, compatibility and release status
 
-`src/revmeta/build/codebook.py` fails closed on
+`src/revmeta/vocabulary/codebook.py` fails closed on
 unexpected content, duplicate fields/sections, missing facets/terms or
 changes to the five approved item counts. It compares each source term's
 identifier, label, definition and depth with the canonical registry.
@@ -132,11 +132,10 @@ order, roles, facet coverage and source SHA-256. SHACL validates minimum
 cardinalities and typed data. The generated HTML renders these instructions
 directly from the RDF, not from a separate hardcoded copy.
 
-The IRI prefix has an accepted `w3id.org` registration and verified
-representative live redirects (2026-11-16). These machine-readable **build
-outputs** and identifier registration do not themselves constitute a final
-tagged GitHub Release, DOI, or independently verified publication-profile
-judgment; Apache-2.0 is separately declared in LICENSE.
+The IRI prefix requires an accepted `w3id.org` registration for live
+resolution. These machine-readable **build outputs** do not themselves
+constitute a public release, DOI, or independently verified
+publication-profile judgment; Apache-2.0 is separately declared in LICENSE.
 
 For coding-status definitions, see [decision states](#seven-coding-decision-states).
 
@@ -149,7 +148,7 @@ terms in the RevMeta vocabulary. It is distinct from the model of review
 publications, document profiles, and the 102 methodological terms themselves.
 These are seven coding statuses, not additional RevMeta methodological terms.
 
-The generated machine-readable version is `resources/outputs/vocabulary/decision-states.ttl`. Each
+The generated machine-readable version is `resources/vocabulary/outputs/decision-states.ttl`. Each
 status has a `skos:definition` (meaning) and `skos:scopeNote` (required
 evidence). The English wording below is normative for this auxiliary scheme.
 
@@ -179,7 +178,7 @@ schema or modify existing profiles.
 
 **Authority:** definitions and evidence requirements accepted by the
 resource author in the 2026-11-08 discussion, SEM-0006 / D009. The
-frozen files in `resources/inputs/vocabulary/` remain unchanged.
+frozen files in `resources/vocabulary/inputs/` remain unchanged.
 
 ---
 
@@ -204,9 +203,9 @@ RevMeta has three manually curated authoritative inputs: a 102-term registry, a 
 
 ### What the SSSOM export states
 
-- `resources/outputs/vocabulary/mappings.sssom.tsv` preserves **all 141** reviewed workbook rows, of which 107 reference concrete external targets and 34 use `sssom:NoTermFound`. Two workbook-only control fields (`row_id`, `target_check`) remain in the XLSX rather than being promoted to SSSOM columns.
-- `resources/outputs/vocabulary/mappings.sssom.ttl` is an alternative complete RDF serialization of 141 SSSOM annotated mapping records, including 34 unmatched targets, without direct SKOS assertions.
-- `resources/outputs/vocabulary/alignments.ttl` is the lossier RDF projection of the **107 concrete SKOS mapping triples only**. The same rows may carry richer review/provenance comments in the TSV.
+- `resources/vocabulary/outputs/mappings.sssom.tsv` preserves **all 141** reviewed workbook rows, of which 107 reference concrete external targets and 34 use `sssom:NoTermFound`. Two workbook-only control fields (`row_id`, `target_check`) remain in the XLSX rather than being promoted to SSSOM columns.
+- `resources/vocabulary/outputs/mappings.sssom.ttl` is an alternative complete RDF serialization of 141 SSSOM annotated mapping records, including 34 unmatched targets, without direct SKOS assertions.
+- `resources/vocabulary/outputs/alignments.ttl` is the lossier RDF projection of the **107 concrete SKOS mapping triples only**. The same rows may carry richer review/provenance comments in the TSV.
 - `sssom:NoTermFound` records an unsuccessful term search in the curated review record. It is **not** a semantic match or an RDF concept and does not prove universal absence. The resource owner confirms that the search was confined to the default set of external vocabulary families represented in RevMeta: **FaBiO, PROV-O, ML-Schema, DCAT, STATO, COAR Resource Types and MeSH**. Thus the 34 negatives mean **no suitable counterpart was identified within that bounded search context**, not that none exists elsewhere or that every term was exhaustively tested against every source. Individual vocabulary snapshots/versions, search dates, row-level query logs and SSSOM `object_source` have not been independently established; do not infer them.
 - Direct SKOS mappings to external OWL classes also interpret those IRIs as SKOS concepts; OWL 2 punning permits distinct class/individual interpretations, not identity of their meanings. Use SSSOM RDF/TSV to inspect mappings without asserting direct links.
 - Retained `skos:relatedMatch`, `skos:closeMatch`, `skos:broadMatch` and `skos:narrowMatch` predicates are curated mapping judgments, **not** mechanically inferred from shared words. They should not be silently promoted to exact equivalence, class subsumption or logical inference.
@@ -232,7 +231,7 @@ Use the Codebook for annotation decisions and the complete SSSOM TSV for mapping
 
 RevMeta (Review Metadata) is a **SKOS controlled vocabulary**, not an OWL reasoning ontology. `VERSION=1.0.0` is the version of the buildable resource; the version becomes a public release only when a matching tag and GitHub Release have been explicitly authorized and created. A version number is neither a DOI nor independent scientific certification.
 
-The authoritative source triplet is `resources/inputs/vocabulary/registry.json`, `resources/inputs/vocabulary/mappings.xlsx` and `resources/inputs/vocabulary/codebook.md`. The source registry identifies its scientific source revision as `revmeta-source-v2`, and the immutable private source revision is `0008_revmeta_2`; these are **scientific provenance identifiers**, distinct from package version `1.0.0`. Their exact SHA-256 digests below tie the source state to the generated release files.
+The authoritative source triplet is `resources/vocabulary/inputs/registry.json`, `resources/vocabulary/inputs/mappings.xlsx` and `resources/vocabulary/inputs/codebook.md`. The source registry identifies its scientific source revision as `revmeta-source-v2`, and the immutable private source revision is `0008_revmeta_2`; these are **scientific provenance identifiers**, distinct from package version `1.0.0`. Their exact SHA-256 digests below tie the source state to the generated release files.
 
 ### Verifiable source provenance
 
@@ -242,7 +241,7 @@ The authoritative source triplet is `resources/inputs/vocabulary/registry.json`,
 | Mapping XLSX, 141 decisions | `6032e9ee37ca70dd6e4aa550fb0093f3c5ead05fb42a1cf117192998f739257a` |
 | Codebook, 102 term-specific coding instructions | `2ba6f125705c5a58d9538182acd54b4488baa68086ba02a6e6fd003e96a5d94e` |
 
-The build additionally records SHA-256 digests of canonical inputs and generated outputs in `resources/outputs/vocabulary/manifest.json`; the enriched RDF scheme links source records with exact input SHA-256 digests. All 691 coding rules are sourced from the current RevMeta Codebook, whose own header identifies RevMeta. Archived predecessor materials remain in private development history, **not required** to rebuild the portable distribution. Check the updated digests and [machine-readable Codebook](#machine-readable-codebook) before using a detached copy.
+The build additionally records SHA-256 digests of canonical inputs and generated outputs in `resources/vocabulary/outputs/manifest.json`; the enriched RDF scheme links source records with exact input SHA-256 digests. All 691 coding rules are sourced from the current RevMeta Codebook, whose own header identifies RevMeta. Archived predecessor materials remain in private development history, **not required** to rebuild the portable distribution. Check the updated digests and [machine-readable Codebook](#machine-readable-codebook) before using a detached copy.
 
 ### Language and encoding
 
@@ -251,7 +250,7 @@ Source labels, definitions and all 691 coding items are in English. The generate
 ### Licensing, citation and remaining publication metadata
 
 - **License and rights:** Apache License 2.0 (`Apache-2.0`; `https://www.apache.org/licenses/LICENSE-2.0`) is the owner's confirmed license for RevMeta code, the three authoritative project-owned scientific inputs and generated figures. The owner explicitly declares the right to distribute these materials, including the three SVGs generated from the owner's code, under Apache-2.0 (private decision D031, 2026-11-10). The SKOS schemes and SSSOM mapping set carry the machine-readable `dcterms:license` URI. This is an **owner attestation**, not independent legal analysis or a claim to own external ontologies linked by the SSSOM mappings.
-- **Persistent namespace:** [`https://w3id.org/revmeta/`](https://w3id.org/revmeta/) is registered in the W3ID repository ([PR #7162](https://github.com/perma-id/w3id.org/pull/7162), merged 2026-11-16). A representative HTTP GET audit verified W3ID `303`, `Location`, destination `200` and MIME for HTML/Turtle/JSON-LD on 2026-11-16. Decision-state and mapping-set IRIs currently resolve to Turtle even if JSON-LD is requested; there is no public JSON-LD for those two separate graphs.
+- **Persistent namespace:** `https://w3id.org/revmeta/` is the intended canonical prefix. Its redirect registration and HTTP/MIME behavior must be verified in the live W3ID registry before claiming operational persistent identifiers.
 - **Citation metadata:** Root [`CITATION.cff`](../../CITATION.cff) records author **Marcin Michał Mirończuk**, title *RevMeta — Review Metadata*, type `dataset`, resource version `1.0.0` and license Apache-2.0. Missing DOI, ORCID or `date-released` are not placeholders to be inferred from Git history.
 - **Mapping provenance:** `reviewer_label` and `mapping_tool` retain curated workbook metadata. They are not proof of independently replicated expert validation. The 34 `NoTermFound` decisions are bounded by the seven external vocabulary families described above, according to the resource owner's methodological declaration; they are not an exhaustive or independently replicated negative-search log.
 

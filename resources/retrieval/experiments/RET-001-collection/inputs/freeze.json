@@ -1,0 +1,1374 @@
+{
+  "accepted_scientific_lock": {
+    "codebook": {
+      "path": "docs/development/semantics/proposals/rev3/revmeta-codebook-102-consolidated-candidate.md",
+      "revision": "ea49afd319532417fbc0ed70b4da10afa5a87a78",
+      "sha256": "4224214fc10ab430502612ad6110114d8ed1e65ca27dd9f7917777f4f7ea627e"
+    },
+    "contract": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/inputs/engine-contract.json",
+      "revision": "4fe68e84be522c231653dc513cd7547eda9c5a44",
+      "sha256": "3fc5c1c3867986db45972936a4c57bdb9f60603919788c30765feae9eced7f8d"
+    },
+    "registry": {
+      "path": "resources/vocabulary/inputs/registry.json",
+      "revision": "f47f05eea9d4a9e6987e23b051cb103dfb4fb707",
+      "sha256": "352f832524975847b000ef097bcb2da98406791a511b5d6eecbb1491ab6b2e4e"
+    },
+    "vocabulary_version": "0008_revmeta_2; SCALE-97 pinned Rev3 candidate Codebook"
+  },
+  "concept_scopes": {
+    "revmeta:claimsContributionType.ArgumentativeContribution": [
+      "4",
+      "49",
+      "50"
+    ],
+    "revmeta:claimsContributionType.BenchmarkContribution": [
+      "76",
+      "49",
+      "20"
+    ],
+    "revmeta:claimsContributionType.ConceptualContribution": [
+      "4",
+      "51",
+      "65"
+    ],
+    "revmeta:claimsContributionType.DesignArtifactContribution": [
+      "60",
+      "42",
+      "1"
+    ],
+    "revmeta:claimsContributionType.FrameworkContribution": [
+      "42",
+      "5",
+      "52"
+    ],
+    "revmeta:claimsContributionType.MethodologicalContribution": [
+      "81",
+      "42",
+      "66"
+    ],
+    "revmeta:claimsContributionType.ResearchAgendaContribution": [
+      "49",
+      "39",
+      "43"
+    ],
+    "revmeta:claimsContributionType.ResourceContribution": [
+      "6",
+      "39",
+      "45"
+    ],
+    "revmeta:claimsContributionType.TaxonomyContribution": [
+      "10",
+      "6",
+      "61"
+    ],
+    "revmeta:hasAnalyticalObjectType.Algorithm": [
+      "60",
+      "37",
+      "66"
+    ],
+    "revmeta:hasAnalyticalObjectType.Architecture": [
+      "57",
+      "39",
+      "59"
+    ],
+    "revmeta:hasAnalyticalObjectType.Benchmark": [
+      "60",
+      "72",
+      "62"
+    ],
+    "revmeta:hasAnalyticalObjectType.BibliographicMetadata": [
+      "57",
+      "43",
+      "65"
+    ],
+    "revmeta:hasAnalyticalObjectType.ComputationalModel": [
+      "60",
+      "39",
+      "50"
+    ],
+    "revmeta:hasAnalyticalObjectType.Concept": [
+      "42",
+      "47",
+      "66"
+    ],
+    "revmeta:hasAnalyticalObjectType.Dataset": [
+      "60",
+      "37",
+      "56"
+    ],
+    "revmeta:hasAnalyticalObjectType.EffectEstimate": [
+      "36",
+      "37",
+      "50"
+    ],
+    "revmeta:hasAnalyticalObjectType.ExistingReview": [
+      "41",
+      "37",
+      "56"
+    ],
+    "revmeta:hasAnalyticalObjectType.ExistingSurvey": [
+      "41",
+      "43",
+      "58"
+    ],
+    "revmeta:hasAnalyticalObjectType.Finding": [
+      "5",
+      "37",
+      "22"
+    ],
+    "revmeta:hasAnalyticalObjectType.Framework": [
+      "64",
+      "39",
+      "56"
+    ],
+    "revmeta:hasAnalyticalObjectType.Indicator": [
+      "47",
+      "43",
+      "50"
+    ],
+    "revmeta:hasAnalyticalObjectType.InterventionOrProgramme": [
+      "62",
+      "37",
+      "45"
+    ],
+    "revmeta:hasAnalyticalObjectType.MeasurementInstrument": [
+      "37",
+      "5",
+      "53"
+    ],
+    "revmeta:hasAnalyticalObjectType.Mechanism": [
+      "43",
+      "47",
+      "48"
+    ],
+    "revmeta:hasAnalyticalObjectType.Practice": [
+      "71",
+      "22",
+      "1"
+    ],
+    "revmeta:hasAnalyticalObjectType.Repository": [
+      "84",
+      "6",
+      "50"
+    ],
+    "revmeta:hasAnalyticalObjectType.ResearchMethod": [
+      "4",
+      "19",
+      "14"
+    ],
+    "revmeta:hasAnalyticalObjectType.ResearchTradition": [
+      "4",
+      "37",
+      "56"
+    ],
+    "revmeta:hasAnalyticalObjectType.SoftwareTool": [
+      "64",
+      "37",
+      "53"
+    ],
+    "revmeta:hasAnalyticalObjectType.Standard": [
+      "80",
+      "39",
+      "54"
+    ],
+    "revmeta:hasAnalyticalObjectType.Study": [
+      "72",
+      "55",
+      "50"
+    ],
+    "revmeta:hasAnalyticalObjectType.Taxonomy": [
+      "83",
+      "72",
+      "51"
+    ],
+    "revmeta:hasAnalyticalObjectType.Theory": [
+      "4",
+      "39",
+      "20"
+    ],
+    "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus": [
+      "20",
+      "49",
+      "63"
+    ],
+    "revmeta:hasCorpusComposition.AcademicLiteratureCorpus": [
+      "45",
+      "55",
+      "59"
+    ],
+    "revmeta:hasCorpusComposition.GreyLiteratureCorpus": [
+      "14",
+      "55",
+      "61"
+    ],
+    "revmeta:hasEvidenceSourceRole.ExistingSurvey": [
+      "4",
+      "19",
+      "59"
+    ],
+    "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource": [
+      "81",
+      "22",
+      "72"
+    ],
+    "revmeta:hasEvidenceSourceRole.PracticeBasedSource": [
+      "14",
+      "22",
+      "64"
+    ],
+    "revmeta:hasEvidenceSourceRole.PrimaryStudyReport": [
+      "72",
+      "14",
+      "50"
+    ],
+    "revmeta:hasEvidenceSourceRole.SecondaryStudyReport": [
+      "41",
+      "14",
+      "59"
+    ],
+    "revmeta:hasExecutionMode.RapidExecutionMode": [
+      "1",
+      "20",
+      "64"
+    ],
+    "revmeta:hasPublicationFunction.AgendaSettingFunction": [
+      "60",
+      "37",
+      "56"
+    ],
+    "revmeta:hasPublicationFunction.CriticalSynthesisFunction": [
+      "37",
+      "49",
+      "51"
+    ],
+    "revmeta:hasPublicationFunction.PerspectiveFunction": [
+      "4",
+      "62",
+      "54"
+    ],
+    "revmeta:hasPublicationFunction.PositionFunction": [
+      "43",
+      "58",
+      "56"
+    ],
+    "revmeta:hasPublicationFunction.ProtocolFunction": [
+      "67",
+      "37",
+      "5"
+    ],
+    "revmeta:hasPublicationFunction.StateOfTheArtFunction": [
+      "2",
+      "43",
+      "50"
+    ],
+    "revmeta:hasPublicationFunction.SurveyFunction": [
+      "26",
+      "39",
+      "1"
+    ],
+    "revmeta:hasPublicationFunction.TutorialFunction": [
+      "75",
+      "49",
+      "52"
+    ],
+    "revmeta:hasPublicationFunction.VisionFunction": [
+      "17",
+      "49",
+      "56"
+    ],
+    "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered": [
+      "82",
+      "50",
+      "62"
+    ],
+    "revmeta:hasRegistrationStatus.Registered": [
+      "72",
+      "56",
+      "19"
+    ],
+    "revmeta:hasReviewDesign.IntegrativeReviewDesign": [
+      "71",
+      "4",
+      "63"
+    ],
+    "revmeta:hasReviewDesign.MetaNarrativeReviewDesign": [
+      "4",
+      "6",
+      "66"
+    ],
+    "revmeta:hasReviewDesign.NarrativeReviewDesign": [
+      "78",
+      "4",
+      "61"
+    ],
+    "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign": [
+      "9",
+      "6",
+      "64"
+    ],
+    "revmeta:hasReviewDesign.RealistReviewDesign": [
+      "77",
+      "20",
+      "65"
+    ],
+    "revmeta:hasReviewDesign.ScopingReviewDesign": [
+      "14",
+      "6",
+      "10"
+    ],
+    "revmeta:hasReviewDesign.SystematicMappingDesign": [
+      "68",
+      "5",
+      "45"
+    ],
+    "revmeta:hasReviewDesign.SystematicReviewDesign": [
+      "8",
+      "19",
+      "67"
+    ],
+    "revmeta:hasReviewDesign.SystematizedReviewDesign": [
+      "79",
+      "5",
+      "45"
+    ],
+    "revmeta:hasReviewDesign.UmbrellaReviewDesign": [
+      "5",
+      "4",
+      "1"
+    ],
+    "revmeta:hasSourceDocumentType.BlogPost": [
+      "2",
+      "53",
+      "65"
+    ],
+    "revmeta:hasSourceDocumentType.BookOrChapter": [
+      "4",
+      "22",
+      "66"
+    ],
+    "revmeta:hasSourceDocumentType.ConferencePaper": [
+      "57",
+      "58",
+      "49"
+    ],
+    "revmeta:hasSourceDocumentType.Documentation": [
+      "76",
+      "61",
+      "1"
+    ],
+    "revmeta:hasSourceDocumentType.EditorialCommentary": [
+      "71",
+      "50",
+      "63"
+    ],
+    "revmeta:hasSourceDocumentType.Guideline": [
+      "14",
+      "22",
+      "61"
+    ],
+    "revmeta:hasSourceDocumentType.JournalArticle": [
+      "8",
+      "22",
+      "50"
+    ],
+    "revmeta:hasSourceDocumentType.Preprint": [
+      "20",
+      "48",
+      "54"
+    ],
+    "revmeta:hasSourceDocumentType.ProgrammeManual": [
+      "73",
+      "22",
+      "49"
+    ],
+    "revmeta:hasSourceDocumentType.Standard": [
+      "74",
+      "48",
+      "45"
+    ],
+    "revmeta:hasSourceDocumentType.TechnicalReport": [
+      "20",
+      "22",
+      "58"
+    ],
+    "revmeta:hasSourceDocumentType.Thesis": [
+      "53",
+      "48",
+      "56"
+    ],
+    "revmeta:hasSourceDocumentType.WhitePaper": [
+      "14",
+      "48",
+      "59"
+    ],
+    "revmeta:hasUpdateMode.LivingUpdateMode": [
+      "69",
+      "54",
+      "19"
+    ],
+    "revmeta:producesOutputArtifact.BenchmarkArtifact": [
+      "76",
+      "6",
+      "54"
+    ],
+    "revmeta:producesOutputArtifact.ConceptualModelArtifact": [
+      "43",
+      "6",
+      "56"
+    ],
+    "revmeta:producesOutputArtifact.DesignArtifact": [
+      "42",
+      "51",
+      "52"
+    ],
+    "revmeta:producesOutputArtifact.EvidenceMap": [
+      "6",
+      "37",
+      "56"
+    ],
+    "revmeta:producesOutputArtifact.FrameworkArtifact": [
+      "42",
+      "6",
+      "52"
+    ],
+    "revmeta:producesOutputArtifact.ResearchAgenda": [
+      "58",
+      "6",
+      "59"
+    ],
+    "revmeta:producesOutputArtifact.ResearchResource": [
+      "57",
+      "5",
+      "56"
+    ],
+    "revmeta:producesOutputArtifact.TaxonomyArtifact": [
+      "10",
+      "6",
+      "62"
+    ],
+    "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis": [
+      "57",
+      "10",
+      "58"
+    ],
+    "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis": [
+      "57",
+      "36",
+      "22"
+    ],
+    "revmeta:usesSynthesisMethod.FrameworkSynthesis": [
+      "41",
+      "5",
+      "52"
+    ],
+    "revmeta:usesSynthesisMethod.MetaAnalysis": [
+      "72",
+      "41",
+      "19"
+    ],
+    "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis": [
+      "4",
+      "5",
+      "59"
+    ],
+    "revmeta:usesSynthesisMethod.MixedMethodsSynthesis": [
+      "70",
+      "5",
+      "54"
+    ],
+    "revmeta:usesSynthesisMethod.NarrativeSynthesis": [
+      "47",
+      "10",
+      "50"
+    ],
+    "revmeta:usesSynthesisMethod.QualitativeContentAnalysis": [
+      "14",
+      "36",
+      "1"
+    ],
+    "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis": [
+      "85",
+      "36",
+      "53"
+    ],
+    "revmeta:usesSynthesisMethod.RealistSynthesis": [
+      "77",
+      "5",
+      "56"
+    ],
+    "revmeta:usesSynthesisMethod.ThematicSynthesis": [
+      "42",
+      "5",
+      "56"
+    ]
+  },
+  "concepts": [
+    {
+      "facet": "hasPublicationFunction",
+      "term": "revmeta:hasPublicationFunction.SurveyFunction"
+    },
+    {
+      "facet": "hasPublicationFunction",
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction"
+    },
+    {
+      "facet": "hasPublicationFunction",
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction"
+    },
+    {
+      "facet": "hasReviewDesign",
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis"
+    },
+    {
+      "facet": "hasReviewDesign",
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis"
+    },
+    {
+      "facet": "producesOutputArtifact",
+      "term": "revmeta:producesOutputArtifact.EvidenceMap"
+    },
+    {
+      "facet": "claimsContributionType",
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution"
+    },
+    {
+      "facet": "hasEvidenceSourceRole",
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource"
+    },
+    {
+      "facet": "hasReviewDesign",
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Study"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.JournalArticle"
+    },
+    {
+      "facet": "hasEvidenceSourceRole",
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport"
+    },
+    {
+      "facet": "claimsContributionType",
+      "term": "revmeta:claimsContributionType.FrameworkContribution"
+    },
+    {
+      "facet": "producesOutputArtifact",
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact"
+    },
+    {
+      "facet": "hasUpdateMode",
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Dataset"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper"
+    },
+    {
+      "facet": "hasEvidenceSourceRole",
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport"
+    },
+    {
+      "facet": "claimsContributionType",
+      "term": "revmeta:claimsContributionType.TaxonomyContribution"
+    },
+    {
+      "facet": "producesOutputArtifact",
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact"
+    },
+    {
+      "facet": "hasCorpusComposition",
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus"
+    },
+    {
+      "facet": "hasExecutionMode",
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode"
+    },
+    {
+      "facet": "hasRegistrationStatus",
+      "term": "revmeta:hasRegistrationStatus.Registered"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Indicator"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Framework"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Standard"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Architecture"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Concept"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Theory"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Finding"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Repository"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.Practice"
+    },
+    {
+      "facet": "hasAnalyticalObjectType",
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.Preprint"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.Thesis"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.WhitePaper"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.Guideline"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.BlogPost"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.Documentation"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.Standard"
+    },
+    {
+      "facet": "hasSourceDocumentType",
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis"
+    },
+    {
+      "facet": "usesSynthesisMethod",
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis"
+    },
+    {
+      "facet": "hasEvidenceSourceRole",
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey"
+    },
+    {
+      "facet": "hasEvidenceSourceRole",
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource"
+    },
+    {
+      "facet": "claimsContributionType",
+      "term": "revmeta:claimsContributionType.ConceptualContribution"
+    },
+    {
+      "facet": "claimsContributionType",
+      "term": "revmeta:claimsContributionType.MethodologicalContribution"
+    },
+    {
+      "facet": "claimsContributionType",
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution"
+    },
+    {
+      "facet": "claimsContributionType",
+      "term": "revmeta:claimsContributionType.BenchmarkContribution"
+    },
+    {
+      "facet": "claimsContributionType",
+      "term": "revmeta:claimsContributionType.ResourceContribution"
+    },
+    {
+      "facet": "claimsContributionType",
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution"
+    },
+    {
+      "facet": "producesOutputArtifact",
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact"
+    },
+    {
+      "facet": "producesOutputArtifact",
+      "term": "revmeta:producesOutputArtifact.DesignArtifact"
+    },
+    {
+      "facet": "producesOutputArtifact",
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact"
+    },
+    {
+      "facet": "producesOutputArtifact",
+      "term": "revmeta:producesOutputArtifact.ResearchResource"
+    },
+    {
+      "facet": "producesOutputArtifact",
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda"
+    },
+    {
+      "facet": "hasReviewDesign",
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign"
+    },
+    {
+      "facet": "hasReviewDesign",
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign"
+    },
+    {
+      "facet": "hasReviewDesign",
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign"
+    },
+    {
+      "facet": "hasReviewDesign",
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign"
+    },
+    {
+      "facet": "hasReviewDesign",
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign"
+    },
+    {
+      "facet": "hasReviewDesign",
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign"
+    },
+    {
+      "facet": "hasReviewDesign",
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign"
+    },
+    {
+      "facet": "hasPublicationFunction",
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction"
+    },
+    {
+      "facet": "hasPublicationFunction",
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction"
+    },
+    {
+      "facet": "hasPublicationFunction",
+      "term": "revmeta:hasPublicationFunction.TutorialFunction"
+    },
+    {
+      "facet": "hasPublicationFunction",
+      "term": "revmeta:hasPublicationFunction.PositionFunction"
+    },
+    {
+      "facet": "hasPublicationFunction",
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction"
+    },
+    {
+      "facet": "hasPublicationFunction",
+      "term": "revmeta:hasPublicationFunction.VisionFunction"
+    },
+    {
+      "facet": "hasCorpusComposition",
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus"
+    },
+    {
+      "facet": "hasCorpusComposition",
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus"
+    },
+    {
+      "facet": "hasRegistrationStatus",
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered"
+    }
+  ],
+  "expected_scored_set": {
+    "command": "python -c \"import json; from pathlib import Path; p=Path('resources/retrieval/experiments/RET-013-scale97-pilot'); r=json.loads((p/'reference/reference.json').read_bytes()); f=json.loads((p/'inputs/pilot-freeze.json').read_bytes()); c=[{k:x[k] for k in ('term','facet')} for x in r['concepts'] if x['evaluable']]; print(json.dumps({'concepts':c,'concept_scopes':{x['term']:f['concept_scopes'][x['term']] for x in c}},indent=2))\"",
+    "evaluable_concepts": 35,
+    "planned_scopes_and_pdf_pins": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/inputs/pilot-freeze.json",
+      "sha256": "ad88df6e44d3a14efb99d56803f8fa565fff80de6fc4397ab5e8168646792356"
+    },
+    "reference": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/reference/reference.json",
+      "sha256": "3889108f52534f094f2f42a3e66350eb07e52310d0e28191f60cc40d6c3a74ef"
+    },
+    "rule": "Expected-scored-set check only: RET-010 evaluable == true yields 35 concepts. This check does not filter the freeze inventory or its 291 planned pairs; all 97 concepts are retained and the remaining 62 are reported as not evaluable. No retrieval results used.",
+    "source_concepts": 97
+  },
+  "freeze_commit": "ebea6fa63bcc0c662356818372b73ff2464d841a",
+  "frozen": true,
+  "inventory_source": {
+    "path": "resources/retrieval/experiments/RET-013-scale97-pilot/inputs/pilot-freeze.json",
+    "sha256": "ad88df6e44d3a14efb99d56803f8fa565fff80de6fc4397ab5e8168646792356"
+  },
+  "lessons": [
+    "L01",
+    "L02",
+    "L05",
+    "L07",
+    "L10",
+    "L12",
+    "L15"
+  ],
+  "owner_acceptance": "owner 2026-12-03 (RET-001/RET-006 instruction)",
+  "owner_scope_decision": "2026-12-03 RET-001/RET-006 instruction: accepted full SCALE-97 freeze and authorized real run; R0 prose name pending SEM does not block.",
+  "profile_export_policy": "Consume unchanged Stage A bytes in place, without copying or regeneration. Historical pilot/not_for_manuscript flags preserved; manuscript reuse authorized separately on 2026-12-03.",
+  "profile_exports": {
+    "A": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/profiles/series-A.json",
+      "sha256": "5ffdb69affce0dae8b40badda11a3a8ead74c319f5782bb1070043cbe0fda183"
+    },
+    "B": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/profiles/series-B.json",
+      "sha256": "558cfdb4a2cc3393b167a989b8de8eea5d000fbef707563bff85620e6454238a"
+    }
+  },
+  "query_delivery": "SEM RET-009 delivered, owner single-file exception 2026-12-03; immutable path/SHA-256 pin; delivery ccdc6830aa1ecdd8aa82896efad5e78c5dbe3684, merge d353c208f65a6dd7f05e7a3af9f19da09d8d4a56.",
+  "query_variants_path": "resources/retrieval/experiments/RET-001-collection/inputs/query-variants.json",
+  "query_variants_sha256": "bf1b8f8980446208acbf5ededd99a8af9f49d3696e774e610c28a39e7d831bd4",
+  "record": "RET-001",
+  "reference_rule": "RET-010",
+  "role_contrasts": [],
+  "schema_version": 2,
+  "selected_documents": [
+    {
+      "bytes": 1907154,
+      "document_id": "1",
+      "git_blob": "d7bfa0650580f89f88665441ef1dd607568405cc",
+      "path": "resources/evidence/publications/1.pdf",
+      "sha256": "4010e816b35192d5d1e60db7bf4fc3f8788d317ba3f705892ed32c634503a144"
+    },
+    {
+      "bytes": 958789,
+      "document_id": "2",
+      "git_blob": "133c49e2c4c0d39cb2754be2287e4fcee440fffe",
+      "path": "resources/evidence/publications/2.pdf",
+      "sha256": "2733a1449119c98637fcad843c34bb539556f2d0ae8de47df99bf59aaec0454c"
+    },
+    {
+      "bytes": 416201,
+      "document_id": "4",
+      "git_blob": "fb863725f8fb3cd3ca51983db85bdb06f06cf668",
+      "path": "resources/evidence/publications/4.pdf",
+      "sha256": "d2526f521cc4fa6a7999e97550a8f16a6cc77eefeb03debfdd5920bec0cf1284"
+    },
+    {
+      "bytes": 1191169,
+      "document_id": "5",
+      "git_blob": "1fc5fe6a09c69785243235ba02036318c1cdf8a7",
+      "path": "resources/evidence/publications/5.pdf",
+      "sha256": "c7144e17ee07ae473a960b0d4240910a1b1646df5a440a3b60e4aefcf50ead83"
+    },
+    {
+      "bytes": 5496400,
+      "document_id": "6",
+      "git_blob": "b8ae2c245dee9301917eff81a7d3e6cedc505aae",
+      "path": "resources/evidence/publications/6.pdf",
+      "sha256": "30b2dcc7badc65afd1720cb85c9e57a8deb07abc3a7f6b266464714e21274233"
+    },
+    {
+      "bytes": 893066,
+      "document_id": "8",
+      "git_blob": "a3bffa2f2620f848d8ca2dc9c1c279851c57f53c",
+      "path": "resources/evidence/publications/8.pdf",
+      "sha256": "741e8a2c1dc305e548571d6852496e294c166b01862869d2707fa4bf42369e26"
+    },
+    {
+      "bytes": 952028,
+      "document_id": "9",
+      "git_blob": "f4ebbf7796bcac3dd1f47cd37befa10d17ee08f9",
+      "path": "resources/evidence/publications/9.pdf",
+      "sha256": "10e2e90a834b7aa6828f023adea20d1bcb069af589750d3c90ae7245f1ee321f"
+    },
+    {
+      "bytes": 739953,
+      "document_id": "10",
+      "git_blob": "f3cad1e2b7326853429b2b876e64db2f3c341a51",
+      "path": "resources/evidence/publications/10.pdf",
+      "sha256": "09806f7b44701af28f8a343017a22cd7cf4e1225f9c2d883431527e2a8511bdb"
+    },
+    {
+      "bytes": 1067114,
+      "document_id": "14",
+      "git_blob": "ef1a79d70929bbbaaaf0d8e97ed054a07324ccdf",
+      "path": "resources/evidence/publications/14.pdf",
+      "sha256": "55b194a2240867dd6b8b8618d84d58c33b335b31b6b22076863a6fc9b6d1551e"
+    },
+    {
+      "bytes": 470175,
+      "document_id": "17",
+      "git_blob": "f3f50465fb94297dea982aa636dd92fabdb1ff86",
+      "path": "resources/evidence/publications/17.pdf",
+      "sha256": "cf64a00c519e800c0753b89c243b59013a6cd777187910912e029b068e17de69"
+    },
+    {
+      "bytes": 1163034,
+      "document_id": "19",
+      "git_blob": "6241e0dc3abf6f946aa220708d8c3391f8a642ea",
+      "path": "resources/evidence/publications/19.pdf",
+      "sha256": "4938b6f8d146b18bc60e14798ee96a1673251116e730f07c5a206402db3c83e5"
+    },
+    {
+      "bytes": 242262,
+      "document_id": "20",
+      "git_blob": "4dc488edbc6ba82bc735a1aa8d125fc6ff2bdd97",
+      "path": "resources/evidence/publications/20.pdf",
+      "sha256": "f5dd18c6b75b35394a570affe72b991ca297a1cecfeb6fc1a6921c79b1f48bc4"
+    },
+    {
+      "bytes": 2489038,
+      "document_id": "22",
+      "git_blob": "122e391cabc4aa47cefce7b3b9445e4b8e442a13",
+      "path": "resources/evidence/publications/22.pdf",
+      "sha256": "44ba4142a8f2b221bda353b8df77a957fc3832d600ee91c6c4e6e218a0161da9"
+    },
+    {
+      "bytes": 184770,
+      "document_id": "26",
+      "git_blob": "c3ffa7477d5bdbde1ece333dc824941711441418",
+      "path": "resources/evidence/publications/26.pdf",
+      "sha256": "7b2242f59607a0a535f8076b4c2d3f7808e22c5aba19ef41d8b595a3bf6e717f"
+    },
+    {
+      "bytes": 473373,
+      "document_id": "36",
+      "git_blob": "4418085528a2786d8a77b84c473f8e07d9225635",
+      "path": "resources/evidence/publications/36.pdf",
+      "sha256": "2be325062f1bb71fea095ad445a4f682be861f5f8d58f0f827470c2a61c84283"
+    },
+    {
+      "bytes": 3399238,
+      "document_id": "37",
+      "git_blob": "42c26cb564894b9c37788fafd86abba80cccb1ee",
+      "path": "resources/evidence/publications/37.pdf",
+      "sha256": "632296033be55a6d8a5b6fee9b9cd2fc81e50958f220e9029630b41c5ea57d1c"
+    },
+    {
+      "bytes": 9708327,
+      "document_id": "39",
+      "git_blob": "fdb1452de0b8111c3b3b56d33ab5d5bcb5f566d4",
+      "path": "resources/evidence/publications/39.pdf",
+      "sha256": "8391827746ef0592c925e202feb12ef7025ad6dd918f8a5b0eb36ad5c67ae976"
+    },
+    {
+      "bytes": 1914215,
+      "document_id": "41",
+      "git_blob": "6c2ab6cdd3e0ed0945177897d1c0a96de10400fd",
+      "path": "resources/evidence/publications/41.pdf",
+      "sha256": "bc72b266c31ef2186ce873608fd06a35e3036cbed70cfe81661d1aeffc9b31bf"
+    },
+    {
+      "bytes": 2244936,
+      "document_id": "42",
+      "git_blob": "cb3b927c326e707a2f3418ca4719f3212052aa25",
+      "path": "resources/evidence/publications/42.pdf",
+      "sha256": "e8914e08c9757738e56ae004c53b20a99677fa71376275fcd33c0adfd89ab1b4"
+    },
+    {
+      "bytes": 1734585,
+      "document_id": "43",
+      "git_blob": "ede045240aaccd43a19062ff616b931bedcaeffc",
+      "path": "resources/evidence/publications/43.pdf",
+      "sha256": "5212f1b6acff843f2b3bcc53153f0af1e5221d60148909ee099626817cd2b44d"
+    },
+    {
+      "bytes": 1595970,
+      "document_id": "45",
+      "git_blob": "50c0e255cbbde64e5412f2e72ea241075057d1a5",
+      "path": "resources/evidence/publications/45.pdf",
+      "sha256": "b7f93c72c10d1f83f0577ee05fcfcf84dfa7a73d43260725b08279e1116e0721"
+    },
+    {
+      "bytes": 565877,
+      "document_id": "47",
+      "git_blob": "f4117dbd73ff044d0f7e1003cdcce3353f5e297b",
+      "path": "resources/evidence/publications/47.pdf",
+      "sha256": "e6384dc424b2faf505c12efb7d5d21a020ec107dc95f85e967042a75f705653a"
+    },
+    {
+      "bytes": 981248,
+      "document_id": "48",
+      "git_blob": "7fe580d4c67177cbb6e570a614fc577515fa58ac",
+      "path": "resources/evidence/publications/48.pdf",
+      "sha256": "e23487c2a169031545086efb1d97c56aae2bfd03b32cdc769515f2b75328ae81"
+    },
+    {
+      "bytes": 1406326,
+      "document_id": "49",
+      "git_blob": "6b71558b7ccd38989b87088ebb7696cb8579d502",
+      "path": "resources/evidence/publications/49.pdf",
+      "sha256": "1c8c5ed0d98346776124fb71ae0f30864937fc6ab87b6e2dfa3e7ca22429b9b6"
+    },
+    {
+      "bytes": 339072,
+      "document_id": "50",
+      "git_blob": "afd56bb95b8d808f685e5e649c8e7a9ec8f255e0",
+      "path": "resources/evidence/publications/50.pdf",
+      "sha256": "c2ec7ba22a578a6950d02d8c57921d4878f4b24151dba4057d3cbe1629492267"
+    },
+    {
+      "bytes": 2028888,
+      "document_id": "51",
+      "git_blob": "57d0f9b68e4ea2d9c4bbae2ce6e47bd6b44959f9",
+      "path": "resources/evidence/publications/51.pdf",
+      "sha256": "c9edcf4d81214e3547f54a1007aa58008099515ab0a6177c7450c2571a59d94b"
+    },
+    {
+      "bytes": 695174,
+      "document_id": "52",
+      "git_blob": "b7308f52482111c4efa81d8df86dac95c6efd0fb",
+      "path": "resources/evidence/publications/52.pdf",
+      "sha256": "aad87f0eacb6a2d8d74895d9ac2dd9d11f91cd41e8e72db56b64c76d5b42b420"
+    },
+    {
+      "bytes": 879505,
+      "document_id": "53",
+      "git_blob": "3f1529e2bb3cf1ce3d4b1760fb2c935938c06957",
+      "path": "resources/evidence/publications/53.pdf",
+      "sha256": "eaf6a4ecc601bec294787c7ad30a4c2d42d9df772a0e243063a8207462c6422b"
+    },
+    {
+      "bytes": 2628637,
+      "document_id": "54",
+      "git_blob": "c9c8871fb34a36d4f538d5a31264581ff1ed9549",
+      "path": "resources/evidence/publications/54.pdf",
+      "sha256": "fd340693410cc46d7383b7d28b5420ed4d1ef658ea85c39aafdd38b7fa9393aa"
+    },
+    {
+      "bytes": 1091020,
+      "document_id": "55",
+      "git_blob": "168417e4a91d01f3bbe4d3dc3ad3f6cfc11eb5e3",
+      "path": "resources/evidence/publications/55.pdf",
+      "sha256": "929ef7621cdce90e18da2fc6d2cb672daf66972f29572a03bf687cc2d4dfae74"
+    },
+    {
+      "bytes": 1231000,
+      "document_id": "56",
+      "git_blob": "dacfe8a8ca09b37c10a6422ecf81ca282cb245df",
+      "path": "resources/evidence/publications/56.pdf",
+      "sha256": "9c26829e4c302f8e6656eede17f9104bdbf2d9b216c6fd3d045a8ff27c2665b5"
+    },
+    {
+      "bytes": 5222361,
+      "document_id": "57",
+      "git_blob": "7ca960e3ef8a6a8dada5234ca10665550c8c347b",
+      "path": "resources/evidence/publications/57.pdf",
+      "sha256": "cd64a0f09eb81321bace81fc5d6e40668faa9b2eb7701923e703f6bf76bccdf2"
+    },
+    {
+      "bytes": 2387167,
+      "document_id": "58",
+      "git_blob": "bf9c57c12d4fa9caa65af4421f91bb8222c643bc",
+      "path": "resources/evidence/publications/58.pdf",
+      "sha256": "e873dfb64b30390d46652ad2c504f36dcd9a02510ddc5fd42421207bf1398dd4"
+    },
+    {
+      "bytes": 709716,
+      "document_id": "59",
+      "git_blob": "8e2139d8554f373c379771015f234b318747541e",
+      "path": "resources/evidence/publications/59.pdf",
+      "sha256": "9a6aefacee61c37b13bd6b1ee78ec6987eb345a2f03feb67ed341138f73f817f"
+    },
+    {
+      "bytes": 2096733,
+      "document_id": "60",
+      "git_blob": "716bc5711b25b5c8bbbac208a5c16acca5ed8159",
+      "path": "resources/evidence/publications/60.pdf",
+      "sha256": "f3e3540b47fec3f42c1b14ee8808a0383a5c777fd93069e2f83c3ad9693eb6dd"
+    },
+    {
+      "bytes": 1207182,
+      "document_id": "61",
+      "git_blob": "ea91a839f5c7a3f675d8947085ef475f67401fd0",
+      "path": "resources/evidence/publications/61.pdf",
+      "sha256": "5411e1000c39af26f235913daaecca14a9b40b88f478cac937f2c6b98fb015af"
+    },
+    {
+      "bytes": 1395763,
+      "document_id": "62",
+      "git_blob": "a3d2fe0f4309ecd8130c60c511cd79de6c9d83fd",
+      "path": "resources/evidence/publications/62.pdf",
+      "sha256": "f0568de438f4ec4588e4735b295ea005631fcc70e27bcebaf72cca0253b0a5aa"
+    },
+    {
+      "bytes": 1659410,
+      "document_id": "63",
+      "git_blob": "a24b45e2321bb6066774bfbbd20b2ea4daba9fd8",
+      "path": "resources/evidence/publications/63.pdf",
+      "sha256": "7b68dd8c5c22ba1306350c942ce7f697983b258fcddf127aaf4f89d4806902f5"
+    },
+    {
+      "bytes": 2600193,
+      "document_id": "64",
+      "git_blob": "1b9722103e25071dc58016ba11b1a2b2c14c01e7",
+      "path": "resources/evidence/publications/64.pdf",
+      "sha256": "0c53f53d896457da1a31a83683a21e50807b07857f36238c2d63332137ba47a5"
+    },
+    {
+      "bytes": 484474,
+      "document_id": "65",
+      "git_blob": "ea908c2e912817b615ada38f56007e02b15a6baf",
+      "path": "resources/evidence/publications/65.pdf",
+      "sha256": "cf669936c1cb9c28e75dffc8308c28792a17af96126bb9d09c30eb4812abc984"
+    },
+    {
+      "bytes": 256226,
+      "document_id": "66",
+      "git_blob": "b44dba19f07439053af4a9dc8968f8fadd2105ec",
+      "path": "resources/evidence/publications/66.pdf",
+      "sha256": "b6b4a68d6388a9f31dd16a6210b9c7892bcd962b190ba1ace04404a4365824a0"
+    },
+    {
+      "bytes": 354800,
+      "document_id": "67",
+      "git_blob": "1208f8a4a36218670e6670a105d2a6e19679f79b",
+      "path": "resources/evidence/publications/67.pdf",
+      "sha256": "d08ca1a0f28135555a79f67e1a80ed3f44e3721d1e629e1706374134208e9e7d"
+    },
+    {
+      "bytes": 2080220,
+      "document_id": "68",
+      "git_blob": "0597c44f9e7ba7892c050347371c47ef3dd22a14",
+      "path": "resources/evidence/publications/68.pdf",
+      "sha256": "6e87a43bfa9638332d609d012a7625689fb0e8f47b9ca450719521577cc01098"
+    },
+    {
+      "bytes": 1052679,
+      "document_id": "69",
+      "git_blob": "b4ad0dc279837c17de608a9cbe62889cac7f736e",
+      "path": "resources/evidence/publications/69.pdf",
+      "sha256": "17192db974be4e4ad671d9df1c0675fe87869ed6f5cb522b9ca5b2878674200b"
+    },
+    {
+      "bytes": 2601079,
+      "document_id": "70",
+      "git_blob": "d0be47f0377e6198c636a0e6149303e57eca1d6b",
+      "path": "resources/evidence/publications/70.pdf",
+      "sha256": "1dc0849658bc999e351919a17b5aec8439fc59ec4763389d25c7a5dd20533b01"
+    },
+    {
+      "bytes": 328716,
+      "document_id": "71",
+      "git_blob": "7c1e14c2629e6ebf61b1c87d70f23f10c866c0bf",
+      "path": "resources/evidence/publications/71.pdf",
+      "sha256": "2b5e049bc2c59b9ddce281b9d11f8223a4ca5904b827721ad91b9149f9e676b6"
+    },
+    {
+      "bytes": 10918094,
+      "document_id": "72",
+      "git_blob": "0eb1a80e411b14e8c42693ca03f8cc3491dc9d7f",
+      "path": "resources/evidence/publications/72.pdf",
+      "sha256": "7ec39ec358190a9bd7b9c6170245e7696d8ca4b2896843062f4ed1308e2e6e03"
+    },
+    {
+      "bytes": 1375232,
+      "document_id": "73",
+      "git_blob": "84e758b791bdb476e04cdbe8e8953cbb105b8ce5",
+      "path": "resources/evidence/publications/73.pdf",
+      "sha256": "0f845f7a29855e24b935c8f9d94d94e5926f3294d20f4574825e2aa90acd1050"
+    },
+    {
+      "bytes": 1010561,
+      "document_id": "74",
+      "git_blob": "eda65144564124bbb74e9a5f98d1cf0a1ca61df2",
+      "path": "resources/evidence/publications/74.pdf",
+      "sha256": "307100bad8856318f75e67aaba7ec26dc7c9221eea7631c461799b7d48715e77"
+    },
+    {
+      "bytes": 3780520,
+      "document_id": "75",
+      "git_blob": "24c80b9d900b0ec478d52caa3b05b30aa4686c6a",
+      "path": "resources/evidence/publications/75.pdf",
+      "sha256": "85071a0d39260885d9c8f62ecc1fd19f214ce5b93abebf5c484f62fcdbfadd75"
+    },
+    {
+      "bytes": 610070,
+      "document_id": "76",
+      "git_blob": "adf2e3a419e602fc6835de59cbf20da8a1288a87",
+      "path": "resources/evidence/publications/76.pdf",
+      "sha256": "f2c9106374df5b54aa2f22365094dec5f04e247f5abbf0c6e59cd4b65a73c520"
+    },
+    {
+      "bytes": 1405472,
+      "document_id": "77",
+      "git_blob": "966d7581b769db35898c18fab6b4be9f2b4d9af9",
+      "path": "resources/evidence/publications/77.pdf",
+      "sha256": "9f9736913573e32c8d9ca1067cc6a91f46d4fbe96b83a4daa3436f90f1c3eeaa"
+    },
+    {
+      "bytes": 1131348,
+      "document_id": "78",
+      "git_blob": "3f794daeaec2cb2892d848d88aacbf00b2882803",
+      "path": "resources/evidence/publications/78.pdf",
+      "sha256": "86c6df48e8ef09a9b40c87ae54e42364e92bc14e7c52b3d94df43628ed1f34f3"
+    },
+    {
+      "bytes": 4682347,
+      "document_id": "79",
+      "git_blob": "a3d6f6283fbe354cd67ddb8dfb1d2a9a7bd50526",
+      "path": "resources/evidence/publications/79.pdf",
+      "sha256": "b86a0ec0049a70f7d25a98f5f35489bbdbe4e57b7974574e64ed1c2b07f79037"
+    },
+    {
+      "bytes": 3109634,
+      "document_id": "80",
+      "git_blob": "3b62ae424b54ca4e76b00a14a2a9dbcfc73f20ed",
+      "path": "resources/evidence/publications/80.pdf",
+      "sha256": "101620d7a6b793ce23e2431b99bdefde5843328e0e8520ef3a2714605fed0664"
+    },
+    {
+      "bytes": 543210,
+      "document_id": "81",
+      "git_blob": "cc85185fdd2e2d5984873d3374c0a8f6d7780334",
+      "path": "resources/evidence/publications/81.pdf",
+      "sha256": "7bbd80d4b3d9cf979e39d97aa54ffcff08122d8975c510e094403515e5297711"
+    },
+    {
+      "bytes": 1107363,
+      "document_id": "82",
+      "git_blob": "f7da50eff2a5a04b84162e797ce8e73eaad491d9",
+      "path": "resources/evidence/publications/82.pdf",
+      "sha256": "9431278ab248123dfabc4c7d69a58a2221d89bb4a207ebb8434f16af05bfdcca"
+    },
+    {
+      "bytes": 2107518,
+      "document_id": "83",
+      "git_blob": "9fdfb99d496807be87a367c724e0419424d37422",
+      "path": "resources/evidence/publications/83.pdf",
+      "sha256": "27a5a9e4f7222f152b620c8c767b436fade7dcbfaebb5dd9aa0da058297db1ac"
+    },
+    {
+      "bytes": 2504779,
+      "document_id": "84",
+      "git_blob": "69bbd826dc3775005581b52d3e835c78f2824df0",
+      "path": "resources/evidence/publications/84.pdf",
+      "sha256": "e1109c6df14d451dfcd5be498f9226f393ec56fbb6942a460d030dfab393f424"
+    },
+    {
+      "bytes": 1417022,
+      "document_id": "85",
+      "git_blob": "7e869b2afa06cd54ea42097054a704df3e5acfd7",
+      "path": "resources/evidence/publications/85.pdf",
+      "sha256": "c960b8081f1459f07ddfbf5921cab5bb81752417cc9be9cf6f30328cb8945239"
+    }
+  ],
+  "selection_rationale": "Existing SCALE-97 calibration/known-data records only; retain all 97 concepts and each concept's 3 planned pairs (291), exactly the RET-013 grid. RET-010 scores the 35 evaluable concepts and reports the remaining 62 as not evaluable. 60 previously exposed PDFs; not source-disjoint validation or a generalization estimate. RET-013 same-data technical dry run must be disclosed; local Stage B outputs are never cited or used.",
+  "status": "ACCEPTED",
+  "study": {
+    "path": "resources/profiles/experiments/PROF-021-scale97/receipts/inputs/scale97-two-model-agreement-prefreeze-v01.json",
+    "sha256": "6ccc61dd627626670350f65964eee514a5ce64312a744f7834e5a3af9bde4f52"
+  }
+}

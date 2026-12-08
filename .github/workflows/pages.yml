@@ -44,10 +44,10 @@ jobs:
       - name: Rebuild and byte-compare all approved public outputs
         run: |
           set -euo pipefail
-          PYTHONPATH=src python -m unittest discover -s tests/build -v
+          PYTHONPATH=src python -m unittest discover -s tests/vocabulary/build -v
           python -m revmeta build --require-complete --output /tmp/revmeta-pages-clean
           for file in index.html vocabulary.ttl vocabulary.jsonld mappings.sssom.tsv mappings.sssom.ttl alignments.ttl decision-states.ttl manifest.json; do
-            cmp "resources/outputs/vocabulary/$file" "/tmp/revmeta-pages-clean/$file"
+            cmp "resources/vocabulary/outputs/$file" "/tmp/revmeta-pages-clean/$file"
           done
       - name: Stage verified static site; block provisional documentation
         run: |

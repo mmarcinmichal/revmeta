@@ -1,0 +1,2337 @@
+{
+  "concepts": [
+    {
+      "term": "revmeta:hasPublicationFunction.SurveyFunction",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal publication function that explicitly presents the article as a survey or field-organizing survey and materially realizes that role.",
+          "type": "definition",
+          "variant_id": "hasPublicationFunction.SurveyFunction.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A core purpose of the publication is to openly frame itself as a survey of a research area or a survey that structures the field, and it genuinely carries out that function in its content.",
+          "type": "paraphrase",
+          "variant_id": "hasPublicationFunction.SurveyFunction.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The paper's main job is to say outright that it is a review of a research area or one that maps out the field, and it actually does that reviewing in what it covers.",
+          "type": "plain_language",
+          "variant_id": "hasPublicationFunction.SurveyFunction.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal publication function that explicitly structures, prioritizes, or formulates multiple future research directions or questions as a major purpose of the publication.",
+          "type": "definition",
+          "variant_id": "hasPublicationFunction.AgendaSettingFunction.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A core role of the article is to clearly lay out, rank, or shape several open questions or avenues for upcoming studies as one of its main aims.",
+          "type": "paraphrase",
+          "variant_id": "hasPublicationFunction.AgendaSettingFunction.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review whose main job includes spelling out, organizing, or ranking the key questions and directions that future studies should tackle.",
+          "type": "plain_language",
+          "variant_id": "hasPublicationFunction.AgendaSettingFunction.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal publication function that presents the planned methods or protocol for a review or synthesis before or independently of reporting completed review findings.",
+          "type": "definition",
+          "variant_id": "hasPublicationFunction.ProtocolFunction.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A key role a publication can serve is laying out the intended approach or protocol for a review or synthesis, either ahead of the finished results or on its own without them.",
+          "type": "paraphrase",
+          "variant_id": "hasPublicationFunction.ProtocolFunction.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An article whose main job is to describe how a review will be done, published before the review is finished or without any results at all.",
+          "type": "plain_language",
+          "variant_id": "hasPublicationFunction.ProtocolFunction.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A review design explicitly conducted as a scoping review to map the extent, characteristics, concepts, or evidence landscape of a field.",
+          "type": "definition",
+          "variant_id": "hasReviewDesign.ScopingReviewDesign.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review carried out deliberately as a scoping review, aiming to chart the breadth, features, key ideas, or overall body of evidence within a research area.",
+          "type": "paraphrase",
+          "variant_id": "hasReviewDesign.ScopingReviewDesign.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review done on purpose as a scoping review, meant to give a broad picture of what work exists, what it covers, and what main ideas appear in a field.",
+          "type": "plain_language",
+          "variant_id": "hasReviewDesign.ScopingReviewDesign.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A quantitative synthesis method that statistically combines effect estimates or comparable quantitative results across studies.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.MetaAnalysis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A technique for pooling numerical findings or effect measures from multiple studies into a single statistical summary.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.MetaAnalysis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of using statistics to add together the results of many separate studies to get one overall answer.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.MetaAnalysis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A review design in which the publication frames the review itself as systematic and realizes that framing through an explicit, structured/reproducible evidence search or retrieval process plus explicit screening/selection/eligibility decisions for a bounded evidence set.",
+          "type": "definition",
+          "variant_id": "hasReviewDesign.SystematicReviewDesign.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article that presents itself as a systematic review and actually carries out that approach by documenting a transparent, repeatable search for evidence within defined limits, along with clearly stated criteria for deciding which studies are included or excluded.",
+          "type": "paraphrase",
+          "variant_id": "hasReviewDesign.SystematicReviewDesign.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review paper that calls itself systematic and backs that up by showing exactly how it looked for studies in a set, repeatable way and clearly explains which studies it kept and which it left out.",
+          "type": "plain_language",
+          "variant_id": "hasReviewDesign.SystematicReviewDesign.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A substantive synthesis method that systematically maps the included evidence across explicit categories, dimensions, or cells and interprets corpus-level distributions, patterns, concentrations, or gaps produced by that mapping.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.DescriptiveMappingSynthesis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A synthesis approach in which the gathered studies are organized into predefined groups or categories, and the overall spread, clustering, and missing areas of that arrangement are then analyzed and interpreted.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.DescriptiveMappingSynthesis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of reviewing research by sorting all the studies into clear groups and then looking at where the evidence piles up, what patterns appear, and what topics are missing.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.DescriptiveMappingSynthesis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:producesOutputArtifact.EvidenceMap",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A discrete structured representation of the distribution of evidence across defined dimensions or questions, intended to show coverage, concentration, and/or gaps; an ordinary results table is insufficient.",
+          "type": "definition",
+          "variant_id": "producesOutputArtifact.EvidenceMap.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A distinct organized display showing how evidence is spread across specified categories or questions, meant to reveal where studies are plentiful, clustered, or missing; a simple results table does not qualify.",
+          "type": "paraphrase",
+          "variant_id": "producesOutputArtifact.EvidenceMap.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A clear, organized picture of where the research evidence is spread out across set topics or questions, showing what is well covered and what is missing; a plain results table is not enough.",
+          "type": "plain_language",
+          "variant_id": "producesOutputArtifact.EvidenceMap.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal explicitly claimed contribution that formulates and organizes multiple future research problems, questions, directions, or priorities into a coherent agenda.",
+          "type": "definition",
+          "variant_id": "claimsContributionType.ResearchAgendaContribution.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main stated contribution that lays out and arranges several upcoming research problems, questions, directions, or priorities into a unified agenda.",
+          "type": "paraphrase",
+          "variant_id": "claimsContributionType.ResearchAgendaContribution.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The paper's main stated contribution is putting together many future research questions, problems, or priorities into one clear plan for what to study next.",
+          "type": "plain_language",
+          "variant_id": "claimsContributionType.ResearchAgendaContribution.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An included source whose evidential role is to provide methodological knowledge, guidance, recommendations, reporting/conduct guidance, or method-focused evidence about how research, reviews, evidence synthesis, appraisal, measurement, or reporting should be designed or performed, where that methodological content materially contributes to the review synthesis.",
+          "type": "definition",
+          "variant_id": "hasEvidenceSourceRole.MethodologicalGuidanceSource.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A source counted in the review that supplies know-how, advice, standards, or method-centered evidence on how studies, syntheses, critical appraisal, measurement, or reporting ought to be carried out or structured, and whose contribution on these matters plays a substantive part in the review's synthesis.",
+          "type": "paraphrase",
+          "variant_id": "hasEvidenceSourceRole.MethodologicalGuidanceSource.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A paper or document included because it offers practical advice, rules, or examples about the right way to do research, reviews, checking quality, measuring things, or writing up results, and that advice actually helps shape the conclusions of the review.",
+          "type": "plain_language",
+          "variant_id": "hasEvidenceSourceRole.MethodologicalGuidanceSource.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A review design whose declared methodological purpose is systematic mapping/classification of a research area using an explicit systematic study-selection process.",
+          "type": "definition",
+          "variant_id": "hasReviewDesign.SystematicMappingDesign.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A type of review that aims to chart and categorize the literature within a field, following a clearly stated and systematic procedure for choosing which studies to include.",
+          "type": "paraphrase",
+          "variant_id": "hasReviewDesign.SystematicMappingDesign.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that sets out to map out and sort the existing research on a topic, using a clear and organized way of deciding which studies to include.",
+          "type": "plain_language",
+          "variant_id": "hasReviewDesign.SystematicMappingDesign.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Study",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A primary study treated as an analytical carrier/object whose study-level design, setting, quality, methodology, population, distribution, or other study-level characteristics are themselves materially synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Study.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An original investigation is handled as an item of analysis in its own right, with features at the level of the whole study—such as its design, context, rigor, methods, participants, or distribution—being substantively combined and examined.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Study.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A single research study is used as the thing being analyzed, where details about the study itself—like how it was done, where it took place, how good it was, or who was included—are combined and compared across studies.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Study.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.JournalArticle",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A scholarly article published in a journal.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.JournalArticle.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An academic paper that has appeared in a peer journal.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.JournalArticle.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A serious research article printed in a professional magazine for scholars.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.JournalArticle.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An included source whose semantic role is to report original primary research that contributes analyzable evidence to the review.",
+          "type": "definition",
+          "variant_id": "hasEvidenceSourceRole.PrimaryStudyReport.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A source included in the review that presents new empirical findings from a firsthand study, supplying data the review can analyze.",
+          "type": "paraphrase",
+          "variant_id": "hasEvidenceSourceRole.PrimaryStudyReport.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A study included in the review that reports its own original research and provides results the review can use for analysis.",
+          "type": "plain_language",
+          "variant_id": "hasEvidenceSourceRole.PrimaryStudyReport.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:claimsContributionType.FrameworkContribution",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal explicitly claimed contribution that introduces, substantially revises, or consolidates an organizing structure of concepts, components, relations, stages, or rules intended to guide analysis, design, evaluation, or understanding.",
+          "type": "definition",
+          "variant_id": "claimsContributionType.FrameworkContribution.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main stated contribution that presents, significantly modifies, or brings together a framework of ideas, parts, connections, phases, or guidelines meant to steer how analysis, design, assessment, or comprehension is carried out.",
+          "type": "paraphrase",
+          "variant_id": "claimsContributionType.FrameworkContribution.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The paper's key new idea is a way of organizing things—such as concepts, parts, steps, or rules—that helps people study, build, judge, or understand a topic, and this scheme is either brand new, heavily changed, or combined from earlier ones.",
+          "type": "plain_language",
+          "variant_id": "claimsContributionType.FrameworkContribution.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A discrete, identifiable organizing or analytical framework produced by the review, with defined components/relations/rules that can be independently referred to or reused beyond an ordinary summary table.",
+          "type": "definition",
+          "variant_id": "producesOutputArtifact.FrameworkArtifact.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A distinct, nameable structure for organizing or analyzing material that the review itself generates, made up of specified parts, connections, or operating rules, which others can point to or apply on its own rather than treating it as just another summary table.",
+          "type": "paraphrase",
+          "variant_id": "producesOutputArtifact.FrameworkArtifact.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A clear, separate framework that the review creates for sorting or making sense of things, with set pieces, links, or rules, that other people can use or refer to by itself, not just a plain table of findings.",
+          "type": "plain_language",
+          "variant_id": "producesOutputArtifact.FrameworkArtifact.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A process modifier indicating an intentionally ongoing review that is planned to be updated as new evidence becomes available.",
+          "type": "definition",
+          "variant_id": "hasUpdateMode.LivingUpdateMode.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review designed from the start to be a living one, with the authors intending to refresh it whenever new findings emerge.",
+          "type": "paraphrase",
+          "variant_id": "hasUpdateMode.LivingUpdateMode.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that is meant to keep going and be updated whenever new information comes out.",
+          "type": "plain_language",
+          "variant_id": "hasUpdateMode.LivingUpdateMode.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Dataset",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A data collection/corpus whose dataset-level types, properties, availability, distribution, composition, limitations, or use patterns are themselves materially synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Dataset.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that surveys a collection of datasets and synthesizes findings about what kinds of data they contain, how they are structured and shared, how complete or biased they are, and how they are actually used.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Dataset.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article that looks across many datasets and summarizes what they include, how easy they are to get and use, what their strengths and weaknesses are, and how researchers work with them.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Dataset.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A paper published in or as part of a scholarly conference/proceedings venue.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.ConferencePaper.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A work that appeared in the proceedings of an academic meeting or in a peer-reviewed conference publication.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.ConferencePaper.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An article that was printed in the collection of papers from a research conference.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.ConferencePaper.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An included source whose semantic role is to report a prior secondary synthesis such as a review or meta-analysis.",
+          "type": "definition",
+          "variant_id": "hasEvidenceSourceRole.SecondaryStudyReport.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A source included in the study that serves to describe an earlier work combining evidence, for instance a review or a meta-analysis.",
+          "type": "paraphrase",
+          "variant_id": "hasEvidenceSourceRole.SecondaryStudyReport.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A paper that is included because it talks about an earlier summary of research, like a review or a study that pooled results from many trials.",
+          "type": "plain_language",
+          "variant_id": "hasEvidenceSourceRole.SecondaryStudyReport.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:claimsContributionType.TaxonomyContribution",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal explicitly claimed contribution that introduces, substantially revises, or consolidates a structured classification scheme whose categories and organizing distinctions classify phenomena in the reviewed domain.",
+          "type": "definition",
+          "variant_id": "claimsContributionType.TaxonomyContribution.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main contribution the authors explicitly state, which presents, heavily reworks, or brings together a formal typology whose classes and key dividing lines sort the phenomena covered in the reviewed area.",
+          "type": "paraphrase",
+          "variant_id": "claimsContributionType.TaxonomyContribution.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The paper's clearly stated main contribution is offering, significantly changing, or pulling together a way of sorting things into groups, where those groups and the rules for dividing them organize the topics the review covers.",
+          "type": "plain_language",
+          "variant_id": "claimsContributionType.TaxonomyContribution.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A discrete classification scheme produced by the review that organizes domain entities or concepts into named categories using explicit distinctions, dimensions, or assignment principles.",
+          "type": "definition",
+          "variant_id": "producesOutputArtifact.TaxonomyArtifact.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that presents its own clearly defined grouping system, sorting the entities or ideas of a field into labeled classes based on stated criteria, features, or rules for assignment.",
+          "type": "paraphrase",
+          "variant_id": "producesOutputArtifact.TaxonomyArtifact.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article that comes up with its own way of sorting things in a field into named groups, explaining exactly what sets each group apart and how items are placed in them.",
+          "type": "plain_language",
+          "variant_id": "producesOutputArtifact.TaxonomyArtifact.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An evidence corpus containing both academic literature and substantively included grey/practice literature.",
+          "type": "definition",
+          "variant_id": "hasCorpusComposition.AcademicAndGreyLiteratureCorpus.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A body of gathered studies that combines peer-reviewed scholarly works with grey or practice-based materials that were meaningfully incorporated.",
+          "type": "paraphrase",
+          "variant_id": "hasCorpusComposition.AcademicAndGreyLiteratureCorpus.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A collection of research used for a review that includes both formal published studies and other useful materials like reports or real-world documents.",
+          "type": "plain_language",
+          "variant_id": "hasCorpusComposition.AcademicAndGreyLiteratureCorpus.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A process modifier indicating that the review deliberately uses an accelerated or rapid review approach.",
+          "type": "definition",
+          "variant_id": "hasExecutionMode.RapidExecutionMode.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A modifier showing the review was intentionally carried out using a sped-up or fast-track method.",
+          "type": "paraphrase",
+          "variant_id": "hasExecutionMode.RapidExecutionMode.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The review was done on purpose in a quicker, faster way than usual.",
+          "type": "plain_language",
+          "variant_id": "hasExecutionMode.RapidExecutionMode.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasRegistrationStatus.Registered",
+      "variants": [
+        {
+          "author": "human",
+          "text": "The review investigation is explicitly registered in a review registry or comparable formal registration system.",
+          "type": "definition",
+          "variant_id": "hasRegistrationStatus.Registered.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The review study has been formally recorded beforehand in a dedicated registry or an equivalent official registration platform.",
+          "type": "paraphrase",
+          "variant_id": "hasRegistrationStatus.Registered.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The review was officially listed in advance in a registry or a similar formal system that keeps track of planned reviews.",
+          "type": "plain_language",
+          "variant_id": "hasRegistrationStatus.Registered.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A computational or technical procedure, technique, strategy, or algorithmic approach for transforming inputs or solving a domain task that is itself materially compared, classified, evaluated, or synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Algorithm.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A computational or technical method, technique, strategy, or algorithmic way of turning inputs into outputs or handling a task in a field, where the method itself is directly compared, categorized, assessed, or brought together in synthesis.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Algorithm.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A computer-based or technical way of doing a job or turning inputs into results, where the review actually compares, sorts, judges, or combines those methods with each other.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Algorithm.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A method for conducting research, evaluation, measurement, evidence synthesis, or empirical investigation that is itself materially compared, classified, appraised, or synthesized. It does not include domain technical/computational techniques merely because authors call them methods or approaches.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.ResearchMethod.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "Reviews in which a research, evaluation, measurement, evidence-synthesis, or empirical approach is itself substantially compared, categorized, judged, or combined, excluding domain-specific technical or computational procedures that authors simply label as methods or approaches.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.ResearchMethod.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "Reviews that look closely at how a way of doing research, testing, measuring, or gathering evidence is itself examined, sorted, rated, or brought together, but not reviews about specialized tools or techniques that writers just happen to call methods.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.ResearchMethod.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A computational or machine-learning model family or model instance treated as a material object of comparison, characterization, or synthesis.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.ComputationalModel.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A family or specific instance of computational or machine-learning models that is handled as a concrete subject for comparison, characterization, or synthesis.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.ComputationalModel.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A computer or machine-learning model, either a whole type of model or one particular model, studied as a thing in itself to compare, describe, or pull together findings about.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.ComputationalModel.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A quantitative effect/performance estimate or comparable normalized quantitative result that is itself extracted, compared, or aggregated across sources.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.EffectEstimate.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A numerical measure of effect or performance, or an equivalent standardized quantitative outcome, that has been pulled out of, contrasted with, or combined across multiple studies.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.EffectEstimate.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A number showing how well something works or how big an effect is, or a similar adjusted score, that researchers take from different studies to compare or combine them.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.EffectEstimate.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Indicator",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A metric, indicator, criterion, index, score, or other operational quantity/dimension that is itself materially compared, categorized, evaluated, or synthesized across the reviewed corpus.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Indicator.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A measure, indicator, standard, index, rating, or other operational quantity or dimension that is itself substantively compared, grouped, judged, or brought together across the body of work being reviewed.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Indicator.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A number, score, or measuring tool that the review itself directly compares, sorts, judges, or combines across the studies it looks at.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Indicator.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Framework",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A conceptual, methodological, evaluative, or organizational framework from the reviewed domain that is itself materially compared, classified, mapped, or appraised as an organizing structure.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Framework.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A framework drawn from the field under review—whether conceptual, methodological, evaluative, or organizational—that is itself substantially compared, categorized, mapped, or assessed and used as the structuring device for the review.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Framework.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article where the main organizing scheme is an existing idea, method, evaluation approach, or classification from the field, and that scheme is itself closely examined, compared, sorted, or judged.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Framework.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool",
+      "variants": [
+        {
+          "author": "human",
+          "text": "Executable software, toolkit, library, platform, package, application, or operational software framework that is itself materially compared, classified, evaluated, or synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.SoftwareTool.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review in which runnable software—such as a tool, library, platform, package, application, or working framework—is itself the subject of substantive comparison, categorization, assessment, or synthesis.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.SoftwareTool.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article where actual working software, like a program, app, toolkit, or platform, is directly compared, sorted into groups, judged, or summarized.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.SoftwareTool.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Standard",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A technical, methodological, professional, reporting, or regulatory standard whose requirements/content/structure are themselves materially compared, mapped, appraised, or synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Standard.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review in which the actual requirements, content, or structure of a technical, methodological, professional, reporting, or regulatory standard are themselves substantially compared, mapped, appraised, or synthesized.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Standard.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article that looks closely at what official rules or guidelines say, comparing or judging their requirements and how they are written.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Standard.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A prior review publication whose review-level design, scope, quality, methods, coverage, or conclusions are themselves materially compared/appraised/mapped as review objects.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.ExistingReview.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An earlier published review that is itself taken as the subject of analysis, being substantially evaluated, compared, or charted in terms of its design, breadth, rigor, approach, extent, or findings.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.ExistingReview.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article that other researchers study and judge, looking at how it was done, how thorough it is, and what it concluded.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.ExistingReview.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A prior survey publication whose survey-level scope, organization, coverage, methods, or features are directly compared, classified, appraised, or synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.ExistingSurvey.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An earlier review article that is directly compared, categorized, evaluated, or brought together with respect to its breadth, structure, coverage, approach, or characteristics.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.ExistingSurvey.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review paper published before that is directly compared, grouped, judged, or combined based on how wide it is, how it is organized, what it includes, how it was done, or its features.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.ExistingSurvey.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Architecture",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A system, software, model, or technical architecture treated as a material object of comparison, classification, or synthesis.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Architecture.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A tool, program, model, or technical design examined as a concrete artifact for the purposes of comparing, categorizing, or synthesizing across studies.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Architecture.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A piece of technology, like software or a system, that is looked at as a real thing to be compared, grouped, or summarized in a review.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Architecture.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A benchmark, benchmark suite/task, or dataset functioning as an evaluative reference whose benchmark role, coverage, design, usage, or comparative properties are themselves materially synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Benchmark.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A test set, testing task, or collection of such tasks that serves as a standard of comparison, where the way it is built, what it spans, how it is employed, or how it stacks up against alternatives is itself substantively examined and brought together.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Benchmark.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A standard test or dataset used to measure how well things perform, where the review itself seriously discusses what that test covers, how it was made, or how it compares with other tests.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Benchmark.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A distinct research tradition, paradigm, school, or lineage that is itself compared or synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.ResearchTradition.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A separate scholarly tradition, framework, movement, or line of thought that is the object of comparison or synthesis in the review.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.ResearchTradition.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A particular way of thinking or school of work in a field that the review compares or brings together.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.ResearchTradition.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata",
+      "variants": [
+        {
+          "author": "human",
+          "text": "Publication-level metadata (for example year, venue, authorship, citation, keyword, affiliation, or publication counts) that are materially aggregated, modeled, compared, or interpreted across the corpus.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.BibliographicMetadata.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "Studies that aggregate, model, compare, or interpret publication-level information such as years, venues, authors, citations, keywords, affiliations, or output counts across the body of literature.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.BibliographicMetadata.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "Reviews that collect and analyze facts about published papers, like when and where they appeared, who wrote them, how often they are cited, or how many were published, across a whole field.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.BibliographicMetadata.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Concept",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A concept, construct, term, or definition that is itself compared, synthesized, clarified, or organized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Concept.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "Reviews where the focus is a concept, construct, or definition that is itself being compared, synthesized, clarified, or organized.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Concept.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "Review articles about an idea or term that gets compared, pulled together, explained, or sorted out.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Concept.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Theory",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A theory or theoretical model that is itself compared, evaluated, synthesized, or mapped.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Theory.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A framework or conceptual model serving as the object of comparison, assessment, integration, or charting within the review.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Theory.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A set of ideas or an explanatory model that the review looks at directly, checking it against others, judging it, pulling it together, or laying out how it works.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Theory.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Finding",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A propositional result, conclusion, qualitative theme, interpretation, or source-level finding that is itself compared/integrated across sources as finding content.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Finding.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A claim, result, conclusion, qualitative theme, interpretation, or finding reported at the source level that serves as the content being compared or brought together across different studies.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Finding.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A result, conclusion, or idea taken from individual studies that the review pulls together and compares across those studies as part of its findings.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Finding.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An intervention, service, programme, policy implementation, or organized practice intervention that is itself compared, characterized, evaluated, or synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.InterventionOrProgramme.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An intervention, service, programme, policy rollout, or structured practice that is the actual subject being compared, described, assessed, or brought together in a synthesis.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.InterventionOrProgramme.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A treatment, service, plan, policy, or organized way of doing things that is itself the thing being looked at, compared, judged, or summed up.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.InterventionOrProgramme.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A causal, explanatory, behavioral, organizational, or realist mechanism that is itself analyzed or synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Mechanism.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "Reviews that examine or bring together causal, explanatory, behavioral, organizational, or realist mechanisms as the object of analysis.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Mechanism.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "Review articles that study or combine explanations of how or why something works, such as causes, behaviors, or how things are organized.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Mechanism.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Repository",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A repository, archive, registry, or comparable collection service that is itself compared, characterized, or evaluated.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Repository.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An evaluation or comparison of a repository, archive, registry, or similar collection service as the subject of study.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Repository.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that looks at a place or service that stores or collects things, such as a database or registry, and judges or compares it.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Repository.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A taxonomy or classification scheme from the reviewed literature that is itself compared, evaluated, mapped, or synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Taxonomy.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A categorization framework or typology drawn from the studies under review that is itself the object of comparison, assessment, mapping, or integration.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Taxonomy.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of sorting or grouping things from past studies that the review itself examines, judges, organizes, or brings together.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Taxonomy.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.Practice",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A professional, organizational, engineering, clinical, or operational practice that is itself compared, classified, or synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.Practice.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review focused on a professional, organizational, engineering, clinical, or operational practice where the practice itself is the subject being compared, classified, or synthesized.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.Practice.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article about a work practice or activity from fields like business, engineering, medicine, or operations, where that practice is what gets compared, sorted into categories, or brought together and summarized.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.Practice.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A scale, questionnaire, rubric, rating system, assessment instrument, or other structured instrument used to generate measurements and itself materially compared, appraised, or synthesized.",
+          "type": "definition",
+          "variant_id": "hasAnalyticalObjectType.MeasurementInstrument.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A structured tool such as a scale, questionnaire, rubric, rating scheme, or assessment device that produces measurements and is itself meaningfully evaluated, appraised, or brought together in synthesis.",
+          "type": "paraphrase",
+          "variant_id": "hasAnalyticalObjectType.MeasurementInstrument.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A measuring tool like a checklist, survey, or scoring guide that is used to take measurements and is also itself seriously judged or compared in the review.",
+          "type": "plain_language",
+          "variant_id": "hasAnalyticalObjectType.MeasurementInstrument.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.Preprint",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A manuscript publicly disseminated before or without formal version-of-record publication.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.Preprint.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A paper made available to the public either ahead of its officially published version or in place of one.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.Preprint.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A piece of writing shared openly before it is formally published, or instead of being formally published.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.Preprint.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.Thesis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A dissertation or thesis submitted for an academic degree.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.Thesis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A long research paper written to earn a university degree, such as a doctoral or master's thesis.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.Thesis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A big final paper a student writes to finish their degree at a college or university.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.Thesis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A formal technical or research report issued outside ordinary journal/conference publication.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.TechnicalReport.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An official technical or research document released through channels other than standard journal or conference publishing.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.TechnicalReport.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An official report about research or technical work that was published somewhere other than a regular academic journal or conference.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.TechnicalReport.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.WhitePaper",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An authoritative or policy/industry-oriented white paper used as an included source.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.WhitePaper.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A respected or policy- and industry-focused white paper that was counted among the sources included in the review.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.WhitePaper.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A trusted white paper, often written for government or business audiences, that was used as one of the sources in the review.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.WhitePaper.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.Guideline",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A formal guideline or recommendations document used as an included source.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.Guideline.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An official set of rules or suggested practices, published as guidance, that is counted among the sources included in the review.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.Guideline.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An official document that gives rules or advice on how to do something, which is one of the sources included in the review.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.Guideline.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An editorial, commentary, viewpoint, or comparable short opinion/interpretive publication used as an included source.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.EditorialCommentary.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A brief opinion or interpretive piece, such as an editorial, commentary, or viewpoint, that was counted among the sources included.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.EditorialCommentary.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A short article where the authors share their own views or interpretation, like an editorial or commentary, that was used as one of the included sources.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.EditorialCommentary.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.BlogPost",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A blog or web-post publication used as an included source.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.BlogPost.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An online journal entry or website post that was taken in as a source for the review.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.BlogPost.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A post on a website or blog that was used as one of the sources.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.BlogPost.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A book or book chapter used as an included source.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.BookOrChapter.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A monograph or a chapter within one that was counted among the sources included in the review.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.BookOrChapter.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A whole book or just one chapter from a book that was used as a source in the review.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.BookOrChapter.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.Documentation",
+      "variants": [
+        {
+          "author": "human",
+          "text": "Technical, software, platform, API, or other formal documentation used as an included source.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.Documentation.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "Formal materials such as technical guides, software manuals, platform descriptions, API references, or similar official documentation counted among the sources included.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.Documentation.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "Official written materials like technical guides, software manuals, platform or API documents, or other formal paperwork were used as a source that was included.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.Documentation.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.Standard",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A formal technical, professional, or regulatory standard used as an included source.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.Standard.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An official technical, occupational, or rule-setting standard that was treated as a source included in the review.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.Standard.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An official rule or guideline from a technical field, a profession, or a regulator that was counted as one of the sources used in the review.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.Standard.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A manual describing the operation, delivery, or procedures of a programme/intervention used as an included source.",
+          "type": "definition",
+          "variant_id": "hasSourceDocumentType.ProgrammeManual.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A handbook that explains how a programme or intervention is run, delivered, or carried out, which was included as a source in the review.",
+          "type": "paraphrase",
+          "variant_id": "hasSourceDocumentType.ProgrammeManual.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A guidebook that shows how a program or treatment is supposed to be done or given, used as one of the sources in the review.",
+          "type": "plain_language",
+          "variant_id": "hasSourceDocumentType.ProgrammeManual.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A substantive synthesis method that integrates evidence across sources through a deliberate narrative procedure. An explicit narrative-synthesis statement plus a described cross-source organization/integration step is sufficient; narrative prose alone is not.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.NarrativeSynthesis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A method of combining findings from multiple studies in a structured narrative way; reviews qualify if they state they used narrative synthesis and explain how they organized or integrated information across sources, but not if they only present narrative text.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.NarrativeSynthesis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of pulling together results from different studies into one overall story. A review counts if it says it used this kind of narrative combining and describes how it brought the studies together, but simply writing in paragraphs does not count.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.NarrativeSynthesis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A synthesis method that develops or synthesizes themes across qualitative or textual evidence.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.ThematicSynthesis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An approach to combining findings that builds or integrates themes from qualitative or written sources.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.ThematicSynthesis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of pulling together main ideas or themes from studies based on people's words or written texts.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.ThematicSynthesis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A synthesis method that systematically codes, organizes, maps, or interprets evidence across sources through an explicit analytical/a priori framework.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.FrameworkSynthesis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An approach for combining findings from multiple studies in which the evidence is coded, arranged, charted, or interpreted according to a framework that is set out in advance.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.FrameworkSynthesis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of pulling together research from many sources by sorting and making sense of it using a plan or set of categories decided before starting.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.FrameworkSynthesis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A qualitative synthesis method explicitly described as qualitative meta-synthesis or an equivalent meta-synthetic procedure.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.QualitativeMetaSynthesis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A qualitative approach to combining study findings that is explicitly labeled as qualitative meta-synthesis or described using a comparable meta-synthetic technique.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.QualitativeMetaSynthesis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of pulling together results from qualitative studies that the authors call a meta-synthesis or something very similar.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.QualitativeMetaSynthesis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A synthesis method that explicitly integrates quantitative and qualitative evidence or synthesis components within one mixed-methods synthesis.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.MixedMethodsSynthesis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review approach that brings together numerical and non-numerical findings, or their corresponding synthesis elements, in a single combined synthesis.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.MixedMethodsSynthesis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of doing a review that combines number-based results and word-based results together in one overall summary.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.MixedMethodsSynthesis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A synthesis method that explains how outcomes arise through mechanisms in contexts using realist synthesis logic.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.RealistSynthesis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An approach to combining research findings that shows how results come about by examining the underlying processes within particular settings, following realist synthesis principles.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.RealistSynthesis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of pulling together studies to explain how and why certain results happen, by looking at what causes them and the situations they occur in, using realist synthesis thinking.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.RealistSynthesis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A substantive bibliometric/scientometric or network synthesis that integrates publication/citation/co-authorship/co-word or related metadata to characterize corpus-level structure, relationships, or trends; routine publication counts alone are insufficient.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.BibliometricNetworkSynthesis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that synthesizes bibliographic metadata such as citations, co-authorship links, or co-word patterns to map large-scale structure, connections, or shifts across a body of literature, going beyond simple tallies of publications.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.BibliometricNetworkSynthesis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that looks at patterns in things like who cites whom, who writes papers together, or which words appear together across many studies to show how a research field is organized or changing, rather than just counting how many papers were published.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.BibliometricNetworkSynthesis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A synthesis method that compares and integrates the narratives, paradigms, or trajectories of distinct research traditions.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.MetaNarrativeSynthesis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An approach to synthesizing literature that examines and brings together the stories, guiding frameworks, or developmental paths of separate scholarly traditions.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.MetaNarrativeSynthesis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of reviewing research that looks at how different fields of study tell their stories, use their core ideas, or change over time, and combines those accounts.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.MetaNarrativeSynthesis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A synthesis method using explicit qualitative content-analysis procedures to code and interpret textual material across the evidence corpus.",
+          "type": "definition",
+          "variant_id": "usesSynthesisMethod.QualitativeContentAnalysis.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review approach that applies clearly stated qualitative content-analysis techniques to code and make sense of written material drawn from the full set of included studies.",
+          "type": "paraphrase",
+          "variant_id": "usesSynthesisMethod.QualitativeContentAnalysis.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A way of combining research findings where the reviewers use a clear, step-by-step method to label and interpret the written content of all the studies they gathered.",
+          "type": "plain_language",
+          "variant_id": "usesSynthesisMethod.QualitativeContentAnalysis.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An included source whose semantic role is an existing survey publication that is itself analyzed by the current review/survey.",
+          "type": "definition",
+          "variant_id": "hasEvidenceSourceRole.ExistingSurvey.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A source included in the review that is a previously published overview, and that the current survey examines as part of its own analysis.",
+          "type": "paraphrase",
+          "variant_id": "hasEvidenceSourceRole.ExistingSurvey.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "An older review article that the new review looks at and studies as part of its work.",
+          "type": "plain_language",
+          "variant_id": "hasEvidenceSourceRole.ExistingSurvey.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An included source whose evidential role is to contribute practitioner, professional, operational, organizational, policy/practice, or other practice-origin knowledge/data substantively to the synthesis, regardless of document format.",
+          "type": "definition",
+          "variant_id": "hasEvidenceSourceRole.PracticeBasedSource.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A source included in the review that mainly adds knowledge or data coming from real-world practice—such as insights from practitioners, professionals, operational settings, organizations, or policy and practice contexts—to the synthesis, no matter what type of document it is.",
+          "type": "paraphrase",
+          "variant_id": "hasEvidenceSourceRole.PracticeBasedSource.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A study or document used in the review because it provides real information from people or groups who actually do the work, like professionals, organizations, or policy makers, regardless of its format.",
+          "type": "plain_language",
+          "variant_id": "hasEvidenceSourceRole.PracticeBasedSource.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:claimsContributionType.ConceptualContribution",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal explicitly claimed contribution consisting of conceptual clarification, synthesis, integration, reframing, or a conceptual model where no more specific controlled contribution type adequately captures the claimed value.",
+          "type": "definition",
+          "variant_id": "claimsContributionType.ConceptualContribution.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review whose main stated contribution is conceptual work—clarifying, synthesizing, integrating, or reframing ideas, or proposing a conceptual model—when no narrower categorized contribution type fits the value the authors claim.",
+          "type": "paraphrase",
+          "variant_id": "claimsContributionType.ConceptualContribution.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article that says its main point is to explain, pull together, or reorganize ideas, or to offer a new way of thinking about a topic, when none of the more specific standard contribution labels really fits what the authors say they offer.",
+          "type": "plain_language",
+          "variant_id": "claimsContributionType.ConceptualContribution.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:claimsContributionType.MethodologicalContribution",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal explicitly claimed contribution that introduces, adapts, systematizes, or critically develops a method, procedure, protocol, or methodological approach as scholarly value added by the review.",
+          "type": "definition",
+          "variant_id": "claimsContributionType.MethodologicalContribution.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main contribution the review openly states it makes, where it presents, modifies, organizes, or critically advances a technique, process, protocol, or methodological framework as the added scholarly value of the article.",
+          "type": "paraphrase",
+          "variant_id": "claimsContributionType.MethodologicalContribution.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The review says its main new offering is a way of doing research: it either presents, changes, organizes, or improves a method or procedure, and this is what the paper adds to knowledge.",
+          "type": "plain_language",
+          "variant_id": "claimsContributionType.MethodologicalContribution.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal explicitly claimed contribution that proposes or develops an engineered/design solution—such as an architecture, prototype, reference design, or design specification—as scholarly value added by the review.",
+          "type": "definition",
+          "variant_id": "claimsContributionType.DesignArtifactContribution.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main contribution the review openly states it makes, where the added scholarly value lies in putting forward or advancing a designed or engineered artifact, for example an architecture, prototype, reference design, or specification.",
+          "type": "paraphrase",
+          "variant_id": "claimsContributionType.DesignArtifactContribution.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The review says one of its main new contributions is coming up with or improving a practical design or built solution, like a system layout, working model, example design, or detailed plan.",
+          "type": "plain_language",
+          "variant_id": "claimsContributionType.DesignArtifactContribution.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:claimsContributionType.BenchmarkContribution",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal explicitly claimed contribution that introduces or substantially develops a benchmark, benchmarking protocol, evaluation suite, or comparable standardized resource for comparative evaluation.",
+          "type": "definition",
+          "variant_id": "claimsContributionType.BenchmarkContribution.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main stated contribution that creates or significantly advances a benchmark, benchmarking procedure, evaluation suite, or similar standardized resource intended for comparative assessment.",
+          "type": "paraphrase",
+          "variant_id": "claimsContributionType.BenchmarkContribution.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The paper's main stated contribution is that it builds or greatly improves a standard test set, testing procedure, or evaluation toolkit used to compare different methods.",
+          "type": "plain_language",
+          "variant_id": "claimsContributionType.BenchmarkContribution.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:claimsContributionType.ResourceContribution",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal explicitly claimed contribution that provides a reusable research asset—such as a curated dataset, repository, codebase, tool, registry, or structured reference collection—beyond ordinary supplementary material.",
+          "type": "definition",
+          "variant_id": "claimsContributionType.ResourceContribution.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main contribution the authors explicitly state they are making, which yields a reusable resource for research—like a curated dataset, software repository, tool, registry, or organized collection of references—going beyond what typical supplementary materials offer.",
+          "type": "paraphrase",
+          "variant_id": "claimsContributionType.ResourceContribution.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The paper clearly says one of its main outputs is something other researchers can reuse, such as a dataset, software, a tool, a registry, or an organized set of references, rather than just extra files attached to the paper.",
+          "type": "plain_language",
+          "variant_id": "claimsContributionType.ResourceContribution.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal explicitly claimed contribution that advances a structured thesis, critique, position, or reasoned argument derived from the review synthesis rather than merely reporting evidence.",
+          "type": "definition",
+          "variant_id": "claimsContributionType.ArgumentativeContribution.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review whose main stated contribution is an original structured argument, critique, or position built from its synthesis of the literature, going beyond simply summarizing the evidence.",
+          "type": "paraphrase",
+          "variant_id": "claimsContributionType.ArgumentativeContribution.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article that makes its central point by putting forward its own reasoned argument or critique based on the studies it pulls together, instead of just listing what the studies found.",
+          "type": "plain_language",
+          "variant_id": "claimsContributionType.ArgumentativeContribution.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A discrete conceptual model produced by the review that represents concepts/entities and meaningful relationships among them; a simple list or category table is insufficient.",
+          "type": "definition",
+          "variant_id": "producesOutputArtifact.ConceptualModelArtifact.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A distinct theoretical framework the review develops, showing the key ideas or entities involved and how they meaningfully connect to one another, going beyond merely enumerating items or sorting them into categories.",
+          "type": "paraphrase",
+          "variant_id": "producesOutputArtifact.ConceptualModelArtifact.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A specific picture or framework the review puts together that shows the main ideas or things involved and how they are meaningfully linked, rather than just listing them or grouping them in a table.",
+          "type": "plain_language",
+          "variant_id": "producesOutputArtifact.ConceptualModelArtifact.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:producesOutputArtifact.DesignArtifact",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A discrete engineered or design-oriented output produced by the review, such as an architecture, prototype, reference design, design specification, or comparable solution with identity beyond descriptive analysis.",
+          "type": "definition",
+          "variant_id": "producesOutputArtifact.DesignArtifact.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A distinct design-focused or engineered artifact that the review delivers, for example an architecture, prototype, reference design, or design specification, having an identity that goes beyond merely describing or analyzing existing work.",
+          "type": "paraphrase",
+          "variant_id": "producesOutputArtifact.DesignArtifact.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The review comes up with its own concrete design-related product, like a system layout, working model, sample design, or set of design requirements, rather than just summarizing what others have done.",
+          "type": "plain_language",
+          "variant_id": "producesOutputArtifact.DesignArtifact.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A discrete reusable benchmark, evaluation suite, benchmarking protocol, or reference resource produced by the review to support standardized comparison or evaluation.",
+          "type": "definition",
+          "variant_id": "producesOutputArtifact.BenchmarkArtifact.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A self-contained, reusable test set, evaluation toolkit, assessment procedure, or reference material that the review creates to enable consistent side-by-side comparison or appraisal.",
+          "type": "paraphrase",
+          "variant_id": "producesOutputArtifact.BenchmarkArtifact.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A ready-to-use test, scoring tool, measuring method, or reference guide that the review puts together so things can be judged and compared in the same standard way.",
+          "type": "plain_language",
+          "variant_id": "producesOutputArtifact.BenchmarkArtifact.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:producesOutputArtifact.ResearchResource",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A discrete reusable research asset produced or released with the review, such as a curated dataset, codebase, repository, tool, registry, or structured reference collection that has identity beyond ordinary supplementary material.",
+          "type": "definition",
+          "variant_id": "producesOutputArtifact.ResearchResource.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A distinct, reusable research output created or made available alongside the review, for example a curated dataset, software, repository, tool, registry, or organized reference collection, with an identity that goes beyond typical supplementary files.",
+          "type": "paraphrase",
+          "variant_id": "producesOutputArtifact.ResearchResource.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A separate, reusable product that comes with the review, like a dataset, software, online collection, tool, or list of references, that stands on its own rather than being just extra attached material.",
+          "type": "plain_language",
+          "variant_id": "producesOutputArtifact.ResearchResource.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A discrete structured output that organizes multiple future research questions, problems, directions, or priorities into an identifiable agenda rather than a generic future-work paragraph.",
+          "type": "definition",
+          "variant_id": "producesOutputArtifact.ResearchAgenda.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A distinct, organized section that lays out several upcoming research questions, challenges, paths, or priorities as a recognizable agenda, going beyond a routine paragraph about future work.",
+          "type": "paraphrase",
+          "variant_id": "producesOutputArtifact.ResearchAgenda.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A clear, structured part of a review that lists many future research questions or priorities as a set plan, instead of just a short, general note about what could be studied next.",
+          "type": "plain_language",
+          "variant_id": "producesOutputArtifact.ResearchAgenda.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A review design explicitly presented as a narrative review or clearly organized as an author-led narrative review design rather than merely using narrative prose for synthesis.",
+          "type": "definition",
+          "variant_id": "hasReviewDesign.NarrativeReviewDesign.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article that is either explicitly labeled a narrative review or is structured as a narrative review design directed by the authors, not simply one that writes up its findings in narrative form.",
+          "type": "paraphrase",
+          "variant_id": "hasReviewDesign.NarrativeReviewDesign.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article that says it is a narrative review or is clearly set up as one led by the authors, rather than just being written in story-like prose.",
+          "type": "plain_language",
+          "variant_id": "hasReviewDesign.NarrativeReviewDesign.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A review design explicitly using an integrative review approach to combine heterogeneous forms of literature or evidence within one review design.",
+          "type": "definition",
+          "variant_id": "hasReviewDesign.IntegrativeReviewDesign.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that explicitly applies an integrative method, bringing together different kinds of studies or sources of evidence in a single review.",
+          "type": "paraphrase",
+          "variant_id": "hasReviewDesign.IntegrativeReviewDesign.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that uses an integrative approach to mix different types of research or information together in one review.",
+          "type": "plain_language",
+          "variant_id": "hasReviewDesign.IntegrativeReviewDesign.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A review design whose primary methodological design is synthesis of qualitative evidence or qualitative findings.",
+          "type": "definition",
+          "variant_id": "hasReviewDesign.QualitativeEvidenceSynthesisDesign.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A type of review whose main approach is bringing together qualitative research results or qualitative data into a combined synthesis.",
+          "type": "paraphrase",
+          "variant_id": "hasReviewDesign.QualitativeEvidenceSynthesisDesign.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that mainly works by combining results from studies that use interviews, observations, or other non-numerical methods.",
+          "type": "plain_language",
+          "variant_id": "hasReviewDesign.QualitativeEvidenceSynthesisDesign.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A review design explicitly using realist review methodology to explain how and why outcomes arise in contexts through mechanisms or comparable realist constructs.",
+          "type": "definition",
+          "variant_id": "hasReviewDesign.RealistReviewDesign.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that explicitly applies realist review methods to explain how and why outcomes occur across different settings, drawing on mechanisms or similar realist ideas.",
+          "type": "paraphrase",
+          "variant_id": "hasReviewDesign.RealistReviewDesign.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that uses a realist approach to figure out what works, for whom, and why, by looking at how outcomes happen in different situations.",
+          "type": "plain_language",
+          "variant_id": "hasReviewDesign.RealistReviewDesign.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A review design explicitly using meta-narrative methodology to examine how different research traditions have conceptualized and studied a topic.",
+          "type": "definition",
+          "variant_id": "hasReviewDesign.MetaNarrativeReviewDesign.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that applies meta-narrative methods to trace how various research traditions have framed and investigated a subject.",
+          "type": "paraphrase",
+          "variant_id": "hasReviewDesign.MetaNarrativeReviewDesign.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that uses a meta-narrative approach to look at how different fields of research have understood and studied the same topic.",
+          "type": "plain_language",
+          "variant_id": "hasReviewDesign.MetaNarrativeReviewDesign.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A review-of-reviews design in which existing systematic reviews or comparable secondary syntheses are the principal evidence units.",
+          "type": "definition",
+          "variant_id": "hasReviewDesign.UmbrellaReviewDesign.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A study that surveys the literature by taking already-published systematic reviews, or similar secondary syntheses, as its main source material.",
+          "type": "paraphrase",
+          "variant_id": "hasReviewDesign.UmbrellaReviewDesign.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A paper that looks at what other summary papers have already concluded, using those earlier reviews as its main evidence instead of individual studies.",
+          "type": "plain_language",
+          "variant_id": "hasReviewDesign.UmbrellaReviewDesign.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A review design that deliberately adopts selected elements of a systematic-review process while explicitly presenting the review as systematized, systematised, semi-systematic, or as an intentionally limited systematic approach. Its identification depends on positive evidence of that methodological intention, not on an external judgment that a purported systematic review is insufficiently reported or methodologically weak.",
+          "type": "definition",
+          "variant_id": "hasReviewDesign.SystematizedReviewDesign.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that intentionally takes up chosen parts of the systematic-review method and openly labels itself as systematized, systematised, semi-systematic, or as a deliberately restricted systematic approach; recognizing it requires positive proof of that stated methodological aim, rather than an outside verdict that a claimed systematic review was poorly reported or weakly conducted.",
+          "type": "paraphrase",
+          "variant_id": "hasReviewDesign.SystematizedReviewDesign.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review that openly says it uses only some parts of a full systematic review, calling itself systematized, semi-systematic, or a limited systematic review. To spot one, the authors must say this themselves; it does not count if someone else just criticizes a supposed systematic review for being badly done.",
+          "type": "plain_language",
+          "variant_id": "hasReviewDesign.SystematizedReviewDesign.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal publication function whose explicit objective is to characterize the current state, current landscape, or current research frontier of a field at a defined time and which materially realizes that temporal/current-state characterization.",
+          "type": "definition",
+          "variant_id": "hasPublicationFunction.StateOfTheArtFunction.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A core purpose of a publication is to explicitly aim to describe how a field stands at a given moment—its present condition or leading edge—and it genuinely delivers that snapshot of the field's current situation.",
+          "type": "paraphrase",
+          "variant_id": "hasPublicationFunction.StateOfTheArtFunction.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main job of the article is to clearly set out to show what a research area looks like right now, where things stand or what the newest directions are at a certain point in time, and it actually does that.",
+          "type": "plain_language",
+          "variant_id": "hasPublicationFunction.StateOfTheArtFunction.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal publication function explicitly aimed at interpretive critique of assumptions, contradictions, limitations, validity, paradigms, or applicability across the literature.",
+          "type": "definition",
+          "variant_id": "hasPublicationFunction.CriticalSynthesisFunction.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A core purpose of the publication is to offer a critical interpretation of the literature, questioning its underlying assumptions, inconsistencies, shortcomings, soundness, guiding frameworks, or how far its findings can be generalized.",
+          "type": "paraphrase",
+          "variant_id": "hasPublicationFunction.CriticalSynthesisFunction.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main goal of the article is to carefully judge the existing research, pointing out where its basic ideas, disagreements, weaknesses, trustworthiness, overall approaches, or usefulness may fall short.",
+          "type": "plain_language",
+          "variant_id": "hasPublicationFunction.CriticalSynthesisFunction.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasPublicationFunction.TutorialFunction",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal publication function that explicitly teaches or explains a field, method, or body of concepts to enable reader understanding or practice.",
+          "type": "definition",
+          "variant_id": "hasPublicationFunction.TutorialFunction.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A core purpose of the article is to instruct or clarify a discipline, technique, or set of ideas so that readers can comprehend or apply it.",
+          "type": "paraphrase",
+          "variant_id": "hasPublicationFunction.TutorialFunction.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The main job of the article is to teach readers about a subject, method, or group of ideas so they can understand it or use it themselves.",
+          "type": "plain_language",
+          "variant_id": "hasPublicationFunction.TutorialFunction.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasPublicationFunction.PositionFunction",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal publication function that explicitly advances or defends a scholarly position, stance, or normative claim.",
+          "type": "definition",
+          "variant_id": "hasPublicationFunction.PositionFunction.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A core purpose of the publication is to openly put forward, argue for, or support an academic viewpoint, position, or claim about how things should be.",
+          "type": "paraphrase",
+          "variant_id": "hasPublicationFunction.PositionFunction.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main goal of the article is to clearly state and argue for a particular opinion or belief held within a field of study.",
+          "type": "plain_language",
+          "variant_id": "hasPublicationFunction.PositionFunction.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal publication function that explicitly offers a perspective or interpretive viewpoint on a field rather than only summarizing evidence.",
+          "type": "definition",
+          "variant_id": "hasPublicationFunction.PerspectiveFunction.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A core role of a review that goes beyond merely recapping research by clearly presenting an opinion or interpretive stance on the subject area.",
+          "type": "paraphrase",
+          "variant_id": "hasPublicationFunction.PerspectiveFunction.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A review article whose main job is to share the author's own take or opinion about a research area, not just list what studies have found.",
+          "type": "plain_language",
+          "variant_id": "hasPublicationFunction.PerspectiveFunction.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasPublicationFunction.VisionFunction",
+      "variants": [
+        {
+          "author": "human",
+          "text": "A principal publication function that explicitly articulates a desired or anticipated future state, architecture, principles, or development trajectory for a field and substantively develops that future-oriented view.",
+          "type": "definition",
+          "variant_id": "hasPublicationFunction.VisionFunction.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A core role of a publication that clearly sets out an envisioned or expected future condition, structure, guiding ideas, or path of progress for a discipline and meaningfully elaborates on that forward-looking perspective.",
+          "type": "paraphrase",
+          "variant_id": "hasPublicationFunction.VisionFunction.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A main purpose of the article is to spell out what the field might or should look like down the road—its goals, shape, key ideas, or direction—and then explain that vision in real depth.",
+          "type": "plain_language",
+          "variant_id": "hasPublicationFunction.VisionFunction.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An evidence corpus composed of academic/scholarly literature under the review's inclusion and analysis rules.",
+          "type": "definition",
+          "variant_id": "hasCorpusComposition.AcademicLiteratureCorpus.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A body of scholarly publications selected and examined according to the criteria the review applies for including and analyzing studies.",
+          "type": "paraphrase",
+          "variant_id": "hasCorpusComposition.AcademicLiteratureCorpus.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The set of academic papers that a review includes and studies based on its own rules for what counts and how to analyze it.",
+          "type": "plain_language",
+          "variant_id": "hasCorpusComposition.AcademicLiteratureCorpus.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus",
+      "variants": [
+        {
+          "author": "human",
+          "text": "An evidence corpus composed of grey/practice/non-formally-published literature under the review's inclusion and analysis rules.",
+          "type": "definition",
+          "variant_id": "hasCorpusComposition.GreyLiteratureCorpus.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A body of evidence made up of grey, practice-based, or informally released documents, selected and examined according to the review's own criteria and procedures.",
+          "type": "paraphrase",
+          "variant_id": "hasCorpusComposition.GreyLiteratureCorpus.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "A collection of evidence built from reports and materials that were not formally published, chosen and studied using the rules the review sets out.",
+          "type": "plain_language",
+          "variant_id": "hasCorpusComposition.GreyLiteratureCorpus.q3"
+        }
+      ]
+    },
+    {
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered",
+      "variants": [
+        {
+          "author": "human",
+          "text": "The publication explicitly states that the review was not registered.",
+          "type": "definition",
+          "variant_id": "hasRegistrationStatus.ExplicitlyNotRegistered.q1"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The paper clearly says that no registration of the review was carried out.",
+          "type": "paraphrase",
+          "variant_id": "hasRegistrationStatus.ExplicitlyNotRegistered.q2"
+        },
+        {
+          "author": "zai-org/GLM-5.3-Flash",
+          "text": "The article plainly mentions that the review was never signed up in a registry beforehand.",
+          "type": "plain_language",
+          "variant_id": "hasRegistrationStatus.ExplicitlyNotRegistered.q3"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "api_host": "czat.opi.org.pl",
+    "authoring_date": "2026-12-03",
+    "authoring_dates": [
+      "2026-12-03"
+    ],
+    "blind": true,
+    "blind_statement": "Authored solely from the frozen concept inventory and Definition lines, without access to profile outcomes, rankings or retrieval results.",
+    "codebook": {
+      "blob": "ea49afd319532417fbc0ed70b4da10afa5a87a78",
+      "path": "docs/development/semantics/proposals/rev3/revmeta-codebook-102-consolidated-candidate.md",
+      "revision": "Rev3 ontology candidate; Definition lines only",
+      "sha256": "4224214fc10ab430502612ad6110114d8ed1e65ca27dd9f7917777f4f7ea627e"
+    },
+    "concept_list": {
+      "blob": "86c273929224df6e922398e35ac842b33c564647",
+      "field": "concepts",
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/inputs/pilot-freeze.json",
+      "sha256": "ad88df6e44d3a14efb99d56803f8fa565fff80de6fc4397ab5e8168646792356"
+    },
+    "glm_model": "opi-glm-53-flash",
+    "model_id": "zai-org/GLM-5.3-Flash",
+    "owner_exceptions": [
+      {
+        "decision": "Owner disposition on origin/sem/ret-009 at 585db90",
+        "owner_decision_date": "2026-12-03",
+        "owner_statement": "overlap limited to the concept's name phrase",
+        "run": "run-03",
+        "selected_attempt": 1,
+        "shared_q3_definition_4_word_runs": [
+          "as a scoping review"
+        ],
+        "temperature": 0,
+        "term": "revmeta:hasReviewDesign.ScopingReviewDesign"
+      },
+      {
+        "decision": "Owner disposition on origin/sem/ret-009 at 585db90",
+        "owner_decision_date": "2026-12-03",
+        "owner_statement": "overlap limited to the concept's name phrase",
+        "run": "run-03",
+        "selected_attempt": 1,
+        "shared_q3_definition_4_word_runs": [
+          "or machine learning model"
+        ],
+        "temperature": 0,
+        "term": "revmeta:hasAnalyticalObjectType.ComputationalModel"
+      },
+      {
+        "decision": "Owner disposition on origin/sem/ret-009 at 585db90",
+        "owner_decision_date": "2026-12-03",
+        "owner_statement": "overlap limited to the concept's name phrase",
+        "run": "run-03",
+        "selected_attempt": 1,
+        "shared_q3_definition_4_word_runs": [
+          "a narrative review or"
+        ],
+        "temperature": 0,
+        "term": "revmeta:hasReviewDesign.NarrativeReviewDesign"
+      },
+      {
+        "decision": "Owner disposition on origin/sem/ret-009 at 585db90",
+        "owner_decision_date": "2026-12-03",
+        "owner_statement": "overlap limited to the concept's name phrase",
+        "q2_shares_no_4_word_run": true,
+        "run": "run-03",
+        "selected_attempt": 1,
+        "shared_q3_definition_4_word_runs": [
+          "that the review was"
+        ],
+        "temperature": 0,
+        "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered"
+      }
+    ],
+    "parameters": {
+      "max_tokens": 4096,
+      "stream": false,
+      "temperature": 0
+    },
+    "procedure": {
+      "commit": "2888aaf134f72aa95cac5c8a6672d3288af59561",
+      "description": "Final owner amendment 2026-12-03; fresh run 3 for all concepts; q2 has no overlap limit, q3 has no shared four-word run with its definition; first attempt at temperature 0, up to two identical-prompt retries at temperature 0.7 only after failed checks; no hand editing. The first run-3 call is the connection test and is reused.",
+      "path": "resources/semantics/retrieval/RET-009/procedure.md",
+      "sha256": "0f7b146daee9c1264780d6de52dcf86b6944cf554b2e228e397936a01e483bdb"
+    },
+    "prompt": {
+      "commit": "931a90ed3db68e4eaa005ccc82d5f47e1bf051e5",
+      "path": "resources/semantics/retrieval/RET-009/prompt.md",
+      "sha256": "d2d57a9673e4d5190af5d4dc7de2a35ea9f4e1530813d603e1108866c6b55a25"
+    },
+    "raw": {
+      "path": "resources/semantics/retrieval/RET-009/raw/run-03/responses.jsonl",
+      "sha256": "9a2afbf68317b57d3f3f1ae0d9786c4f4f1862201ae36535e49bcbb523cf8e43"
+    },
+    "retry_parameters": {
+      "max_tokens": 4096,
+      "stream": false,
+      "temperature": 0.7
+    },
+    "seed": null,
+    "seed_policy": "Not requested; API seed support is unverified.",
+    "selection": "Four listed owner exceptions use run-03 attempt 1 (temperature 0) for q2 and q3; all other concepts use the first passing attempt; no new generation or text edits."
+  }
+}

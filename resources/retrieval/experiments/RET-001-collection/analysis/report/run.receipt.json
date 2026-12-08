@@ -1,0 +1,357 @@
+{
+  "code_commit": "9f9b8e3f661d1f7e349780764c329cbb5928d1ba",
+  "facts": {
+    "above_bge": "22",
+    "above_bm25": "24",
+    "above_qwen": "20",
+    "ap_bge": "0.74",
+    "ap_bm25": "0.76",
+    "ap_qwen": "0.73",
+    "chance_q1": "13.0",
+    "ci_bge_hi": "+0.18",
+    "ci_bge_lo": "+0.01",
+    "ci_bm25_hi": "+0.18",
+    "ci_bm25_lo": "+0.05",
+    "ci_qwen_hi": "+0.18",
+    "ci_qwen_lo": "+0.00",
+    "cl_bge_hi": "+0.20",
+    "cl_bge_lo": "+0.00",
+    "cl_bm25_hi": "+0.19",
+    "cl_bm25_lo": "+0.06",
+    "cl_qwen_hi": "+0.19",
+    "cl_qwen_lo": "-0.02",
+    "d_bge": "+0.10",
+    "d_bm25": "+0.12",
+    "d_max": "+0.12",
+    "d_min": "+0.09",
+    "d_qwen": "+0.09",
+    "discordant": "12",
+    "evaluable": "35",
+    "evaluable_facets": "10",
+    "ex_ap_bge": "0.83",
+    "ex_ap_bm25": "0.44",
+    "ex_ap_qwen": "1.00",
+    "ex_boundary": "6",
+    "ex_contrast": "10",
+    "ex_pos": "14",
+    "ex_pos_bge": "2, 1 and 1",
+    "ex_pos_bm25": "2, 3 and 2",
+    "ex_pos_qwen": "1, 1 and 1",
+    "ex_rand": "0.61",
+    "excluded": "73",
+    "f_bge": "0.917",
+    "f_bm25": "0.114",
+    "f_qwen": "0.527",
+    "facet_max": "9",
+    "facet_min": "1",
+    "facets_below": "4",
+    "facets_n": "10",
+    "fate_both_non": "4",
+    "fate_discordant": "4",
+    "fate_pos_only": "1",
+    "fate_rejected": "52",
+    "fate_unresolved": "1",
+    "fm_bge_q1": "0.73",
+    "fm_bge_q2": "0.74",
+    "fm_bge_q3": "0.75",
+    "fm_bm25_q1": "0.73",
+    "fm_bm25_q2": "0.72",
+    "fm_bm25_q3": "0.83",
+    "fm_max": "0.83",
+    "fm_min": "0.72",
+    "fm_qwen_q1": "0.72",
+    "fm_qwen_q2": "0.73",
+    "fm_qwen_q3": "0.75",
+    "judged_max": "3",
+    "judged_min": "2",
+    "l_bge": "20",
+    "l_bm25": "22",
+    "l_qwen": "20",
+    "no_nonpos": "1",
+    "no_pos": "61",
+    "nonpos": "182",
+    "nonpos_max": "2",
+    "nonpos_min": "1",
+    "not_evaluable": "62",
+    "p_bge": "0.034",
+    "p_bm25": "0.002",
+    "p_qwen": "0.034",
+    "pairs": "291",
+    "pd_bge": "0.021",
+    "pd_bm25": "0.001",
+    "pd_qwen": "0.033",
+    "pdfs": "60",
+    "pos": "36",
+    "pos_docs": "26",
+    "q1_text": "A review design explicitly conducted as a scoping review to map the extent, characteristics, concepts, or evidence landscape of a field.",
+    "q2_text": "A review carried out deliberately as a scoping review, aiming to chart the breadth, features, key ideas, or overall body of evidence within a research area.",
+    "q3_text": "A review done on purpose as a scoping review, meant to give a broad picture of what work exists, what it covers, and what main ideas appear in a field.",
+    "q_bge": "18",
+    "q_bm25": "18",
+    "q_qwen": "18",
+    "rand2": "0.75",
+    "rand3": "0.61",
+    "random_ap": "0.64",
+    "rankings": "315",
+    "rej_A": "23",
+    "rej_B": "45",
+    "rejected": "60",
+    "rule_error": "no own-publication citation with qualified referent",
+    "s_bge": "13",
+    "s_bm25": "10",
+    "s_qwen": "14",
+    "scale_concepts": "97",
+    "scale_facets": "12",
+    "stable_bge": "20",
+    "stable_bm25": "12",
+    "stable_qwen": "23",
+    "strict_all": "3",
+    "strict_all_names": "Realist review design, Systematic mapping design and White paper",
+    "strict_max": "14",
+    "strict_min": "10",
+    "uncovered_concepts": "5",
+    "uncovered_facets": "2",
+    "unresolved": "1",
+    "unstable_bge": "15",
+    "unstable_bm25": "23",
+    "unstable_qwen": "12",
+    "vocab_concepts": "102",
+    "vocab_facets": "14"
+  },
+  "inputs": {
+    "resources/retrieval/experiments/RET-001-collection/inputs/freeze.json": "9af911eeec2c4dc47f571c02d946820ef4dadeeffe50c8095a8c444d694eb5f7",
+    "resources/retrieval/experiments/RET-001-collection/inputs/query-variants.json": "bf1b8f8980446208acbf5ededd99a8af9f49d3696e774e610c28a39e7d831bd4",
+    "resources/retrieval/experiments/RET-001-collection/reference/reference.json": "a49ff4062fbe821e367f7da12d29d7f223041319b6e24ef9c33fd6534dd06299",
+    "resources/retrieval/experiments/RET-001-collection/results/recoverability.json": "49c637b62ebe608b93975a50026eb01838025967ecd1c6645c7483d080a04586",
+    "resources/retrieval/experiments/RET-001-collection/runs/bm25.json": "2cd4d94c9ddc12b91f41c92c7cbaeabe54829312885defeefd8f42e3a43a95f3",
+    "resources/retrieval/experiments/RET-001-collection/runs/dense-primary.json": "c00c9265142cfaced929dde70a0c6cfa54492cb7c940b4d948ca486137e79058",
+    "resources/retrieval/experiments/RET-001-collection/runs/dense-sensitivity.json": "9ffb45aed1db3edeb4118207bc52fe809325f5b88a0c5f7939f282651f5c7ee0",
+    "resources/retrieval/experiments/RET-001-collection/tables/recoverability-concepts.csv": "3f94ab3cedf8b5b127bd8fdda5ffe8ff63ee7fb9cdf8692d7f8de32d2fd33939",
+    "resources/retrieval/experiments/RET-001-collection/tables/recoverability-results.csv": "50cbabbbe4d883aa960ec6f6cb0638514a503887375f9248018317e8936b7e13",
+    "resources/retrieval/experiments/RET-013-scale97-pilot/profiles/series-A.json": "5ffdb69affce0dae8b40badda11a3a8ead74c319f5782bb1070043cbe0fda183",
+    "resources/retrieval/experiments/RET-013-scale97-pilot/profiles/series-B.json": "558cfdb4a2cc3393b167a989b8de8eea5d000fbef707563bff85620e6454238a",
+    "resources/vocabulary/inputs/registry.json": "352f832524975847b000ef097bcb2da98406791a511b5d6eecbb1491ab6b2e4e"
+  },
+  "outputs": {
+    "figures/f1-design.png": {
+      "rows": null,
+      "sha256": "5bfa0637f4c80ae5fc6fa6d8b1827dffc9c8af903b2834f6b8ba0dba05d80362"
+    },
+    "figures/f2-worked-example.png": {
+      "rows": null,
+      "sha256": "a12c4ae307885a889d1c237e20ed4e650a76216114bbdfb9fb567f3bba2c3b16"
+    },
+    "figures/f3-matched-fate.png": {
+      "rows": null,
+      "sha256": "d304a0f1a95c430221d62f8c0a44c5f9e0447c9848a53a58ac6dd34535b36f64"
+    },
+    "figures/f4-mean-ap-vs-random.png": {
+      "rows": null,
+      "sha256": "ced25e9745e50ad22b78437ce1fdaee8d67a6c69955443e508d0f928c12441b1"
+    },
+    "figures/f5-advantage-forest.png": {
+      "rows": null,
+      "sha256": "53b3ed4ed1d3727e5f7ce0a6dd1e7a9f46f5d44cff0f000fd556658059e3a7ec"
+    },
+    "figures/f6-wording-means.png": {
+      "rows": null,
+      "sha256": "7a517865ce81e30df8e541868fbac7ac37dc55c0fab00a178b0a8b5c04b7826a"
+    },
+    "figures/f7-same-position.png": {
+      "rows": null,
+      "sha256": "c9831fb081c39e4c030d0694f3e9de47a6b20155437af695a800bea7ba3420ab"
+    },
+    "figures/f8-recovered-counts.png": {
+      "rows": null,
+      "sha256": "90b4efb26d75fca8dd84f720c6a9ae6157c0ccb704f0eba6c1618ed886e3072c"
+    },
+    "figures/f9-concept-heatmap.png": {
+      "rows": null,
+      "sha256": "0de39cede1c72f8a3b209448782661214d26fd63b60f64e4e9fbf94609b4fe7d"
+    },
+    "figures/s08a-mean-ap.png": {
+      "rows": null,
+      "sha256": "a255b1272ad993dd40366e970029420dd9bb4b6c1000a5f5b8d9b1d6e71055bd"
+    },
+    "figures/s08b-difference.png": {
+      "rows": null,
+      "sha256": "604546eb9048064ef36cf5c34989f746429f90f33038467bfdb5d633c057b74c"
+    },
+    "judged-ranks.csv": {
+      "rows": 1962,
+      "sha256": "23e97d439c5e5a27f1650bf6af3590d731672d5fed86b915b398442cb78a3d5b"
+    },
+    "judged-ranks.receipt.json": {
+      "rows": null,
+      "sha256": "96e689cd178f12104baf467620dbf3086895b9acc7517b37509085b799b86843"
+    },
+    "report/recoverability.html": {
+      "rows": null,
+      "sha256": "5d1f91194fa6f96905e94103e2c9fee68a4a2bc1e18557d00fa4e29c3033dcfd"
+    },
+    "s02a-reference-documents.csv": {
+      "rows": 3,
+      "sha256": "79a93c363f3a3a30bb042e1f03fef0e350a7bf92889fb5cec37a518e1f0601f9"
+    },
+    "s02a-reference-orders.csv": {
+      "rows": 3,
+      "sha256": "1f8a53de0e691d23f6a53f51504ed0129ef9cb2bb28131403638e6d5f969236d"
+    },
+    "s02b-bm25-orders.csv": {
+      "rows": 3,
+      "sha256": "09175dba1daf6d4b1cc22833bd845951ccf6b60954e2ebfc1c7d20fcd3619013"
+    },
+    "s02c-fictitious-orders.csv": {
+      "rows": 3,
+      "sha256": "7092aaa587521aa1913ed634ead60b2a8f53259cf8f173004aa1f94b51732c46"
+    },
+    "s03-random-ap-formula.csv": {
+      "rows": 2,
+      "sha256": "7cfc804527c51cd6bd2712aa935843b32d5657ddc741ac48f0cf4996ec806bac"
+    },
+    "s03-reciprocal-rank.csv": {
+      "rows": 3,
+      "sha256": "e59fd25f608254cc8fb511073faabc7c6e62f481122b9ba24d5d38b550e74528"
+    },
+    "s03-success-categories.csv": {
+      "rows": 5,
+      "sha256": "c1e256f99c612c655ccff10391ae7cb5486d7f54ff50133d5deb746aa89356a5"
+    },
+    "s04a-ties.csv": {
+      "rows": 3,
+      "sha256": "5556299eb71ddec1289eecccb4b15671e8ef8f3583d6f475073c16893864d314"
+    },
+    "s04b-difference-by-size.csv": {
+      "rows": 6,
+      "sha256": "b7ca6452f9acc210355b3f8c37920104de13028e36f2acee707ccbabfd813124"
+    },
+    "s04b-judged-set-sizes.csv": {
+      "rows": 2,
+      "sha256": "c0c1fa0fdd677a243302f05536aa3282eea2ff852a2811a290ee600cd2ca1509"
+    },
+    "s04c-coverage-levels.csv": {
+      "rows": 3,
+      "sha256": "a7abac2a4983aae83b4a63d512763c06ed1040243e9b48dfe642049552010726"
+    },
+    "s04c-coverage.csv": {
+      "rows": 2,
+      "sha256": "0682c829ca0e0ddd95cc26bac7be7d512789bfada161bdbc045e5c5d00ee9ebb"
+    },
+    "s04c-matched-fate.csv": {
+      "rows": 62,
+      "sha256": "7aa68316fb89d20e7a6c0e8ddf28b49f5e6c740a57561ed669e2a13c0df5aa04"
+    },
+    "s04c-not-evaluable-reasons.csv": {
+      "rows": 2,
+      "sha256": "06f7ea938fcd0dbd373e6421267425aeb50e747596ec4e5c75837207c3d90fc4"
+    },
+    "s04c-terms-per-facet.csv": {
+      "rows": 12,
+      "sha256": "f14782990670c45b74023a0e6ed0de6f6d51777554cb59114b2607471c3d4b06"
+    },
+    "s04c-uncovered-facets.csv": {
+      "rows": 2,
+      "sha256": "1d2fa50eea9fdc66168c1eb9a630d0fc0027da083f45abf23bbc7653f31a3d8f"
+    },
+    "s04d-rejection-reasons.csv": {
+      "rows": 2,
+      "sha256": "e366a7973f2d6472d4cade8b420cc4c4bf5776e75c4dffd7fbf73b0aa971548e"
+    },
+    "s04e-matched-fate-counts.csv": {
+      "rows": 5,
+      "sha256": "56d536ff5c6cf7e346a9640c68d67d0df24d66dbe060a962fc028cd534dd1bfb"
+    },
+    "s05a-positive-positions.csv": {
+      "rows": 105,
+      "sha256": "b5faa30d7f348f3965147b1ce3d64cef0e67f93715d89ffff5203b5e1321de3d"
+    },
+    "s05a-stable-counts.csv": {
+      "rows": 3,
+      "sha256": "05804731383714aad4e0c4dbe6d9a34a054fe3e9ef46aa73cdb5b5f310cf8b9b"
+    },
+    "s05b-friedman.csv": {
+      "rows": 3,
+      "sha256": "e6fb02d4c7cc52df461187e386ca0a9d7c462e8bbfdc3711d355aa847c302d54"
+    },
+    "s05c-formulation-means.csv": {
+      "rows": 9,
+      "sha256": "d5b0eea7b91a57a8a3c7209f2ee3ebebf7fd831e8ac67f773be8547a190b7d58"
+    },
+    "s05d-formulation-ci.csv": {
+      "rows": 9,
+      "sha256": "d4d9b96c4b5740667e7a640e22b1069b00b5132712261b0e68bb83d7056a7d14"
+    },
+    "s05e-position-patterns.csv": {
+      "rows": 3,
+      "sha256": "5a93edbc06fdc64e60eec90a9bfb542fdecc39ce853354ef09760213194cf59a"
+    },
+    "s06-chance-definition.csv": {
+      "rows": 1,
+      "sha256": "f5a1b7aea859b55147ea3591851327771a70140f97e35d2d57a25dc248a67afb"
+    },
+    "s06-criterion-counts.csv": {
+      "rows": 3,
+      "sha256": "0b83374725a7db00fb06749c0ff91904954068e5d0aa459b0aaedf13a17d35ee"
+    },
+    "s06-strict-all-models.csv": {
+      "rows": 3,
+      "sha256": "f89e70d62d5d6013bfd3b73cd19623e3d7de7c7a000f1353f10301589790aa14"
+    },
+    "s06-term-recoverability.csv": {
+      "rows": 105,
+      "sha256": "34c19aeb3e3631482ea37cdc185606931ed41cb621c6f74b3ccb406376ec98e3"
+    },
+    "s06-term-wide.csv": {
+      "rows": 35,
+      "sha256": "a1958775f3a6a5abe9851c409a7028d0ad5c7377cc7d3f870e90926c5aba722b"
+    },
+    "s07-M1.csv": {
+      "rows": 1,
+      "sha256": "d56ee36f86988188f1e076e37875ecfabef65dfe7a294c2d292cae31edb6a7b4"
+    },
+    "s07-M2.csv": {
+      "rows": 1,
+      "sha256": "4016ea4f23ca5d9b251e3501dfa5b7684396d3ceb475463b4c79b3e60f1295a5"
+    },
+    "s07-M3.csv": {
+      "rows": 1,
+      "sha256": "1076a00e30eb5b62add7624ca9a81096c73075e6b099ea25feb115c55cae7ad6"
+    },
+    "s07-dependence-check.csv": {
+      "rows": 3,
+      "sha256": "b8a2d7c976de7e93284b285d1b512912bcffffb97b16e82318250da346c7878e"
+    },
+    "s07-summary.csv": {
+      "rows": 3,
+      "sha256": "803f83d64e1d5b0f7fbd976777bea81c3e1b6b344e2c7668398381e79c940fd4"
+    },
+    "s09-facets.csv": {
+      "rows": 11,
+      "sha256": "4507e909af8a329b671e658067a06a4371bb0b73040874949b74958318de845e"
+    }
+  },
+  "parameters": {
+    "adjustment": "Holm within question",
+    "bootstrap_resamples": 10000,
+    "cluster_unit": "agreed-positive publication",
+    "csv_float_format": "%.17g",
+    "figure_dpi": {
+      "legacy": 150,
+      "report": 200
+    },
+    "seed": 20261204,
+    "wording_resampling": "one shared term-index matrix"
+  },
+  "record": "RET-019",
+  "source_commit": "f6723b37687d08d4707483bfbf2b865695e73eae",
+  "versions": {
+    "matplotlib": "3.10.6",
+    "nbclient": "0.11.0",
+    "nbconvert": "7.17.2",
+    "nbformat": "5.11.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  }
+}

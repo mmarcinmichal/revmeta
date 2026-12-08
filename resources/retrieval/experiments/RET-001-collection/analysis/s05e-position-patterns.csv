@@ -1,0 +1,4 @@
+method,same_position_first,same_position_not_first,position_changes
+BM25,10,2,23
+Qwen3,14,9,12
+bge-m3,13,7,15

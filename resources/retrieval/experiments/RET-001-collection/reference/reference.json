@@ -1,0 +1,4490 @@
+{
+  "code_commit": "0416f5ed95c092106a359e467d9473290c688e8c",
+  "concepts": [
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 1,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [
+        {
+          "document_id": "39",
+          "reason": "discordant"
+        }
+      ],
+      "facet": "hasPublicationFunction",
+      "judged": [
+        "1",
+        "26"
+      ],
+      "non_positive": [
+        "1"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "26"
+      ],
+      "series_states": {
+        "A": {
+          "1": "non_positive",
+          "26": "positive",
+          "39": "positive"
+        },
+        "B": {
+          "1": "non_positive",
+          "26": "positive",
+          "39": "non_positive"
+        }
+      },
+      "term": "revmeta:hasPublicationFunction.SurveyFunction"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 1,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [
+        {
+          "document_id": "37",
+          "reason": "discordant"
+        }
+      ],
+      "facet": "hasPublicationFunction",
+      "judged": [
+        "56",
+        "60"
+      ],
+      "non_positive": [
+        "56"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "60"
+      ],
+      "series_states": {
+        "A": {
+          "37": "non_positive",
+          "56": "non_positive",
+          "60": "positive"
+        },
+        "B": {
+          "37": "positive",
+          "56": "non_positive",
+          "60": "positive"
+        }
+      },
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "67",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasPublicationFunction",
+      "judged": [
+        "5",
+        "37"
+      ],
+      "non_positive": [
+        "5",
+        "37"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "37": "non_positive",
+          "5": "non_positive",
+          "67": "positive"
+        },
+        "B": {
+          "37": "non_positive",
+          "5": "non_positive",
+          "67": "rejected"
+        }
+      },
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasReviewDesign",
+      "judged": [
+        "6",
+        "10",
+        "14"
+      ],
+      "non_positive": [
+        "6",
+        "10"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "14"
+      ],
+      "series_states": {
+        "A": {
+          "10": "non_positive",
+          "14": "positive",
+          "6": "non_positive"
+        },
+        "B": {
+          "10": "non_positive",
+          "14": "positive",
+          "6": "non_positive"
+        }
+      },
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "72",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "19",
+        "41"
+      ],
+      "non_positive": [
+        "19",
+        "41"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "19": "non_positive",
+          "41": "non_positive",
+          "72": "rejected"
+        },
+        "B": {
+          "19": "non_positive",
+          "41": "non_positive",
+          "72": "positive"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [
+        {
+          "document_id": "19",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasReviewDesign",
+      "judged": [
+        "8",
+        "67"
+      ],
+      "non_positive": [
+        "67"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "8"
+      ],
+      "series_states": {
+        "A": {
+          "19": "non_positive",
+          "67": "non_positive",
+          "8": "positive"
+        },
+        "B": {
+          "19": "rejected",
+          "67": "non_positive",
+          "8": "positive"
+        }
+      },
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign"
+    },
+    {
+      "counts": {
+        "agreed": 1,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 2,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "36",
+          "reason": "rejected"
+        },
+        {
+          "document_id": "57",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "22"
+      ],
+      "non_positive": [
+        "22"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "22": "non_positive",
+          "36": "non_positive",
+          "57": "positive"
+        },
+        "B": {
+          "22": "non_positive",
+          "36": "rejected",
+          "57": "rejected"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "6",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "producesOutputArtifact",
+      "judged": [
+        "37",
+        "56"
+      ],
+      "non_positive": [
+        "37",
+        "56"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "37": "non_positive",
+          "56": "non_positive",
+          "6": "rejected"
+        },
+        "B": {
+          "37": "non_positive",
+          "56": "non_positive",
+          "6": "rejected"
+        }
+      },
+      "term": "revmeta:producesOutputArtifact.EvidenceMap"
+    },
+    {
+      "counts": {
+        "agreed": 1,
+        "excluded": {
+          "discordant": 2,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 0,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "39",
+          "reason": "discordant"
+        },
+        {
+          "document_id": "43",
+          "reason": "discordant"
+        }
+      ],
+      "facet": "claimsContributionType",
+      "judged": [
+        "49"
+      ],
+      "non_positive": [],
+      "not_evaluable_reasons": [
+        "no_consensus_non_candidates"
+      ],
+      "positive": [
+        "49"
+      ],
+      "series_states": {
+        "A": {
+          "39": "non_positive",
+          "43": "non_positive",
+          "49": "positive"
+        },
+        "B": {
+          "39": "positive",
+          "43": "positive",
+          "49": "positive"
+        }
+      },
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasEvidenceSourceRole",
+      "judged": [
+        "22",
+        "72",
+        "81"
+      ],
+      "non_positive": [
+        "22",
+        "72"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "81"
+      ],
+      "series_states": {
+        "A": {
+          "22": "non_positive",
+          "72": "non_positive",
+          "81": "positive"
+        },
+        "B": {
+          "22": "non_positive",
+          "72": "non_positive",
+          "81": "positive"
+        }
+      },
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasReviewDesign",
+      "judged": [
+        "5",
+        "45",
+        "68"
+      ],
+      "non_positive": [
+        "5",
+        "45"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "68"
+      ],
+      "series_states": {
+        "A": {
+          "45": "non_positive",
+          "5": "non_positive",
+          "68": "positive"
+        },
+        "B": {
+          "45": "non_positive",
+          "5": "non_positive",
+          "68": "positive"
+        }
+      },
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "72",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "50",
+        "55"
+      ],
+      "non_positive": [
+        "50",
+        "55"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "50": "non_positive",
+          "55": "non_positive",
+          "72": "positive"
+        },
+        "B": {
+          "50": "non_positive",
+          "55": "non_positive",
+          "72": "rejected"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Study"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "8",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "22",
+        "50"
+      ],
+      "non_positive": [
+        "22",
+        "50"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "22": "non_positive",
+          "50": "non_positive",
+          "8": "rejected"
+        },
+        "B": {
+          "22": "non_positive",
+          "50": "non_positive",
+          "8": "rejected"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.JournalArticle"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasEvidenceSourceRole",
+      "judged": [
+        "14",
+        "50",
+        "72"
+      ],
+      "non_positive": [
+        "14",
+        "50"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "72"
+      ],
+      "series_states": {
+        "A": {
+          "14": "non_positive",
+          "50": "non_positive",
+          "72": "positive"
+        },
+        "B": {
+          "14": "non_positive",
+          "50": "non_positive",
+          "72": "positive"
+        }
+      },
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "42",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "claimsContributionType",
+      "judged": [
+        "5",
+        "52"
+      ],
+      "non_positive": [
+        "5",
+        "52"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "42": "positive",
+          "5": "non_positive",
+          "52": "non_positive"
+        },
+        "B": {
+          "42": "rejected",
+          "5": "non_positive",
+          "52": "non_positive"
+        }
+      },
+      "term": "revmeta:claimsContributionType.FrameworkContribution"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "42",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "producesOutputArtifact",
+      "judged": [
+        "6",
+        "52"
+      ],
+      "non_positive": [
+        "6",
+        "52"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "42": "rejected",
+          "52": "non_positive",
+          "6": "non_positive"
+        },
+        "B": {
+          "42": "positive",
+          "52": "non_positive",
+          "6": "non_positive"
+        }
+      },
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasUpdateMode",
+      "judged": [
+        "19",
+        "54",
+        "69"
+      ],
+      "non_positive": [
+        "19",
+        "54"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "69"
+      ],
+      "series_states": {
+        "A": {
+          "19": "non_positive",
+          "54": "non_positive",
+          "69": "positive"
+        },
+        "B": {
+          "19": "non_positive",
+          "54": "non_positive",
+          "69": "positive"
+        }
+      },
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "60",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "37",
+        "56"
+      ],
+      "non_positive": [
+        "37",
+        "56"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "37": "non_positive",
+          "56": "non_positive",
+          "60": "positive"
+        },
+        "B": {
+          "37": "non_positive",
+          "56": "non_positive",
+          "60": "rejected"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Dataset"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 1,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [
+        {
+          "document_id": "58",
+          "reason": "discordant"
+        }
+      ],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "49",
+        "57"
+      ],
+      "non_positive": [
+        "49"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "57"
+      ],
+      "series_states": {
+        "A": {
+          "49": "non_positive",
+          "57": "positive",
+          "58": "non_positive"
+        },
+        "B": {
+          "49": "non_positive",
+          "57": "positive",
+          "58": "positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasEvidenceSourceRole",
+      "judged": [
+        "14",
+        "41",
+        "59"
+      ],
+      "non_positive": [
+        "14",
+        "59"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "41"
+      ],
+      "series_states": {
+        "A": {
+          "14": "non_positive",
+          "41": "positive",
+          "59": "non_positive"
+        },
+        "B": {
+          "14": "non_positive",
+          "41": "positive",
+          "59": "non_positive"
+        }
+      },
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "10",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "claimsContributionType",
+      "judged": [
+        "6",
+        "61"
+      ],
+      "non_positive": [
+        "6",
+        "61"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "10": "positive",
+          "6": "non_positive",
+          "61": "non_positive"
+        },
+        "B": {
+          "10": "rejected",
+          "6": "non_positive",
+          "61": "non_positive"
+        }
+      },
+      "term": "revmeta:claimsContributionType.TaxonomyContribution"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "10",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "producesOutputArtifact",
+      "judged": [
+        "6",
+        "62"
+      ],
+      "non_positive": [
+        "6",
+        "62"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "10": "rejected",
+          "6": "non_positive",
+          "62": "non_positive"
+        },
+        "B": {
+          "10": "positive",
+          "6": "non_positive",
+          "62": "non_positive"
+        }
+      },
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [
+        {
+          "document_id": "63",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasCorpusComposition",
+      "judged": [
+        "20",
+        "49"
+      ],
+      "non_positive": [
+        "49"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "20"
+      ],
+      "series_states": {
+        "A": {
+          "20": "positive",
+          "49": "non_positive",
+          "63": "non_positive"
+        },
+        "B": {
+          "20": "positive",
+          "49": "non_positive",
+          "63": "rejected"
+        }
+      },
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus"
+    },
+    {
+      "counts": {
+        "agreed": 1,
+        "excluded": {
+          "discordant": 1,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "1",
+          "reason": "discordant"
+        },
+        {
+          "document_id": "20",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasExecutionMode",
+      "judged": [
+        "64"
+      ],
+      "non_positive": [
+        "64"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "1": "non_positive",
+          "20": "positive",
+          "64": "non_positive"
+        },
+        "B": {
+          "1": "positive",
+          "20": "rejected",
+          "64": "non_positive"
+        }
+      },
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasRegistrationStatus",
+      "judged": [
+        "19",
+        "56",
+        "72"
+      ],
+      "non_positive": [
+        "19",
+        "56"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "72"
+      ],
+      "series_states": {
+        "A": {
+          "19": "non_positive",
+          "56": "non_positive",
+          "72": "positive"
+        },
+        "B": {
+          "19": "non_positive",
+          "56": "non_positive",
+          "72": "positive"
+        }
+      },
+      "term": "revmeta:hasRegistrationStatus.Registered"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "60",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "37",
+        "66"
+      ],
+      "non_positive": [
+        "37",
+        "66"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "37": "non_positive",
+          "60": "positive",
+          "66": "non_positive"
+        },
+        "B": {
+          "37": "non_positive",
+          "60": "rejected",
+          "66": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "4",
+        "14",
+        "19"
+      ],
+      "non_positive": [
+        "14",
+        "19"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "4"
+      ],
+      "series_states": {
+        "A": {
+          "14": "non_positive",
+          "19": "non_positive",
+          "4": "positive"
+        },
+        "B": {
+          "14": "non_positive",
+          "19": "non_positive",
+          "4": "positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "60",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "39",
+        "50"
+      ],
+      "non_positive": [
+        "39",
+        "50"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "39": "non_positive",
+          "50": "non_positive",
+          "60": "rejected"
+        },
+        "B": {
+          "39": "non_positive",
+          "50": "non_positive",
+          "60": "rejected"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "36",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "37",
+        "50"
+      ],
+      "non_positive": [
+        "37",
+        "50"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "36": "positive",
+          "37": "non_positive",
+          "50": "non_positive"
+        },
+        "B": {
+          "36": "rejected",
+          "37": "non_positive",
+          "50": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate"
+    },
+    {
+      "counts": {
+        "agreed": 1,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 2,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "43",
+          "reason": "rejected"
+        },
+        {
+          "document_id": "47",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "50"
+      ],
+      "non_positive": [
+        "50"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "43": "rejected",
+          "47": "positive",
+          "50": "non_positive"
+        },
+        "B": {
+          "43": "non_positive",
+          "47": "rejected",
+          "50": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Indicator"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "39",
+        "56",
+        "64"
+      ],
+      "non_positive": [
+        "39",
+        "56"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "64"
+      ],
+      "series_states": {
+        "A": {
+          "39": "non_positive",
+          "56": "non_positive",
+          "64": "positive"
+        },
+        "B": {
+          "39": "non_positive",
+          "56": "non_positive",
+          "64": "positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Framework"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "64",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "37",
+        "53"
+      ],
+      "non_positive": [
+        "37",
+        "53"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "37": "non_positive",
+          "53": "non_positive",
+          "64": "rejected"
+        },
+        "B": {
+          "37": "non_positive",
+          "53": "non_positive",
+          "64": "rejected"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "80",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "39",
+        "54"
+      ],
+      "non_positive": [
+        "39",
+        "54"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "39": "non_positive",
+          "54": "non_positive",
+          "80": "rejected"
+        },
+        "B": {
+          "39": "non_positive",
+          "54": "non_positive",
+          "80": "rejected"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Standard"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "37",
+        "41",
+        "56"
+      ],
+      "non_positive": [
+        "37",
+        "56"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "41"
+      ],
+      "series_states": {
+        "A": {
+          "37": "non_positive",
+          "41": "positive",
+          "56": "non_positive"
+        },
+        "B": {
+          "37": "non_positive",
+          "41": "positive",
+          "56": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 3,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "41",
+        "43",
+        "58"
+      ],
+      "non_positive": [
+        "41",
+        "43",
+        "58"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "41": "non_positive",
+          "43": "non_positive",
+          "58": "non_positive"
+        },
+        "B": {
+          "41": "non_positive",
+          "43": "non_positive",
+          "58": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 1,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "57",
+          "reason": "discordant"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "39",
+        "59"
+      ],
+      "non_positive": [
+        "39",
+        "59"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "39": "non_positive",
+          "57": "non_positive",
+          "59": "non_positive"
+        },
+        "B": {
+          "39": "non_positive",
+          "57": "positive",
+          "59": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Architecture"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "60",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "62",
+        "72"
+      ],
+      "non_positive": [
+        "62",
+        "72"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "60": "positive",
+          "62": "non_positive",
+          "72": "non_positive"
+        },
+        "B": {
+          "60": "rejected",
+          "62": "non_positive",
+          "72": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "4",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "37",
+        "56"
+      ],
+      "non_positive": [
+        "37",
+        "56"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "37": "non_positive",
+          "4": "positive",
+          "56": "non_positive"
+        },
+        "B": {
+          "37": "non_positive",
+          "4": "rejected",
+          "56": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "57",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "43",
+        "65"
+      ],
+      "non_positive": [
+        "43",
+        "65"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "43": "non_positive",
+          "57": "positive",
+          "65": "non_positive"
+        },
+        "B": {
+          "43": "non_positive",
+          "57": "rejected",
+          "65": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "42",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "47",
+        "66"
+      ],
+      "non_positive": [
+        "47",
+        "66"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "42": "rejected",
+          "47": "non_positive",
+          "66": "non_positive"
+        },
+        "B": {
+          "42": "non_positive",
+          "47": "non_positive",
+          "66": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Concept"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "4",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "20",
+        "39"
+      ],
+      "non_positive": [
+        "20",
+        "39"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "20": "non_positive",
+          "39": "non_positive",
+          "4": "positive"
+        },
+        "B": {
+          "20": "non_positive",
+          "39": "non_positive",
+          "4": "rejected"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Theory"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 1,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [
+        {
+          "document_id": "37",
+          "reason": "discordant"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "5",
+        "22"
+      ],
+      "non_positive": [
+        "22"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "5"
+      ],
+      "series_states": {
+        "A": {
+          "22": "non_positive",
+          "37": "positive",
+          "5": "positive"
+        },
+        "B": {
+          "22": "non_positive",
+          "37": "non_positive",
+          "5": "positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Finding"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "62",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "37",
+        "45"
+      ],
+      "non_positive": [
+        "37",
+        "45"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "37": "non_positive",
+          "45": "non_positive",
+          "62": "positive"
+        },
+        "B": {
+          "37": "non_positive",
+          "45": "non_positive",
+          "62": "rejected"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "43",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "47",
+        "48"
+      ],
+      "non_positive": [
+        "47",
+        "48"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "43": "positive",
+          "47": "non_positive",
+          "48": "non_positive"
+        },
+        "B": {
+          "43": "rejected",
+          "47": "non_positive",
+          "48": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "84",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "6",
+        "50"
+      ],
+      "non_positive": [
+        "6",
+        "50"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "50": "non_positive",
+          "6": "non_positive",
+          "84": "positive"
+        },
+        "B": {
+          "50": "non_positive",
+          "6": "non_positive",
+          "84": "rejected"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Repository"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "83",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "51",
+        "72"
+      ],
+      "non_positive": [
+        "51",
+        "72"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "51": "non_positive",
+          "72": "non_positive",
+          "83": "positive"
+        },
+        "B": {
+          "51": "non_positive",
+          "72": "non_positive",
+          "83": "rejected"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "71",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "1",
+        "22"
+      ],
+      "non_positive": [
+        "1",
+        "22"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "1": "non_positive",
+          "22": "non_positive",
+          "71": "rejected"
+        },
+        "B": {
+          "1": "non_positive",
+          "22": "non_positive",
+          "71": "rejected"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.Practice"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "37",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasAnalyticalObjectType",
+      "judged": [
+        "5",
+        "53"
+      ],
+      "non_positive": [
+        "5",
+        "53"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "37": "positive",
+          "5": "non_positive",
+          "53": "non_positive"
+        },
+        "B": {
+          "37": "rejected",
+          "5": "non_positive",
+          "53": "non_positive"
+        }
+      },
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "20",
+        "48",
+        "54"
+      ],
+      "non_positive": [
+        "48",
+        "54"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "20"
+      ],
+      "series_states": {
+        "A": {
+          "20": "positive",
+          "48": "non_positive",
+          "54": "non_positive"
+        },
+        "B": {
+          "20": "positive",
+          "48": "non_positive",
+          "54": "non_positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.Preprint"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 1,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "53",
+          "reason": "discordant"
+        }
+      ],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "48",
+        "56"
+      ],
+      "non_positive": [
+        "48",
+        "56"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "48": "non_positive",
+          "53": "non_positive",
+          "56": "non_positive"
+        },
+        "B": {
+          "48": "non_positive",
+          "53": "positive",
+          "56": "non_positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.Thesis"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "20",
+        "22",
+        "58"
+      ],
+      "non_positive": [
+        "22",
+        "58"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "20"
+      ],
+      "series_states": {
+        "A": {
+          "20": "positive",
+          "22": "non_positive",
+          "58": "non_positive"
+        },
+        "B": {
+          "20": "positive",
+          "22": "non_positive",
+          "58": "non_positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "14",
+        "48",
+        "59"
+      ],
+      "non_positive": [
+        "48",
+        "59"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "14"
+      ],
+      "series_states": {
+        "A": {
+          "14": "positive",
+          "48": "non_positive",
+          "59": "non_positive"
+        },
+        "B": {
+          "14": "positive",
+          "48": "non_positive",
+          "59": "non_positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.WhitePaper"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "14",
+        "22",
+        "61"
+      ],
+      "non_positive": [
+        "22",
+        "61"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "14"
+      ],
+      "series_states": {
+        "A": {
+          "14": "positive",
+          "22": "non_positive",
+          "61": "non_positive"
+        },
+        "B": {
+          "14": "positive",
+          "22": "non_positive",
+          "61": "non_positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.Guideline"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "50",
+        "63",
+        "71"
+      ],
+      "non_positive": [
+        "50",
+        "63"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "71"
+      ],
+      "series_states": {
+        "A": {
+          "50": "non_positive",
+          "63": "non_positive",
+          "71": "positive"
+        },
+        "B": {
+          "50": "non_positive",
+          "63": "non_positive",
+          "71": "positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "2",
+        "53",
+        "65"
+      ],
+      "non_positive": [
+        "53",
+        "65"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "2"
+      ],
+      "series_states": {
+        "A": {
+          "2": "positive",
+          "53": "non_positive",
+          "65": "non_positive"
+        },
+        "B": {
+          "2": "positive",
+          "53": "non_positive",
+          "65": "non_positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.BlogPost"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 1
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "4",
+          "reason": "unresolved"
+        }
+      ],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "22",
+        "66"
+      ],
+      "non_positive": [
+        "22",
+        "66"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "22": "non_positive",
+          "4": "positive",
+          "66": "non_positive"
+        },
+        "B": {
+          "22": "non_positive",
+          "4": "unresolved",
+          "66": "non_positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "76",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "1",
+        "61"
+      ],
+      "non_positive": [
+        "1",
+        "61"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "1": "non_positive",
+          "61": "non_positive",
+          "76": "positive"
+        },
+        "B": {
+          "1": "non_positive",
+          "61": "non_positive",
+          "76": "rejected"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.Documentation"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "45",
+        "48",
+        "74"
+      ],
+      "non_positive": [
+        "45",
+        "48"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "74"
+      ],
+      "series_states": {
+        "A": {
+          "45": "non_positive",
+          "48": "non_positive",
+          "74": "positive"
+        },
+        "B": {
+          "45": "non_positive",
+          "48": "non_positive",
+          "74": "positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.Standard"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasSourceDocumentType",
+      "judged": [
+        "22",
+        "49",
+        "73"
+      ],
+      "non_positive": [
+        "22",
+        "49"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "73"
+      ],
+      "series_states": {
+        "A": {
+          "22": "non_positive",
+          "49": "non_positive",
+          "73": "positive"
+        },
+        "B": {
+          "22": "non_positive",
+          "49": "non_positive",
+          "73": "positive"
+        }
+      },
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "47",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "10",
+        "50"
+      ],
+      "non_positive": [
+        "10",
+        "50"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "10": "non_positive",
+          "47": "rejected",
+          "50": "non_positive"
+        },
+        "B": {
+          "10": "non_positive",
+          "47": "positive",
+          "50": "non_positive"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "42",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "5",
+        "56"
+      ],
+      "non_positive": [
+        "5",
+        "56"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "42": "rejected",
+          "5": "non_positive",
+          "56": "non_positive"
+        },
+        "B": {
+          "42": "positive",
+          "5": "non_positive",
+          "56": "non_positive"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "41",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "5",
+        "52"
+      ],
+      "non_positive": [
+        "5",
+        "52"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "41": "positive",
+          "5": "non_positive",
+          "52": "non_positive"
+        },
+        "B": {
+          "41": "rejected",
+          "5": "non_positive",
+          "52": "non_positive"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "85",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "36",
+        "53"
+      ],
+      "non_positive": [
+        "36",
+        "53"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "36": "non_positive",
+          "53": "non_positive",
+          "85": "rejected"
+        },
+        "B": {
+          "36": "non_positive",
+          "53": "non_positive",
+          "85": "positive"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "5",
+        "54",
+        "70"
+      ],
+      "non_positive": [
+        "5",
+        "54"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "70"
+      ],
+      "series_states": {
+        "A": {
+          "5": "non_positive",
+          "54": "non_positive",
+          "70": "positive"
+        },
+        "B": {
+          "5": "non_positive",
+          "54": "non_positive",
+          "70": "positive"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "77",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "5",
+        "56"
+      ],
+      "non_positive": [
+        "5",
+        "56"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "5": "non_positive",
+          "56": "non_positive",
+          "77": "rejected"
+        },
+        "B": {
+          "5": "non_positive",
+          "56": "non_positive",
+          "77": "positive"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 1,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "57",
+          "reason": "discordant"
+        }
+      ],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "10",
+        "58"
+      ],
+      "non_positive": [
+        "10",
+        "58"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "10": "non_positive",
+          "57": "non_positive",
+          "58": "non_positive"
+        },
+        "B": {
+          "10": "non_positive",
+          "57": "positive",
+          "58": "non_positive"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "4",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "5",
+        "59"
+      ],
+      "non_positive": [
+        "5",
+        "59"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "4": "rejected",
+          "5": "non_positive",
+          "59": "non_positive"
+        },
+        "B": {
+          "4": "positive",
+          "5": "non_positive",
+          "59": "non_positive"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "14",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "usesSynthesisMethod",
+      "judged": [
+        "1",
+        "36"
+      ],
+      "non_positive": [
+        "1",
+        "36"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "1": "non_positive",
+          "14": "rejected",
+          "36": "non_positive"
+        },
+        "B": {
+          "1": "non_positive",
+          "14": "rejected",
+          "36": "non_positive"
+        }
+      },
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 3,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [],
+      "facet": "hasEvidenceSourceRole",
+      "judged": [
+        "4",
+        "19",
+        "59"
+      ],
+      "non_positive": [
+        "4",
+        "19",
+        "59"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "19": "non_positive",
+          "4": "non_positive",
+          "59": "non_positive"
+        },
+        "B": {
+          "19": "non_positive",
+          "4": "non_positive",
+          "59": "non_positive"
+        }
+      },
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "14",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasEvidenceSourceRole",
+      "judged": [
+        "22",
+        "64"
+      ],
+      "non_positive": [
+        "22",
+        "64"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "14": "positive",
+          "22": "non_positive",
+          "64": "non_positive"
+        },
+        "B": {
+          "14": "rejected",
+          "22": "non_positive",
+          "64": "non_positive"
+        }
+      },
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "4",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "claimsContributionType",
+      "judged": [
+        "51",
+        "65"
+      ],
+      "non_positive": [
+        "51",
+        "65"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "4": "positive",
+          "51": "non_positive",
+          "65": "non_positive"
+        },
+        "B": {
+          "4": "rejected",
+          "51": "non_positive",
+          "65": "non_positive"
+        }
+      },
+      "term": "revmeta:claimsContributionType.ConceptualContribution"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "claimsContributionType",
+      "judged": [
+        "42",
+        "66",
+        "81"
+      ],
+      "non_positive": [
+        "42",
+        "66"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "81"
+      ],
+      "series_states": {
+        "A": {
+          "42": "non_positive",
+          "66": "non_positive",
+          "81": "positive"
+        },
+        "B": {
+          "42": "non_positive",
+          "66": "non_positive",
+          "81": "positive"
+        }
+      },
+      "term": "revmeta:claimsContributionType.MethodologicalContribution"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 3,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [],
+      "facet": "claimsContributionType",
+      "judged": [
+        "1",
+        "42",
+        "60"
+      ],
+      "non_positive": [
+        "1",
+        "42",
+        "60"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "1": "non_positive",
+          "42": "non_positive",
+          "60": "non_positive"
+        },
+        "B": {
+          "1": "non_positive",
+          "42": "non_positive",
+          "60": "non_positive"
+        }
+      },
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "76",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "claimsContributionType",
+      "judged": [
+        "20",
+        "49"
+      ],
+      "non_positive": [
+        "20",
+        "49"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "20": "non_positive",
+          "49": "non_positive",
+          "76": "non_positive"
+        },
+        "B": {
+          "20": "non_positive",
+          "49": "non_positive",
+          "76": "rejected"
+        }
+      },
+      "term": "revmeta:claimsContributionType.BenchmarkContribution"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "6",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "claimsContributionType",
+      "judged": [
+        "39",
+        "45"
+      ],
+      "non_positive": [
+        "39",
+        "45"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "39": "non_positive",
+          "45": "non_positive",
+          "6": "positive"
+        },
+        "B": {
+          "39": "non_positive",
+          "45": "non_positive",
+          "6": "rejected"
+        }
+      },
+      "term": "revmeta:claimsContributionType.ResourceContribution"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "4",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "claimsContributionType",
+      "judged": [
+        "49",
+        "50"
+      ],
+      "non_positive": [
+        "49",
+        "50"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "4": "positive",
+          "49": "non_positive",
+          "50": "non_positive"
+        },
+        "B": {
+          "4": "rejected",
+          "49": "non_positive",
+          "50": "non_positive"
+        }
+      },
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "43",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "producesOutputArtifact",
+      "judged": [
+        "6",
+        "56"
+      ],
+      "non_positive": [
+        "6",
+        "56"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "43": "rejected",
+          "56": "non_positive",
+          "6": "non_positive"
+        },
+        "B": {
+          "43": "rejected",
+          "56": "non_positive",
+          "6": "non_positive"
+        }
+      },
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "42",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "producesOutputArtifact",
+      "judged": [
+        "51",
+        "52"
+      ],
+      "non_positive": [
+        "51",
+        "52"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "42": "rejected",
+          "51": "non_positive",
+          "52": "non_positive"
+        },
+        "B": {
+          "42": "non_positive",
+          "51": "non_positive",
+          "52": "non_positive"
+        }
+      },
+      "term": "revmeta:producesOutputArtifact.DesignArtifact"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "76",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "producesOutputArtifact",
+      "judged": [
+        "6",
+        "54"
+      ],
+      "non_positive": [
+        "6",
+        "54"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "54": "non_positive",
+          "6": "non_positive",
+          "76": "non_positive"
+        },
+        "B": {
+          "54": "non_positive",
+          "6": "non_positive",
+          "76": "rejected"
+        }
+      },
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "57",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "producesOutputArtifact",
+      "judged": [
+        "5",
+        "56"
+      ],
+      "non_positive": [
+        "5",
+        "56"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "5": "non_positive",
+          "56": "non_positive",
+          "57": "rejected"
+        },
+        "B": {
+          "5": "non_positive",
+          "56": "non_positive",
+          "57": "non_positive"
+        }
+      },
+      "term": "revmeta:producesOutputArtifact.ResearchResource"
+    },
+    {
+      "counts": {
+        "agreed": 1,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 2,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "6",
+          "reason": "rejected"
+        },
+        {
+          "document_id": "58",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "producesOutputArtifact",
+      "judged": [
+        "59"
+      ],
+      "non_positive": [
+        "59"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "58": "rejected",
+          "59": "non_positive",
+          "6": "rejected"
+        },
+        "B": {
+          "58": "positive",
+          "59": "non_positive",
+          "6": "non_positive"
+        }
+      },
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 1,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [
+        {
+          "document_id": "4",
+          "reason": "discordant"
+        }
+      ],
+      "facet": "hasReviewDesign",
+      "judged": [
+        "61",
+        "78"
+      ],
+      "non_positive": [
+        "61"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "78"
+      ],
+      "series_states": {
+        "A": {
+          "4": "non_positive",
+          "61": "non_positive",
+          "78": "positive"
+        },
+        "B": {
+          "4": "positive",
+          "61": "non_positive",
+          "78": "positive"
+        }
+      },
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasReviewDesign",
+      "judged": [
+        "4",
+        "63",
+        "71"
+      ],
+      "non_positive": [
+        "4",
+        "63"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "71"
+      ],
+      "series_states": {
+        "A": {
+          "4": "non_positive",
+          "63": "non_positive",
+          "71": "positive"
+        },
+        "B": {
+          "4": "non_positive",
+          "63": "non_positive",
+          "71": "positive"
+        }
+      },
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasReviewDesign",
+      "judged": [
+        "6",
+        "9",
+        "64"
+      ],
+      "non_positive": [
+        "6",
+        "64"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "9"
+      ],
+      "series_states": {
+        "A": {
+          "6": "non_positive",
+          "64": "non_positive",
+          "9": "positive"
+        },
+        "B": {
+          "6": "non_positive",
+          "64": "non_positive",
+          "9": "positive"
+        }
+      },
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasReviewDesign",
+      "judged": [
+        "20",
+        "65",
+        "77"
+      ],
+      "non_positive": [
+        "20",
+        "65"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "77"
+      ],
+      "series_states": {
+        "A": {
+          "20": "non_positive",
+          "65": "non_positive",
+          "77": "positive"
+        },
+        "B": {
+          "20": "non_positive",
+          "65": "non_positive",
+          "77": "positive"
+        }
+      },
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "4",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasReviewDesign",
+      "judged": [
+        "6",
+        "66"
+      ],
+      "non_positive": [
+        "6",
+        "66"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "4": "positive",
+          "6": "non_positive",
+          "66": "non_positive"
+        },
+        "B": {
+          "4": "rejected",
+          "6": "non_positive",
+          "66": "non_positive"
+        }
+      },
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign"
+    },
+    {
+      "counts": {
+        "agreed": 1,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 2,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "4",
+          "reason": "rejected"
+        },
+        {
+          "document_id": "5",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasReviewDesign",
+      "judged": [
+        "1"
+      ],
+      "non_positive": [
+        "1"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "1": "non_positive",
+          "4": "non_positive",
+          "5": "rejected"
+        },
+        "B": {
+          "1": "non_positive",
+          "4": "rejected",
+          "5": "positive"
+        }
+      },
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasReviewDesign",
+      "judged": [
+        "5",
+        "45",
+        "79"
+      ],
+      "non_positive": [
+        "5",
+        "45"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "79"
+      ],
+      "series_states": {
+        "A": {
+          "45": "non_positive",
+          "5": "non_positive",
+          "79": "positive"
+        },
+        "B": {
+          "45": "non_positive",
+          "5": "non_positive",
+          "79": "positive"
+        }
+      },
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign"
+    },
+    {
+      "counts": {
+        "agreed": 1,
+        "excluded": {
+          "discordant": 1,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "2",
+          "reason": "rejected"
+        },
+        {
+          "document_id": "43",
+          "reason": "discordant"
+        }
+      ],
+      "facet": "hasPublicationFunction",
+      "judged": [
+        "50"
+      ],
+      "non_positive": [
+        "50"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "2": "positive",
+          "43": "positive",
+          "50": "non_positive"
+        },
+        "B": {
+          "2": "rejected",
+          "43": "non_positive",
+          "50": "non_positive"
+        }
+      },
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "37",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasPublicationFunction",
+      "judged": [
+        "49",
+        "51"
+      ],
+      "non_positive": [
+        "49",
+        "51"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "37": "positive",
+          "49": "non_positive",
+          "51": "non_positive"
+        },
+        "B": {
+          "37": "rejected",
+          "49": "non_positive",
+          "51": "non_positive"
+        }
+      },
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasPublicationFunction",
+      "judged": [
+        "49",
+        "52",
+        "75"
+      ],
+      "non_positive": [
+        "49",
+        "52"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "75"
+      ],
+      "series_states": {
+        "A": {
+          "49": "non_positive",
+          "52": "non_positive",
+          "75": "positive"
+        },
+        "B": {
+          "49": "non_positive",
+          "52": "non_positive",
+          "75": "positive"
+        }
+      },
+      "term": "revmeta:hasPublicationFunction.TutorialFunction"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 3,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [],
+      "facet": "hasPublicationFunction",
+      "judged": [
+        "43",
+        "56",
+        "58"
+      ],
+      "non_positive": [
+        "43",
+        "56",
+        "58"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "43": "non_positive",
+          "56": "non_positive",
+          "58": "non_positive"
+        },
+        "B": {
+          "43": "non_positive",
+          "56": "non_positive",
+          "58": "non_positive"
+        }
+      },
+      "term": "revmeta:hasPublicationFunction.PositionFunction"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "4",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasPublicationFunction",
+      "judged": [
+        "54",
+        "62"
+      ],
+      "non_positive": [
+        "54",
+        "62"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "4": "non_positive",
+          "54": "non_positive",
+          "62": "non_positive"
+        },
+        "B": {
+          "4": "rejected",
+          "54": "non_positive",
+          "62": "non_positive"
+        }
+      },
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasPublicationFunction",
+      "judged": [
+        "17",
+        "49",
+        "56"
+      ],
+      "non_positive": [
+        "49",
+        "56"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "17"
+      ],
+      "series_states": {
+        "A": {
+          "17": "positive",
+          "49": "non_positive",
+          "56": "non_positive"
+        },
+        "B": {
+          "17": "positive",
+          "49": "non_positive",
+          "56": "non_positive"
+        }
+      },
+      "term": "revmeta:hasPublicationFunction.VisionFunction"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 0
+      },
+      "evaluable": false,
+      "excluded": [
+        {
+          "document_id": "45",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasCorpusComposition",
+      "judged": [
+        "55",
+        "59"
+      ],
+      "non_positive": [
+        "55",
+        "59"
+      ],
+      "not_evaluable_reasons": [
+        "no_agreed_positives"
+      ],
+      "positive": [],
+      "series_states": {
+        "A": {
+          "45": "positive",
+          "55": "non_positive",
+          "59": "non_positive"
+        },
+        "B": {
+          "45": "rejected",
+          "55": "non_positive",
+          "59": "non_positive"
+        }
+      },
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus"
+    },
+    {
+      "counts": {
+        "agreed": 2,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 1,
+          "unresolved": 0
+        },
+        "non_positive": 1,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [
+        {
+          "document_id": "61",
+          "reason": "rejected"
+        }
+      ],
+      "facet": "hasCorpusComposition",
+      "judged": [
+        "14",
+        "55"
+      ],
+      "non_positive": [
+        "55"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "14"
+      ],
+      "series_states": {
+        "A": {
+          "14": "positive",
+          "55": "non_positive",
+          "61": "non_positive"
+        },
+        "B": {
+          "14": "positive",
+          "55": "non_positive",
+          "61": "rejected"
+        }
+      },
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus"
+    },
+    {
+      "counts": {
+        "agreed": 3,
+        "excluded": {
+          "discordant": 0,
+          "missing": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "non_positive": 2,
+        "planned": 3,
+        "positive": 1
+      },
+      "evaluable": true,
+      "excluded": [],
+      "facet": "hasRegistrationStatus",
+      "judged": [
+        "50",
+        "62",
+        "82"
+      ],
+      "non_positive": [
+        "50",
+        "62"
+      ],
+      "not_evaluable_reasons": [],
+      "positive": [
+        "82"
+      ],
+      "series_states": {
+        "A": {
+          "50": "non_positive",
+          "62": "non_positive",
+          "82": "positive"
+        },
+        "B": {
+          "50": "non_positive",
+          "62": "non_positive",
+          "82": "positive"
+        }
+      },
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered"
+    }
+  ],
+  "freeze": {
+    "path": "resources/retrieval/experiments/RET-001-collection/inputs/freeze.json",
+    "sha256": "9af911eeec2c4dc47f571c02d946820ef4dadeeffe50c8095a8c444d694eb5f7"
+  },
+  "freeze_commit": "ebea6fa63bcc0c662356818372b73ff2464d841a",
+  "inputs": {
+    "profiles_a": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/profiles/series-A.json",
+      "sha256": "5ffdb69affce0dae8b40badda11a3a8ead74c319f5782bb1070043cbe0fda183"
+    },
+    "profiles_b": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/profiles/series-B.json",
+      "sha256": "558cfdb4a2cc3393b167a989b8de8eea5d000fbef707563bff85620e6454238a"
+    }
+  },
+  "kind": "reference",
+  "reference_rule": "RET-010",
+  "schema_version": 2,
+  "scientific_lock": {
+    "codebook": {
+      "path": "docs/development/semantics/proposals/rev3/revmeta-codebook-102-consolidated-candidate.md",
+      "revision": "ea49afd319532417fbc0ed70b4da10afa5a87a78",
+      "sha256": "4224214fc10ab430502612ad6110114d8ed1e65ca27dd9f7917777f4f7ea627e"
+    },
+    "contract": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/inputs/engine-contract.json",
+      "revision": "4fe68e84be522c231653dc513cd7547eda9c5a44",
+      "sha256": "3fc5c1c3867986db45972936a4c57bdb9f60603919788c30765feae9eced7f8d"
+    },
+    "registry": {
+      "path": "resources/vocabulary/inputs/registry.json",
+      "revision": "f47f05eea9d4a9e6987e23b051cb103dfb4fb707",
+      "sha256": "352f832524975847b000ef097bcb2da98406791a511b5d6eecbb1491ab6b2e4e"
+    },
+    "vocabulary_version": "0008_revmeta_2; SCALE-97 pinned Rev3 candidate Codebook"
+  },
+  "series_ids": {
+    "A": "A",
+    "B": "B"
+  }
+}

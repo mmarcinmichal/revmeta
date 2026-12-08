@@ -6,14 +6,29 @@ import sys
 
 
 def main() -> None:
+    if sys.argv[1:2] == ["status"]:
+        from revmeta.status import main as run_status
+        run_status(sys.argv[2:])
+        return
+    if sys.argv[1:2] == ["retrieval"]:
+        from revmeta.retrieval.cli import main as run_retrieval
+        run_retrieval(sys.argv[2:])
+        return
+    if sys.argv[1:2] == ["profiles"]:
+        from revmeta.profiles.cli import main as run_profiles
+        run_profiles(sys.argv[2:])
+        return
     # Keep release operations behind their own CLI and dependency boundary.
     if sys.argv[1:2] == ["release"]:
-        from revmeta.release.cli import main as run_release
+        from revmeta.vocabulary.release.cli import main as run_release
         run_release(sys.argv[2:])
         return
     parser = argparse.ArgumentParser(prog="revmeta")
     commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("status", help="Show remote module boards and open task branches")
     commands.add_parser("release", help="Prepare offline release/Pages candidates")
+    commands.add_parser("profiles", help="Compile, package, replay and verify private profiles locally")
+    commands.add_parser("retrieval", help="Private offline text cache, BM25, facets and silver evaluation")
     build = commands.add_parser("build", help="Rebuild controlled vocabulary outputs")
     build.add_argument("--registry")
     build.add_argument("--mappings")
@@ -28,7 +43,7 @@ def main() -> None:
     analyze.add_argument("--plot", action="store_true")
     args = parser.parse_args()
     if args.command == "build":
-        from revmeta.build.cli import main as run_build
+        from revmeta.vocabulary.cli import main as run_build
         argv = []
         for name in ("registry", "mappings", "guide", "output", "base"):
             value = getattr(args, name)
@@ -40,7 +55,7 @@ def main() -> None:
             argv.append("--allow-partial")
         run_build(argv)
     else:
-        from revmeta.analysis.mapping_coverage import main as run_analysis
+        from revmeta.vocabulary.analysis.mapping_coverage import main as run_analysis
         sys.argv = ["mapping_coverage", *([] if not args.output_prefix else
                     ["--output-prefix", args.output_prefix]), *(
                     ["--plot"] if args.plot else [])]

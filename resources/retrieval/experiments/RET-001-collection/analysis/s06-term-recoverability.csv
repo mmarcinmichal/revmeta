@@ -1,0 +1,106 @@
+facet,term,model,positions,mean_ap,random_ap,difference,strict_3_of_3,lenient_2_of_3,definition_only_q1
+Contribution type,revmeta:claimsContributionType.MethodologicalContribution,M1,"(2,2,2)",0.5,0.61111111111111116,-0.1111111111111111,False,False,False
+Contribution type,revmeta:claimsContributionType.MethodologicalContribution,M2,"(2,1,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,False
+Contribution type,revmeta:claimsContributionType.MethodologicalContribution,M3,"(1,2,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Analytical object type,revmeta:hasAnalyticalObjectType.ExistingReview,M1,"(2,2,1)",0.66666666666666663,0.61111111111111116,0.055555555555555552,False,False,False
+Analytical object type,revmeta:hasAnalyticalObjectType.ExistingReview,M2,"(2,1,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,False
+Analytical object type,revmeta:hasAnalyticalObjectType.ExistingReview,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Analytical object type,revmeta:hasAnalyticalObjectType.Finding,M1,"(1,1,1)",1,0.75,0.25,True,True,True
+Analytical object type,revmeta:hasAnalyticalObjectType.Finding,M2,"(2,1,2)",0.66666666666666663,0.75,-0.083333333333333329,False,False,False
+Analytical object type,revmeta:hasAnalyticalObjectType.Finding,M3,"(2,2,2)",0.5,0.75,-0.25,False,False,False
+Analytical object type,revmeta:hasAnalyticalObjectType.Framework,M1,"(1,2,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Analytical object type,revmeta:hasAnalyticalObjectType.Framework,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Analytical object type,revmeta:hasAnalyticalObjectType.Framework,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Analytical object type,revmeta:hasAnalyticalObjectType.ResearchMethod,M1,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Analytical object type,revmeta:hasAnalyticalObjectType.ResearchMethod,M2,"(1,2,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Analytical object type,revmeta:hasAnalyticalObjectType.ResearchMethod,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Corpus composition,revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus,M1,"(2,2,1)",0.66666666666666663,0.75,-0.083333333333333329,False,False,False
+Corpus composition,revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus,M2,"(2,2,2)",0.5,0.75,-0.25,False,False,False
+Corpus composition,revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus,M3,"(2,2,2)",0.5,0.75,-0.25,False,False,False
+Corpus composition,revmeta:hasCorpusComposition.GreyLiteratureCorpus,M1,"(1,1,1)",1,0.75,0.25,True,True,True
+Corpus composition,revmeta:hasCorpusComposition.GreyLiteratureCorpus,M2,"(1,2,2)",0.66666666666666663,0.75,-0.083333333333333329,False,False,True
+Corpus composition,revmeta:hasCorpusComposition.GreyLiteratureCorpus,M3,"(2,2,2)",0.5,0.75,-0.25,False,False,False
+Evidence source role,revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource,M1,"(1,2,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Evidence source role,revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Evidence source role,revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Evidence source role,revmeta:hasEvidenceSourceRole.PrimaryStudyReport,M1,"(3,3,1)",0.55555555555555558,0.61111111111111116,-0.055555555555555552,False,False,False
+Evidence source role,revmeta:hasEvidenceSourceRole.PrimaryStudyReport,M2,"(3,3,2)",0.3888888888888889,0.61111111111111116,-0.22222222222222221,False,False,False
+Evidence source role,revmeta:hasEvidenceSourceRole.PrimaryStudyReport,M3,"(3,3,2)",0.3888888888888889,0.61111111111111116,-0.22222222222222221,False,False,False
+Evidence source role,revmeta:hasEvidenceSourceRole.SecondaryStudyReport,M1,"(3,2,2)",0.44444444444444442,0.61111111111111116,-0.16666666666666666,False,False,False
+Evidence source role,revmeta:hasEvidenceSourceRole.SecondaryStudyReport,M2,"(3,1,1)",0.77777777777777779,0.61111111111111116,0.16666666666666666,False,True,False
+Evidence source role,revmeta:hasEvidenceSourceRole.SecondaryStudyReport,M3,"(1,2,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Publication function,revmeta:hasPublicationFunction.AgendaSettingFunction,M1,"(1,2,1)",0.83333333333333337,0.75,0.083333333333333329,False,True,True
+Publication function,revmeta:hasPublicationFunction.AgendaSettingFunction,M2,"(1,1,1)",1,0.75,0.25,True,True,True
+Publication function,revmeta:hasPublicationFunction.AgendaSettingFunction,M3,"(1,1,1)",1,0.75,0.25,True,True,True
+Publication function,revmeta:hasPublicationFunction.SurveyFunction,M1,"(1,1,1)",1,0.75,0.25,True,True,True
+Publication function,revmeta:hasPublicationFunction.SurveyFunction,M2,"(2,2,2)",0.5,0.75,-0.25,False,False,False
+Publication function,revmeta:hasPublicationFunction.SurveyFunction,M3,"(2,2,2)",0.5,0.75,-0.25,False,False,False
+Publication function,revmeta:hasPublicationFunction.TutorialFunction,M1,"(3,2,2)",0.44444444444444442,0.61111111111111116,-0.16666666666666666,False,False,False
+Publication function,revmeta:hasPublicationFunction.TutorialFunction,M2,"(3,3,3)",0.33333333333333331,0.61111111111111116,-0.27777777777777779,False,False,False
+Publication function,revmeta:hasPublicationFunction.TutorialFunction,M3,"(3,3,3)",0.33333333333333331,0.61111111111111116,-0.27777777777777779,False,False,False
+Publication function,revmeta:hasPublicationFunction.VisionFunction,M1,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Publication function,revmeta:hasPublicationFunction.VisionFunction,M2,"(3,3,2)",0.3888888888888889,0.61111111111111116,-0.22222222222222221,False,False,False
+Publication function,revmeta:hasPublicationFunction.VisionFunction,M3,"(1,3,1)",0.77777777777777779,0.61111111111111116,0.16666666666666666,False,True,True
+Registration status,revmeta:hasRegistrationStatus.ExplicitlyNotRegistered,M1,"(2,1,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,False
+Registration status,revmeta:hasRegistrationStatus.ExplicitlyNotRegistered,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Registration status,revmeta:hasRegistrationStatus.ExplicitlyNotRegistered,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Registration status,revmeta:hasRegistrationStatus.Registered,M1,"(2,3,2)",0.44444444444444442,0.61111111111111116,-0.16666666666666666,False,False,False
+Registration status,revmeta:hasRegistrationStatus.Registered,M2,"(3,3,3)",0.33333333333333331,0.61111111111111116,-0.27777777777777779,False,False,False
+Registration status,revmeta:hasRegistrationStatus.Registered,M3,"(2,3,3)",0.3888888888888889,0.61111111111111116,-0.22222222222222221,False,False,False
+Review design,revmeta:hasReviewDesign.IntegrativeReviewDesign,M1,"(2,2,2)",0.5,0.61111111111111116,-0.1111111111111111,False,False,False
+Review design,revmeta:hasReviewDesign.IntegrativeReviewDesign,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Review design,revmeta:hasReviewDesign.IntegrativeReviewDesign,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Review design,revmeta:hasReviewDesign.NarrativeReviewDesign,M1,"(2,1,1)",0.83333333333333337,0.75,0.083333333333333329,False,True,False
+Review design,revmeta:hasReviewDesign.NarrativeReviewDesign,M2,"(1,1,1)",1,0.75,0.25,True,True,True
+Review design,revmeta:hasReviewDesign.NarrativeReviewDesign,M3,"(1,1,1)",1,0.75,0.25,True,True,True
+Review design,revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign,M1,"(2,3,3)",0.3888888888888889,0.61111111111111116,-0.22222222222222221,False,False,False
+Review design,revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Review design,revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign,M3,"(1,1,2)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Review design,revmeta:hasReviewDesign.RealistReviewDesign,M1,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Review design,revmeta:hasReviewDesign.RealistReviewDesign,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Review design,revmeta:hasReviewDesign.RealistReviewDesign,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Review design,revmeta:hasReviewDesign.ScopingReviewDesign,M1,"(2,3,2)",0.44444444444444442,0.61111111111111116,-0.16666666666666666,False,False,False
+Review design,revmeta:hasReviewDesign.ScopingReviewDesign,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Review design,revmeta:hasReviewDesign.ScopingReviewDesign,M3,"(2,1,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,False
+Review design,revmeta:hasReviewDesign.SystematicMappingDesign,M1,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Review design,revmeta:hasReviewDesign.SystematicMappingDesign,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Review design,revmeta:hasReviewDesign.SystematicMappingDesign,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Review design,revmeta:hasReviewDesign.SystematicReviewDesign,M1,"(1,1,1)",1,0.75,0.25,True,True,True
+Review design,revmeta:hasReviewDesign.SystematicReviewDesign,M2,"(2,2,2)",0.5,0.75,-0.25,False,False,False
+Review design,revmeta:hasReviewDesign.SystematicReviewDesign,M3,"(2,1,1)",0.83333333333333337,0.75,0.083333333333333329,False,True,False
+Review design,revmeta:hasReviewDesign.SystematizedReviewDesign,M1,"(1,2,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Review design,revmeta:hasReviewDesign.SystematizedReviewDesign,M2,"(3,3,3)",0.33333333333333331,0.61111111111111116,-0.27777777777777779,False,False,False
+Review design,revmeta:hasReviewDesign.SystematizedReviewDesign,M3,"(2,2,2)",0.5,0.61111111111111116,-0.1111111111111111,False,False,False
+Source document type,revmeta:hasSourceDocumentType.BlogPost,M1,"(1,2,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Source document type,revmeta:hasSourceDocumentType.BlogPost,M2,"(1,2,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Source document type,revmeta:hasSourceDocumentType.BlogPost,M3,"(3,3,3)",0.33333333333333331,0.61111111111111116,-0.27777777777777779,False,False,False
+Source document type,revmeta:hasSourceDocumentType.ConferencePaper,M1,"(1,1,1)",1,0.75,0.25,True,True,True
+Source document type,revmeta:hasSourceDocumentType.ConferencePaper,M2,"(1,1,1)",1,0.75,0.25,True,True,True
+Source document type,revmeta:hasSourceDocumentType.ConferencePaper,M3,"(1,1,2)",0.83333333333333337,0.75,0.083333333333333329,False,True,True
+Source document type,revmeta:hasSourceDocumentType.EditorialCommentary,M1,"(2,1,2)",0.66666666666666663,0.61111111111111116,0.055555555555555552,False,False,False
+Source document type,revmeta:hasSourceDocumentType.EditorialCommentary,M2,"(2,2,2)",0.5,0.61111111111111116,-0.1111111111111111,False,False,False
+Source document type,revmeta:hasSourceDocumentType.EditorialCommentary,M3,"(2,2,1)",0.66666666666666663,0.61111111111111116,0.055555555555555552,False,False,False
+Source document type,revmeta:hasSourceDocumentType.Guideline,M1,"(3,1,1)",0.77777777777777779,0.61111111111111116,0.16666666666666666,False,True,False
+Source document type,revmeta:hasSourceDocumentType.Guideline,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Source document type,revmeta:hasSourceDocumentType.Guideline,M3,"(3,2,2)",0.44444444444444442,0.61111111111111116,-0.16666666666666666,False,False,False
+Source document type,revmeta:hasSourceDocumentType.Preprint,M1,"(2,1,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,False
+Source document type,revmeta:hasSourceDocumentType.Preprint,M2,"(3,3,2)",0.3888888888888889,0.61111111111111116,-0.22222222222222221,False,False,False
+Source document type,revmeta:hasSourceDocumentType.Preprint,M3,"(2,3,3)",0.3888888888888889,0.61111111111111116,-0.22222222222222221,False,False,False
+Source document type,revmeta:hasSourceDocumentType.ProgrammeManual,M1,"(1,2,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Source document type,revmeta:hasSourceDocumentType.ProgrammeManual,M2,"(2,2,2)",0.5,0.61111111111111116,-0.1111111111111111,False,False,False
+Source document type,revmeta:hasSourceDocumentType.ProgrammeManual,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Source document type,revmeta:hasSourceDocumentType.Standard,M1,"(1,2,1)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Source document type,revmeta:hasSourceDocumentType.Standard,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Source document type,revmeta:hasSourceDocumentType.Standard,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Source document type,revmeta:hasSourceDocumentType.TechnicalReport,M1,"(3,3,2)",0.3888888888888889,0.61111111111111116,-0.22222222222222221,False,False,False
+Source document type,revmeta:hasSourceDocumentType.TechnicalReport,M2,"(3,3,3)",0.33333333333333331,0.61111111111111116,-0.27777777777777779,False,False,False
+Source document type,revmeta:hasSourceDocumentType.TechnicalReport,M3,"(3,2,2)",0.44444444444444442,0.61111111111111116,-0.16666666666666666,False,False,False
+Source document type,revmeta:hasSourceDocumentType.WhitePaper,M1,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Source document type,revmeta:hasSourceDocumentType.WhitePaper,M2,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Source document type,revmeta:hasSourceDocumentType.WhitePaper,M3,"(1,1,1)",1,0.61111111111111116,0.3888888888888889,True,True,True
+Update mode,revmeta:hasUpdateMode.LivingUpdateMode,M1,"(1,1,3)",0.77777777777777779,0.61111111111111116,0.16666666666666666,False,True,True
+Update mode,revmeta:hasUpdateMode.LivingUpdateMode,M2,"(2,3,2)",0.44444444444444442,0.61111111111111116,-0.16666666666666666,False,False,False
+Update mode,revmeta:hasUpdateMode.LivingUpdateMode,M3,"(2,1,2)",0.66666666666666663,0.61111111111111116,0.055555555555555552,False,False,False
+Synthesis method,revmeta:usesSynthesisMethod.MixedMethodsSynthesis,M1,"(2,1,3)",0.61111111111111116,0.61111111111111116,0,False,False,False
+Synthesis method,revmeta:usesSynthesisMethod.MixedMethodsSynthesis,M2,"(1,1,2)",0.83333333333333337,0.61111111111111116,0.22222222222222221,False,True,True
+Synthesis method,revmeta:usesSynthesisMethod.MixedMethodsSynthesis,M3,"(2,1,3)",0.61111111111111116,0.61111111111111116,0,False,False,False
