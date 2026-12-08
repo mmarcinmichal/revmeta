@@ -1,0 +1,6738 @@
+{
+  "code_commit": "0416f5ed95c092106a359e467d9473290c688e8c",
+  "freeze": {
+    "path": "resources/retrieval/experiments/RET-001-collection/inputs/freeze.json",
+    "sha256": "9af911eeec2c4dc47f571c02d946820ef4dadeeffe50c8095a8c444d694eb5f7"
+  },
+  "freeze_commit": "ebea6fa63bcc0c662356818372b73ff2464d841a",
+  "inputs": {
+    "config": {
+      "path": "resources/retrieval/experiments/RET-001-collection/inputs/retrieval-config.json",
+      "sha256": "3035c02f9a02b6656e5194ed6b13996e779dc47cd804ca2d5801ab84ae164b83"
+    },
+    "text_cache": {
+      "path": "resources/retrieval/experiments/RET-001-collection/text/manifest.json",
+      "sha256": "f64b7990198c5f5e4a221e7e56754838b2ce7cc1e949c9c4b8cb8bd386ba90f3"
+    },
+    "variants": {
+      "path": "resources/retrieval/experiments/RET-001-collection/inputs/query-variants.json",
+      "sha256": "bf1b8f8980446208acbf5ededd99a8af9f49d3696e774e610c28a39e7d831bd4"
+    }
+  },
+  "kind": "bm25",
+  "queries": [
+    {
+      "ranking": [
+        {
+          "document_id": "39",
+          "score": 8.007305088886904
+        },
+        {
+          "document_id": "26",
+          "score": 5.330174026018696
+        },
+        {
+          "document_id": "1",
+          "score": 4.422950625236582
+        }
+      ],
+      "scope": [
+        "1",
+        "26",
+        "39"
+      ],
+      "term": "revmeta:hasPublicationFunction.SurveyFunction",
+      "variant_id": "hasPublicationFunction.SurveyFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "39",
+          "score": 12.96585228033836
+        },
+        {
+          "document_id": "26",
+          "score": 11.240858412990614
+        },
+        {
+          "document_id": "1",
+          "score": 5.849519942569782
+        }
+      ],
+      "scope": [
+        "1",
+        "26",
+        "39"
+      ],
+      "term": "revmeta:hasPublicationFunction.SurveyFunction",
+      "variant_id": "hasPublicationFunction.SurveyFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "39",
+          "score": 9.575026134727787
+        },
+        {
+          "document_id": "26",
+          "score": 7.657312174406837
+        },
+        {
+          "document_id": "1",
+          "score": 6.744462149582119
+        }
+      ],
+      "scope": [
+        "1",
+        "26",
+        "39"
+      ],
+      "term": "revmeta:hasPublicationFunction.SurveyFunction",
+      "variant_id": "hasPublicationFunction.SurveyFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 8.811546707007382
+        },
+        {
+          "document_id": "37",
+          "score": 5.281723184274649
+        },
+        {
+          "document_id": "56",
+          "score": 5.24591418971584
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction",
+      "variant_id": "hasPublicationFunction.AgendaSettingFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 9.389156325826425
+        },
+        {
+          "document_id": "56",
+          "score": 7.616605159710727
+        },
+        {
+          "document_id": "60",
+          "score": 7.48741267241897
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction",
+      "variant_id": "hasPublicationFunction.AgendaSettingFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 8.563523271176557
+        },
+        {
+          "document_id": "56",
+          "score": 5.461439394727674
+        },
+        {
+          "document_id": "37",
+          "score": 5.31283066279376
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction",
+      "variant_id": "hasPublicationFunction.AgendaSettingFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 8.404286557482964
+        },
+        {
+          "document_id": "5",
+          "score": 7.495957374420675
+        },
+        {
+          "document_id": "67",
+          "score": 6.017061602544937
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "67"
+      ],
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction",
+      "variant_id": "hasPublicationFunction.ProtocolFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 10.664282125115886
+        },
+        {
+          "document_id": "67",
+          "score": 8.768855448215692
+        },
+        {
+          "document_id": "5",
+          "score": 7.493007189227305
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "67"
+      ],
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction",
+      "variant_id": "hasPublicationFunction.ProtocolFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 7.758867662623544
+        },
+        {
+          "document_id": "5",
+          "score": 6.63445748405023
+        },
+        {
+          "document_id": "67",
+          "score": 6.318710276722403
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "67"
+      ],
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction",
+      "variant_id": "hasPublicationFunction.ProtocolFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 7.5617864337161915
+        },
+        {
+          "document_id": "14",
+          "score": 5.9307576160113396
+        },
+        {
+          "document_id": "10",
+          "score": 5.045512903515793
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "14"
+      ],
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign",
+      "variant_id": "hasReviewDesign.ScopingReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 9.99259916562036
+        },
+        {
+          "document_id": "10",
+          "score": 5.027767383209858
+        },
+        {
+          "document_id": "14",
+          "score": 4.7581769926615225
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "14"
+      ],
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign",
+      "variant_id": "hasReviewDesign.ScopingReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 7.490152388430262
+        },
+        {
+          "document_id": "14",
+          "score": 6.276378919346818
+        },
+        {
+          "document_id": "10",
+          "score": 5.54997504997983
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "14"
+      ],
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign",
+      "variant_id": "hasReviewDesign.ScopingReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "72",
+          "score": 9.497194665426917
+        },
+        {
+          "document_id": "19",
+          "score": 3.44621655757215
+        },
+        {
+          "document_id": "41",
+          "score": 3.121338055704271
+        }
+      ],
+      "scope": [
+        "19",
+        "41",
+        "72"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis",
+      "variant_id": "usesSynthesisMethod.MetaAnalysis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "72",
+          "score": 7.434616429749104
+        },
+        {
+          "document_id": "41",
+          "score": 4.546703494652595
+        },
+        {
+          "document_id": "19",
+          "score": 3.3126147097254166
+        }
+      ],
+      "scope": [
+        "19",
+        "41",
+        "72"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis",
+      "variant_id": "usesSynthesisMethod.MetaAnalysis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "41",
+          "score": 5.97285740782418
+        },
+        {
+          "document_id": "19",
+          "score": 5.537890692192007
+        },
+        {
+          "document_id": "72",
+          "score": 3.8810328018520455
+        }
+      ],
+      "scope": [
+        "19",
+        "41",
+        "72"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis",
+      "variant_id": "usesSynthesisMethod.MetaAnalysis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "8",
+          "score": 10.363105779830876
+        },
+        {
+          "document_id": "19",
+          "score": 8.221746424587057
+        },
+        {
+          "document_id": "67",
+          "score": 6.650005914994176
+        }
+      ],
+      "scope": [
+        "8",
+        "19",
+        "67"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign",
+      "variant_id": "hasReviewDesign.SystematicReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "8",
+          "score": 10.940328417696751
+        },
+        {
+          "document_id": "19",
+          "score": 9.101652675451946
+        },
+        {
+          "document_id": "67",
+          "score": 6.474368753604442
+        }
+      ],
+      "scope": [
+        "8",
+        "19",
+        "67"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign",
+      "variant_id": "hasReviewDesign.SystematicReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "19",
+          "score": 8.323558401423423
+        },
+        {
+          "document_id": "8",
+          "score": 6.900752940563989
+        },
+        {
+          "document_id": "67",
+          "score": 4.72279360522531
+        }
+      ],
+      "scope": [
+        "8",
+        "19",
+        "67"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign",
+      "variant_id": "hasReviewDesign.SystematicReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 17.48171986550527
+        },
+        {
+          "document_id": "22",
+          "score": 6.3416870526354865
+        },
+        {
+          "document_id": "36",
+          "score": 5.1156772857016195
+        }
+      ],
+      "scope": [
+        "22",
+        "36",
+        "57"
+      ],
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis",
+      "variant_id": "usesSynthesisMethod.DescriptiveMappingSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 11.758623834853857
+        },
+        {
+          "document_id": "36",
+          "score": 7.625622060102702
+        },
+        {
+          "document_id": "22",
+          "score": 5.685924762606882
+        }
+      ],
+      "scope": [
+        "22",
+        "36",
+        "57"
+      ],
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis",
+      "variant_id": "usesSynthesisMethod.DescriptiveMappingSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 16.058693236407358
+        },
+        {
+          "document_id": "22",
+          "score": 7.614857885416096
+        },
+        {
+          "document_id": "36",
+          "score": 5.731186022020497
+        }
+      ],
+      "scope": [
+        "22",
+        "36",
+        "57"
+      ],
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis",
+      "variant_id": "usesSynthesisMethod.DescriptiveMappingSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 11.026508043367633
+        },
+        {
+          "document_id": "56",
+          "score": 8.481103344385824
+        },
+        {
+          "document_id": "37",
+          "score": 7.246824138103803
+        }
+      ],
+      "scope": [
+        "6",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.EvidenceMap",
+      "variant_id": "producesOutputArtifact.EvidenceMap.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 10.37956036600026
+        },
+        {
+          "document_id": "56",
+          "score": 9.6716872903771
+        },
+        {
+          "document_id": "37",
+          "score": 7.531713367299274
+        }
+      ],
+      "scope": [
+        "6",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.EvidenceMap",
+      "variant_id": "producesOutputArtifact.EvidenceMap.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 9.261135722941995
+        },
+        {
+          "document_id": "56",
+          "score": 9.158041048123655
+        },
+        {
+          "document_id": "37",
+          "score": 8.396685051111668
+        }
+      ],
+      "scope": [
+        "6",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.EvidenceMap",
+      "variant_id": "producesOutputArtifact.EvidenceMap.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "49",
+          "score": 6.30047846348234
+        },
+        {
+          "document_id": "43",
+          "score": 5.894114905692847
+        },
+        {
+          "document_id": "39",
+          "score": 4.524936473809179
+        }
+      ],
+      "scope": [
+        "39",
+        "43",
+        "49"
+      ],
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution",
+      "variant_id": "claimsContributionType.ResearchAgendaContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "49",
+          "score": 7.80270118845908
+        },
+        {
+          "document_id": "43",
+          "score": 5.414031236035796
+        },
+        {
+          "document_id": "39",
+          "score": 2.9274939320518265
+        }
+      ],
+      "scope": [
+        "39",
+        "43",
+        "49"
+      ],
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution",
+      "variant_id": "claimsContributionType.ResearchAgendaContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "43",
+          "score": 8.7267961543045
+        },
+        {
+          "document_id": "49",
+          "score": 5.901042466258183
+        },
+        {
+          "document_id": "39",
+          "score": 5.767863989656563
+        }
+      ],
+      "scope": [
+        "39",
+        "43",
+        "49"
+      ],
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution",
+      "variant_id": "claimsContributionType.ResearchAgendaContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "81",
+          "score": 16.0123455236742
+        },
+        {
+          "document_id": "22",
+          "score": 11.975068216634643
+        },
+        {
+          "document_id": "72",
+          "score": 8.867653420032294
+        }
+      ],
+      "scope": [
+        "22",
+        "72",
+        "81"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource",
+      "variant_id": "hasEvidenceSourceRole.MethodologicalGuidanceSource.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "22",
+          "score": 15.80941459781286
+        },
+        {
+          "document_id": "81",
+          "score": 12.180879250362638
+        },
+        {
+          "document_id": "72",
+          "score": 8.117819840803898
+        }
+      ],
+      "scope": [
+        "22",
+        "72",
+        "81"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource",
+      "variant_id": "hasEvidenceSourceRole.MethodologicalGuidanceSource.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "81",
+          "score": 12.674642658008354
+        },
+        {
+          "document_id": "22",
+          "score": 8.944401652507937
+        },
+        {
+          "document_id": "72",
+          "score": 6.530396320020482
+        }
+      ],
+      "scope": [
+        "22",
+        "72",
+        "81"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource",
+      "variant_id": "hasEvidenceSourceRole.MethodologicalGuidanceSource.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "68",
+          "score": 10.100630628062632
+        },
+        {
+          "document_id": "45",
+          "score": 6.52132957416868
+        },
+        {
+          "document_id": "5",
+          "score": 4.944570242860361
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "68"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign",
+      "variant_id": "hasReviewDesign.SystematicMappingDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "68",
+          "score": 9.439965115021097
+        },
+        {
+          "document_id": "45",
+          "score": 7.221081122046821
+        },
+        {
+          "document_id": "5",
+          "score": 6.60879088459902
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "68"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign",
+      "variant_id": "hasReviewDesign.SystematicMappingDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "68",
+          "score": 11.611586848313822
+        },
+        {
+          "document_id": "5",
+          "score": 6.8726593952061386
+        },
+        {
+          "document_id": "45",
+          "score": 5.144380559484432
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "68"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign",
+      "variant_id": "hasReviewDesign.SystematicMappingDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "55",
+          "score": 9.128670083599552
+        },
+        {
+          "document_id": "50",
+          "score": 7.889915994728017
+        },
+        {
+          "document_id": "72",
+          "score": 5.96271071682156
+        }
+      ],
+      "scope": [
+        "50",
+        "55",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Study",
+      "variant_id": "hasAnalyticalObjectType.Study.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "50",
+          "score": 12.181345276916717
+        },
+        {
+          "document_id": "55",
+          "score": 9.29712001678784
+        },
+        {
+          "document_id": "72",
+          "score": 7.772566552385791
+        }
+      ],
+      "scope": [
+        "50",
+        "55",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Study",
+      "variant_id": "hasAnalyticalObjectType.Study.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "55",
+          "score": 11.861388368240329
+        },
+        {
+          "document_id": "50",
+          "score": 10.4492577869309
+        },
+        {
+          "document_id": "72",
+          "score": 10.365051317802045
+        }
+      ],
+      "scope": [
+        "50",
+        "55",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Study",
+      "variant_id": "hasAnalyticalObjectType.Study.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "50",
+          "score": 1.9742820001901102
+        },
+        {
+          "document_id": "22",
+          "score": 1.9379402153405387
+        },
+        {
+          "document_id": "8",
+          "score": 1.5745909831627076
+        }
+      ],
+      "scope": [
+        "8",
+        "22",
+        "50"
+      ],
+      "term": "revmeta:hasSourceDocumentType.JournalArticle",
+      "variant_id": "hasSourceDocumentType.JournalArticle.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "8",
+          "score": 3.3616318965253136
+        },
+        {
+          "document_id": "22",
+          "score": 3.3388648992782537
+        },
+        {
+          "document_id": "50",
+          "score": 2.358647487698415
+        }
+      ],
+      "scope": [
+        "8",
+        "22",
+        "50"
+      ],
+      "term": "revmeta:hasSourceDocumentType.JournalArticle",
+      "variant_id": "hasSourceDocumentType.JournalArticle.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "8",
+          "score": 5.992728332388998
+        },
+        {
+          "document_id": "22",
+          "score": 1.4709407525960667
+        },
+        {
+          "document_id": "50",
+          "score": 1.444504290341866
+        }
+      ],
+      "scope": [
+        "8",
+        "22",
+        "50"
+      ],
+      "term": "revmeta:hasSourceDocumentType.JournalArticle",
+      "variant_id": "hasSourceDocumentType.JournalArticle.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "50",
+          "score": 7.207155988967559
+        },
+        {
+          "document_id": "14",
+          "score": 6.485658973190454
+        },
+        {
+          "document_id": "72",
+          "score": 4.013801375462131
+        }
+      ],
+      "scope": [
+        "14",
+        "50",
+        "72"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.PrimaryStudyReport.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "50",
+          "score": 5.729299370946458
+        },
+        {
+          "document_id": "14",
+          "score": 4.934847944160133
+        },
+        {
+          "document_id": "72",
+          "score": 3.921817638957487
+        }
+      ],
+      "scope": [
+        "14",
+        "50",
+        "72"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.PrimaryStudyReport.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "72",
+          "score": 5.852145939357857
+        },
+        {
+          "document_id": "50",
+          "score": 5.6952635879491
+        },
+        {
+          "document_id": "14",
+          "score": 5.156668447957106
+        }
+      ],
+      "scope": [
+        "14",
+        "50",
+        "72"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.PrimaryStudyReport.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 14.125699612297499
+        },
+        {
+          "document_id": "5",
+          "score": 5.7736098502869835
+        },
+        {
+          "document_id": "52",
+          "score": 5.634036190588255
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:claimsContributionType.FrameworkContribution",
+      "variant_id": "claimsContributionType.FrameworkContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 12.023821683274232
+        },
+        {
+          "document_id": "5",
+          "score": 8.92034282660606
+        },
+        {
+          "document_id": "52",
+          "score": 4.3289027626458045
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:claimsContributionType.FrameworkContribution",
+      "variant_id": "claimsContributionType.FrameworkContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 13.6217481164959
+        },
+        {
+          "document_id": "5",
+          "score": 9.646587143408766
+        },
+        {
+          "document_id": "52",
+          "score": 8.25864213824179
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:claimsContributionType.FrameworkContribution",
+      "variant_id": "claimsContributionType.FrameworkContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 7.969056485479684
+        },
+        {
+          "document_id": "52",
+          "score": 6.31775326641054
+        },
+        {
+          "document_id": "6",
+          "score": 6.081462300072366
+        }
+      ],
+      "scope": [
+        "6",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact",
+      "variant_id": "producesOutputArtifact.FrameworkArtifact.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 16.361019012015984
+        },
+        {
+          "document_id": "6",
+          "score": 13.461931199779325
+        },
+        {
+          "document_id": "52",
+          "score": 8.940611200590734
+        }
+      ],
+      "scope": [
+        "6",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact",
+      "variant_id": "producesOutputArtifact.FrameworkArtifact.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 8.760093709497541
+        },
+        {
+          "document_id": "6",
+          "score": 8.631850615131166
+        },
+        {
+          "document_id": "52",
+          "score": 5.293127864413609
+        }
+      ],
+      "scope": [
+        "6",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact",
+      "variant_id": "producesOutputArtifact.FrameworkArtifact.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "69",
+          "score": 5.767935298208638
+        },
+        {
+          "document_id": "19",
+          "score": 5.206601093019338
+        },
+        {
+          "document_id": "54",
+          "score": 4.824624039364974
+        }
+      ],
+      "scope": [
+        "19",
+        "54",
+        "69"
+      ],
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode",
+      "variant_id": "hasUpdateMode.LivingUpdateMode.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "69",
+          "score": 6.674733894773537
+        },
+        {
+          "document_id": "19",
+          "score": 6.171981507092257
+        },
+        {
+          "document_id": "54",
+          "score": 5.808804795626512
+        }
+      ],
+      "scope": [
+        "19",
+        "54",
+        "69"
+      ],
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode",
+      "variant_id": "hasUpdateMode.LivingUpdateMode.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "54",
+          "score": 5.690067561943644
+        },
+        {
+          "document_id": "19",
+          "score": 4.233785616244625
+        },
+        {
+          "document_id": "69",
+          "score": 3.291748631572787
+        }
+      ],
+      "scope": [
+        "19",
+        "54",
+        "69"
+      ],
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode",
+      "variant_id": "hasUpdateMode.LivingUpdateMode.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 9.92862414921153
+        },
+        {
+          "document_id": "56",
+          "score": 6.000761092718432
+        },
+        {
+          "document_id": "37",
+          "score": 5.625950547620775
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Dataset",
+      "variant_id": "hasAnalyticalObjectType.Dataset.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 10.977449934912483
+        },
+        {
+          "document_id": "56",
+          "score": 5.661112503126663
+        },
+        {
+          "document_id": "37",
+          "score": 5.553014417206536
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Dataset",
+      "variant_id": "hasAnalyticalObjectType.Dataset.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 9.881539780523497
+        },
+        {
+          "document_id": "37",
+          "score": 6.246838508247705
+        },
+        {
+          "document_id": "56",
+          "score": 6.142039307766238
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Dataset",
+      "variant_id": "hasAnalyticalObjectType.Dataset.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 7.422900434088579
+        },
+        {
+          "document_id": "49",
+          "score": 4.723243586412564
+        },
+        {
+          "document_id": "58",
+          "score": 3.8903874069193227
+        }
+      ],
+      "scope": [
+        "49",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper",
+      "variant_id": "hasSourceDocumentType.ConferencePaper.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 6.8989419719980525
+        },
+        {
+          "document_id": "58",
+          "score": 6.749928353921154
+        },
+        {
+          "document_id": "49",
+          "score": 3.52360233337492
+        }
+      ],
+      "scope": [
+        "49",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper",
+      "variant_id": "hasSourceDocumentType.ConferencePaper.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 4.771051454607908
+        },
+        {
+          "document_id": "58",
+          "score": 4.510031701752112
+        },
+        {
+          "document_id": "49",
+          "score": 3.6507478729462863
+        }
+      ],
+      "scope": [
+        "49",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper",
+      "variant_id": "hasSourceDocumentType.ConferencePaper.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 6.364877999516241
+        },
+        {
+          "document_id": "59",
+          "score": 6.257352411578245
+        },
+        {
+          "document_id": "41",
+          "score": 6.06388316739703
+        }
+      ],
+      "scope": [
+        "14",
+        "41",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.SecondaryStudyReport.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "59",
+          "score": 6.829325050567905
+        },
+        {
+          "document_id": "41",
+          "score": 6.754682491597868
+        },
+        {
+          "document_id": "14",
+          "score": 5.2392646496898205
+        }
+      ],
+      "scope": [
+        "14",
+        "41",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.SecondaryStudyReport.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 8.83812215983831
+        },
+        {
+          "document_id": "41",
+          "score": 7.9042623503631555
+        },
+        {
+          "document_id": "59",
+          "score": 7.467987386839937
+        }
+      ],
+      "scope": [
+        "14",
+        "41",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.SecondaryStudyReport.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "61",
+          "score": 9.185046346272513
+        },
+        {
+          "document_id": "10",
+          "score": 5.113078535913649
+        },
+        {
+          "document_id": "6",
+          "score": 3.963175704657305
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "61"
+      ],
+      "term": "revmeta:claimsContributionType.TaxonomyContribution",
+      "variant_id": "claimsContributionType.TaxonomyContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 9.281291151108332
+        },
+        {
+          "document_id": "61",
+          "score": 7.57376051056112
+        },
+        {
+          "document_id": "10",
+          "score": 6.83150231397914
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "61"
+      ],
+      "term": "revmeta:claimsContributionType.TaxonomyContribution",
+      "variant_id": "claimsContributionType.TaxonomyContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "10",
+          "score": 7.539091990635579
+        },
+        {
+          "document_id": "61",
+          "score": 7.246479203564474
+        },
+        {
+          "document_id": "6",
+          "score": 6.3589107818421775
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "61"
+      ],
+      "term": "revmeta:claimsContributionType.TaxonomyContribution",
+      "variant_id": "claimsContributionType.TaxonomyContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 7.680931290887081
+        },
+        {
+          "document_id": "10",
+          "score": 6.3000311070032184
+        },
+        {
+          "document_id": "62",
+          "score": 3.7427600265742704
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "62"
+      ],
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact",
+      "variant_id": "producesOutputArtifact.TaxonomyArtifact.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 9.734568943711842
+        },
+        {
+          "document_id": "10",
+          "score": 8.532093974833733
+        },
+        {
+          "document_id": "62",
+          "score": 4.251055813307623
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "62"
+      ],
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact",
+      "variant_id": "producesOutputArtifact.TaxonomyArtifact.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 9.810265619073892
+        },
+        {
+          "document_id": "10",
+          "score": 9.08157895475951
+        },
+        {
+          "document_id": "62",
+          "score": 6.174309524218865
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "62"
+      ],
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact",
+      "variant_id": "producesOutputArtifact.TaxonomyArtifact.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "63",
+          "score": 3.6403522195808127
+        },
+        {
+          "document_id": "49",
+          "score": 3.066546739038812
+        },
+        {
+          "document_id": "20",
+          "score": 2.727090936581582
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "63"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicAndGreyLiteratureCorpus.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "63",
+          "score": 8.033747388575351
+        },
+        {
+          "document_id": "49",
+          "score": 6.288123268604468
+        },
+        {
+          "document_id": "20",
+          "score": 3.108807285462644
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "63"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicAndGreyLiteratureCorpus.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "63",
+          "score": 9.947622424438002
+        },
+        {
+          "document_id": "20",
+          "score": 8.012359522757688
+        },
+        {
+          "document_id": "49",
+          "score": 6.884011283297007
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "63"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicAndGreyLiteratureCorpus.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "64",
+          "score": 4.638147322148952
+        },
+        {
+          "document_id": "1",
+          "score": 3.321672613763671
+        },
+        {
+          "document_id": "20",
+          "score": 3.052039906592349
+        }
+      ],
+      "scope": [
+        "1",
+        "20",
+        "64"
+      ],
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode",
+      "variant_id": "hasExecutionMode.RapidExecutionMode.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "64",
+          "score": 3.6023980428799645
+        },
+        {
+          "document_id": "1",
+          "score": 3.4607967623988323
+        },
+        {
+          "document_id": "20",
+          "score": 3.068033379342668
+        }
+      ],
+      "scope": [
+        "1",
+        "20",
+        "64"
+      ],
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode",
+      "variant_id": "hasExecutionMode.RapidExecutionMode.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "20",
+          "score": 3.8703169346578568
+        },
+        {
+          "document_id": "1",
+          "score": 2.9169211888730073
+        },
+        {
+          "document_id": "64",
+          "score": 2.7804673333466465
+        }
+      ],
+      "scope": [
+        "1",
+        "20",
+        "64"
+      ],
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode",
+      "variant_id": "hasExecutionMode.RapidExecutionMode.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "56",
+          "score": 8.813129580999345
+        },
+        {
+          "document_id": "72",
+          "score": 3.4360098129802283
+        },
+        {
+          "document_id": "19",
+          "score": 2.7702616525844896
+        }
+      ],
+      "scope": [
+        "19",
+        "56",
+        "72"
+      ],
+      "term": "revmeta:hasRegistrationStatus.Registered",
+      "variant_id": "hasRegistrationStatus.Registered.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "56",
+          "score": 5.97094584073008
+        },
+        {
+          "document_id": "19",
+          "score": 5.066272417248386
+        },
+        {
+          "document_id": "72",
+          "score": 3.681608703308121
+        }
+      ],
+      "scope": [
+        "19",
+        "56",
+        "72"
+      ],
+      "term": "revmeta:hasRegistrationStatus.Registered",
+      "variant_id": "hasRegistrationStatus.Registered.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "56",
+          "score": 7.873946616682492
+        },
+        {
+          "document_id": "72",
+          "score": 3.742344905417867
+        },
+        {
+          "document_id": "19",
+          "score": 2.851967560744204
+        }
+      ],
+      "scope": [
+        "19",
+        "56",
+        "72"
+      ],
+      "term": "revmeta:hasRegistrationStatus.Registered",
+      "variant_id": "hasRegistrationStatus.Registered.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 17.844678702023046
+        },
+        {
+          "document_id": "37",
+          "score": 4.053144817044421
+        },
+        {
+          "document_id": "66",
+          "score": 2.7163295211358043
+        }
+      ],
+      "scope": [
+        "37",
+        "60",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm",
+      "variant_id": "hasAnalyticalObjectType.Algorithm.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 18.510044740875177
+        },
+        {
+          "document_id": "37",
+          "score": 7.3988291327523665
+        },
+        {
+          "document_id": "66",
+          "score": 4.471336198982916
+        }
+      ],
+      "scope": [
+        "37",
+        "60",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm",
+      "variant_id": "hasAnalyticalObjectType.Algorithm.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 13.288275119098584
+        },
+        {
+          "document_id": "37",
+          "score": 5.954269975247597
+        },
+        {
+          "document_id": "66",
+          "score": 3.9663048139406563
+        }
+      ],
+      "scope": [
+        "37",
+        "60",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm",
+      "variant_id": "hasAnalyticalObjectType.Algorithm.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 13.955238109275061
+        },
+        {
+          "document_id": "14",
+          "score": 10.558242300669583
+        },
+        {
+          "document_id": "19",
+          "score": 5.89105095995121
+        }
+      ],
+      "scope": [
+        "4",
+        "14",
+        "19"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod",
+      "variant_id": "hasAnalyticalObjectType.ResearchMethod.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 13.763698227928979
+        },
+        {
+          "document_id": "14",
+          "score": 10.229543177895193
+        },
+        {
+          "document_id": "19",
+          "score": 7.379332554694308
+        }
+      ],
+      "scope": [
+        "4",
+        "14",
+        "19"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod",
+      "variant_id": "hasAnalyticalObjectType.ResearchMethod.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 14.074695159010947
+        },
+        {
+          "document_id": "14",
+          "score": 7.843517827981946
+        },
+        {
+          "document_id": "19",
+          "score": 7.185940350822102
+        }
+      ],
+      "scope": [
+        "4",
+        "14",
+        "19"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod",
+      "variant_id": "hasAnalyticalObjectType.ResearchMethod.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 12.473646145062391
+        },
+        {
+          "document_id": "50",
+          "score": 4.977060066368426
+        },
+        {
+          "document_id": "39",
+          "score": 3.4737453080016656
+        }
+      ],
+      "scope": [
+        "39",
+        "50",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel",
+      "variant_id": "hasAnalyticalObjectType.ComputationalModel.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 13.065230162438425
+        },
+        {
+          "document_id": "50",
+          "score": 5.192091933972076
+        },
+        {
+          "document_id": "39",
+          "score": 4.369788054715554
+        }
+      ],
+      "scope": [
+        "39",
+        "50",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel",
+      "variant_id": "hasAnalyticalObjectType.ComputationalModel.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 13.380164160329885
+        },
+        {
+          "document_id": "50",
+          "score": 8.378930268119651
+        },
+        {
+          "document_id": "39",
+          "score": 4.547673778804954
+        }
+      ],
+      "scope": [
+        "39",
+        "50",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel",
+      "variant_id": "hasAnalyticalObjectType.ComputationalModel.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 6.437075428197601
+        },
+        {
+          "document_id": "36",
+          "score": 6.00267411956211
+        },
+        {
+          "document_id": "50",
+          "score": 5.814069480997122
+        }
+      ],
+      "scope": [
+        "36",
+        "37",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate",
+      "variant_id": "hasAnalyticalObjectType.EffectEstimate.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 10.820190651736226
+        },
+        {
+          "document_id": "36",
+          "score": 8.75485930959759
+        },
+        {
+          "document_id": "50",
+          "score": 3.9741353691258308
+        }
+      ],
+      "scope": [
+        "36",
+        "37",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate",
+      "variant_id": "hasAnalyticalObjectType.EffectEstimate.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 8.949939863814203
+        },
+        {
+          "document_id": "36",
+          "score": 7.058487251415906
+        },
+        {
+          "document_id": "50",
+          "score": 5.829664172889603
+        }
+      ],
+      "scope": [
+        "36",
+        "37",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate",
+      "variant_id": "hasAnalyticalObjectType.EffectEstimate.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "47",
+          "score": 10.4932663337997
+        },
+        {
+          "document_id": "50",
+          "score": 6.3275358218162
+        },
+        {
+          "document_id": "43",
+          "score": 3.7305748554702056
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Indicator",
+      "variant_id": "hasAnalyticalObjectType.Indicator.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "50",
+          "score": 8.64979307838353
+        },
+        {
+          "document_id": "47",
+          "score": 6.238616622235917
+        },
+        {
+          "document_id": "43",
+          "score": 3.7056538083091577
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Indicator",
+      "variant_id": "hasAnalyticalObjectType.Indicator.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "47",
+          "score": 6.906882627221733
+        },
+        {
+          "document_id": "50",
+          "score": 4.747702886791012
+        },
+        {
+          "document_id": "43",
+          "score": 4.29295825768565
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Indicator",
+      "variant_id": "hasAnalyticalObjectType.Indicator.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "64",
+          "score": 9.490653241353545
+        },
+        {
+          "document_id": "56",
+          "score": 7.862449549619279
+        },
+        {
+          "document_id": "39",
+          "score": 6.52862314000215
+        }
+      ],
+      "scope": [
+        "39",
+        "56",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Framework",
+      "variant_id": "hasAnalyticalObjectType.Framework.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "56",
+          "score": 10.804146125669568
+        },
+        {
+          "document_id": "64",
+          "score": 10.501707971955488
+        },
+        {
+          "document_id": "39",
+          "score": 6.764968780099869
+        }
+      ],
+      "scope": [
+        "39",
+        "56",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Framework",
+      "variant_id": "hasAnalyticalObjectType.Framework.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "64",
+          "score": 11.353670755859975
+        },
+        {
+          "document_id": "56",
+          "score": 7.743607388002967
+        },
+        {
+          "document_id": "39",
+          "score": 6.620724117607656
+        }
+      ],
+      "scope": [
+        "39",
+        "56",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Framework",
+      "variant_id": "hasAnalyticalObjectType.Framework.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "53",
+          "score": 6.948502600694102
+        },
+        {
+          "document_id": "64",
+          "score": 3.95537975361655
+        },
+        {
+          "document_id": "37",
+          "score": 2.819787261922795
+        }
+      ],
+      "scope": [
+        "37",
+        "53",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool",
+      "variant_id": "hasAnalyticalObjectType.SoftwareTool.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "53",
+          "score": 7.828402607147204
+        },
+        {
+          "document_id": "64",
+          "score": 6.652801883497563
+        },
+        {
+          "document_id": "37",
+          "score": 5.896303986785289
+        }
+      ],
+      "scope": [
+        "37",
+        "53",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool",
+      "variant_id": "hasAnalyticalObjectType.SoftwareTool.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "53",
+          "score": 6.349760677444813
+        },
+        {
+          "document_id": "64",
+          "score": 5.391556951712562
+        },
+        {
+          "document_id": "37",
+          "score": 4.528304459894789
+        }
+      ],
+      "scope": [
+        "37",
+        "53",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool",
+      "variant_id": "hasAnalyticalObjectType.SoftwareTool.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "80",
+          "score": 12.471677918144925
+        },
+        {
+          "document_id": "54",
+          "score": 6.758495248175691
+        },
+        {
+          "document_id": "39",
+          "score": 4.487949158685773
+        }
+      ],
+      "scope": [
+        "39",
+        "54",
+        "80"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Standard",
+      "variant_id": "hasAnalyticalObjectType.Standard.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "80",
+          "score": 12.840078665972301
+        },
+        {
+          "document_id": "54",
+          "score": 8.39679905935187
+        },
+        {
+          "document_id": "39",
+          "score": 6.1018971434681015
+        }
+      ],
+      "scope": [
+        "39",
+        "54",
+        "80"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Standard",
+      "variant_id": "hasAnalyticalObjectType.Standard.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "80",
+          "score": 10.27447903060642
+        },
+        {
+          "document_id": "54",
+          "score": 6.183424566111113
+        },
+        {
+          "document_id": "39",
+          "score": 4.617116739845879
+        }
+      ],
+      "scope": [
+        "39",
+        "54",
+        "80"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Standard",
+      "variant_id": "hasAnalyticalObjectType.Standard.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "56",
+          "score": 7.2631184366975985
+        },
+        {
+          "document_id": "41",
+          "score": 5.34143609073209
+        },
+        {
+          "document_id": "37",
+          "score": 3.736369160506574
+        }
+      ],
+      "scope": [
+        "37",
+        "41",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview",
+      "variant_id": "hasAnalyticalObjectType.ExistingReview.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 9.973392444466727
+        },
+        {
+          "document_id": "41",
+          "score": 7.483796910738826
+        },
+        {
+          "document_id": "56",
+          "score": 7.325346912206288
+        }
+      ],
+      "scope": [
+        "37",
+        "41",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview",
+      "variant_id": "hasAnalyticalObjectType.ExistingReview.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "41",
+          "score": 6.414749933635377
+        },
+        {
+          "document_id": "37",
+          "score": 5.3838852873008065
+        },
+        {
+          "document_id": "56",
+          "score": 4.192934033089551
+        }
+      ],
+      "scope": [
+        "37",
+        "41",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview",
+      "variant_id": "hasAnalyticalObjectType.ExistingReview.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "41",
+          "score": 7.499564467000779
+        },
+        {
+          "document_id": "58",
+          "score": 7.366239569774791
+        },
+        {
+          "document_id": "43",
+          "score": 3.4047308955447635
+        }
+      ],
+      "scope": [
+        "41",
+        "43",
+        "58"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey",
+      "variant_id": "hasAnalyticalObjectType.ExistingSurvey.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "41",
+          "score": 8.623027263341443
+        },
+        {
+          "document_id": "58",
+          "score": 8.267458528547866
+        },
+        {
+          "document_id": "43",
+          "score": 5.491511625894706
+        }
+      ],
+      "scope": [
+        "41",
+        "43",
+        "58"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey",
+      "variant_id": "hasAnalyticalObjectType.ExistingSurvey.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "41",
+          "score": 7.961705372949548
+        },
+        {
+          "document_id": "58",
+          "score": 7.732040471457138
+        },
+        {
+          "document_id": "43",
+          "score": 7.212388753183937
+        }
+      ],
+      "scope": [
+        "41",
+        "43",
+        "58"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey",
+      "variant_id": "hasAnalyticalObjectType.ExistingSurvey.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 13.687572439869713
+        },
+        {
+          "document_id": "59",
+          "score": 3.940801670206418
+        },
+        {
+          "document_id": "39",
+          "score": 3.4275006656677056
+        }
+      ],
+      "scope": [
+        "39",
+        "57",
+        "59"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Architecture",
+      "variant_id": "hasAnalyticalObjectType.Architecture.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 13.488095845191323
+        },
+        {
+          "document_id": "59",
+          "score": 5.180215482156884
+        },
+        {
+          "document_id": "39",
+          "score": 3.070212795161532
+        }
+      ],
+      "scope": [
+        "39",
+        "57",
+        "59"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Architecture",
+      "variant_id": "hasAnalyticalObjectType.Architecture.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 9.41837273868249
+        },
+        {
+          "document_id": "59",
+          "score": 5.7713241448777755
+        },
+        {
+          "document_id": "39",
+          "score": 5.479316530834813
+        }
+      ],
+      "scope": [
+        "39",
+        "57",
+        "59"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Architecture",
+      "variant_id": "hasAnalyticalObjectType.Architecture.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 10.900510292203244
+        },
+        {
+          "document_id": "62",
+          "score": 6.660518108748959
+        },
+        {
+          "document_id": "72",
+          "score": 4.375110416232416
+        }
+      ],
+      "scope": [
+        "60",
+        "62",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark",
+      "variant_id": "hasAnalyticalObjectType.Benchmark.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 20.917575469659468
+        },
+        {
+          "document_id": "72",
+          "score": 9.50107458126696
+        },
+        {
+          "document_id": "62",
+          "score": 8.929905078989782
+        }
+      ],
+      "scope": [
+        "60",
+        "62",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark",
+      "variant_id": "hasAnalyticalObjectType.Benchmark.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 14.956929866651356
+        },
+        {
+          "document_id": "72",
+          "score": 8.571261911842184
+        },
+        {
+          "document_id": "62",
+          "score": 6.698651064170737
+        }
+      ],
+      "scope": [
+        "60",
+        "62",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark",
+      "variant_id": "hasAnalyticalObjectType.Benchmark.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 4.917151794608664
+        },
+        {
+          "document_id": "56",
+          "score": 4.044414707015075
+        },
+        {
+          "document_id": "37",
+          "score": 2.5929934949361058
+        }
+      ],
+      "scope": [
+        "4",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition",
+      "variant_id": "hasAnalyticalObjectType.ResearchTradition.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 9.747240018558704
+        },
+        {
+          "document_id": "37",
+          "score": 6.001549742036578
+        },
+        {
+          "document_id": "56",
+          "score": 4.002707760705002
+        }
+      ],
+      "scope": [
+        "4",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition",
+      "variant_id": "hasAnalyticalObjectType.ResearchTradition.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 7.832810534385363
+        },
+        {
+          "document_id": "37",
+          "score": 5.4189875319381695
+        },
+        {
+          "document_id": "56",
+          "score": 3.3257353888072525
+        }
+      ],
+      "scope": [
+        "4",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition",
+      "variant_id": "hasAnalyticalObjectType.ResearchTradition.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 14.062136883314158
+        },
+        {
+          "document_id": "65",
+          "score": 6.108268165447232
+        },
+        {
+          "document_id": "43",
+          "score": 4.52728341911165
+        }
+      ],
+      "scope": [
+        "43",
+        "57",
+        "65"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata",
+      "variant_id": "hasAnalyticalObjectType.BibliographicMetadata.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 16.744690722166663
+        },
+        {
+          "document_id": "65",
+          "score": 6.429701799844768
+        },
+        {
+          "document_id": "43",
+          "score": 5.421723862215327
+        }
+      ],
+      "scope": [
+        "43",
+        "57",
+        "65"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata",
+      "variant_id": "hasAnalyticalObjectType.BibliographicMetadata.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 13.454076437725893
+        },
+        {
+          "document_id": "43",
+          "score": 7.890595922577059
+        },
+        {
+          "document_id": "65",
+          "score": 7.6792993909566185
+        }
+      ],
+      "scope": [
+        "43",
+        "57",
+        "65"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata",
+      "variant_id": "hasAnalyticalObjectType.BibliographicMetadata.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 5.91402095660461
+        },
+        {
+          "document_id": "47",
+          "score": 4.984072094389916
+        },
+        {
+          "document_id": "66",
+          "score": 2.2059103289665805
+        }
+      ],
+      "scope": [
+        "42",
+        "47",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Concept",
+      "variant_id": "hasAnalyticalObjectType.Concept.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 7.898285388691439
+        },
+        {
+          "document_id": "47",
+          "score": 5.670044038582496
+        },
+        {
+          "document_id": "66",
+          "score": 3.1950341640003566
+        }
+      ],
+      "scope": [
+        "42",
+        "47",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Concept",
+      "variant_id": "hasAnalyticalObjectType.Concept.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 7.336436219955122
+        },
+        {
+          "document_id": "47",
+          "score": 2.969030054882133
+        },
+        {
+          "document_id": "66",
+          "score": 1.6482341373522313
+        }
+      ],
+      "scope": [
+        "42",
+        "47",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Concept",
+      "variant_id": "hasAnalyticalObjectType.Concept.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 4.816265603420866
+        },
+        {
+          "document_id": "39",
+          "score": 2.705358772580842
+        },
+        {
+          "document_id": "20",
+          "score": 2.5224329629351674
+        }
+      ],
+      "scope": [
+        "4",
+        "20",
+        "39"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Theory",
+      "variant_id": "hasAnalyticalObjectType.Theory.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 8.217444730435243
+        },
+        {
+          "document_id": "20",
+          "score": 4.361162924877877
+        },
+        {
+          "document_id": "39",
+          "score": 3.947805692076693
+        }
+      ],
+      "scope": [
+        "4",
+        "20",
+        "39"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Theory",
+      "variant_id": "hasAnalyticalObjectType.Theory.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 11.042656951297927
+        },
+        {
+          "document_id": "39",
+          "score": 5.328952724188485
+        },
+        {
+          "document_id": "20",
+          "score": 5.107637212457511
+        }
+      ],
+      "scope": [
+        "4",
+        "20",
+        "39"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Theory",
+      "variant_id": "hasAnalyticalObjectType.Theory.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 8.87597566446906
+        },
+        {
+          "document_id": "5",
+          "score": 6.3268162274632465
+        },
+        {
+          "document_id": "22",
+          "score": 4.4722388716604735
+        }
+      ],
+      "scope": [
+        "5",
+        "22",
+        "37"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Finding",
+      "variant_id": "hasAnalyticalObjectType.Finding.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 9.928012701775108
+        },
+        {
+          "document_id": "5",
+          "score": 7.899844661590763
+        },
+        {
+          "document_id": "22",
+          "score": 5.578125473042444
+        }
+      ],
+      "scope": [
+        "5",
+        "22",
+        "37"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Finding",
+      "variant_id": "hasAnalyticalObjectType.Finding.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "5",
+          "score": 8.444048205333841
+        },
+        {
+          "document_id": "37",
+          "score": 8.035128113140772
+        },
+        {
+          "document_id": "22",
+          "score": 6.266905259757
+        }
+      ],
+      "scope": [
+        "5",
+        "22",
+        "37"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Finding",
+      "variant_id": "hasAnalyticalObjectType.Finding.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "62",
+          "score": 10.02690480726478
+        },
+        {
+          "document_id": "37",
+          "score": 5.317282824374334
+        },
+        {
+          "document_id": "45",
+          "score": 3.557714008829943
+        }
+      ],
+      "scope": [
+        "37",
+        "45",
+        "62"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme",
+      "variant_id": "hasAnalyticalObjectType.InterventionOrProgramme.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "62",
+          "score": 10.606348155317392
+        },
+        {
+          "document_id": "37",
+          "score": 7.723703208604379
+        },
+        {
+          "document_id": "45",
+          "score": 5.154407124663237
+        }
+      ],
+      "scope": [
+        "37",
+        "45",
+        "62"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme",
+      "variant_id": "hasAnalyticalObjectType.InterventionOrProgramme.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "62",
+          "score": 8.096949003943879
+        },
+        {
+          "document_id": "37",
+          "score": 7.699863117369061
+        },
+        {
+          "document_id": "45",
+          "score": 3.1046199930037797
+        }
+      ],
+      "scope": [
+        "37",
+        "45",
+        "62"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme",
+      "variant_id": "hasAnalyticalObjectType.InterventionOrProgramme.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "43",
+          "score": 6.666851230051663
+        },
+        {
+          "document_id": "48",
+          "score": 3.5545455607813126
+        },
+        {
+          "document_id": "47",
+          "score": 2.2335470393387054
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "48"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism",
+      "variant_id": "hasAnalyticalObjectType.Mechanism.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "43",
+          "score": 6.40751755143731
+        },
+        {
+          "document_id": "48",
+          "score": 5.383395750321252
+        },
+        {
+          "document_id": "47",
+          "score": 3.388431748149472
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "48"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism",
+      "variant_id": "hasAnalyticalObjectType.Mechanism.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "43",
+          "score": 5.72861311828352
+        },
+        {
+          "document_id": "48",
+          "score": 4.290619518703924
+        },
+        {
+          "document_id": "47",
+          "score": 3.6824625143111502
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "48"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism",
+      "variant_id": "hasAnalyticalObjectType.Mechanism.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "84",
+          "score": 6.044751753541167
+        },
+        {
+          "document_id": "6",
+          "score": 3.1061773809757676
+        },
+        {
+          "document_id": "50",
+          "score": 2.8856165636773086
+        }
+      ],
+      "scope": [
+        "6",
+        "50",
+        "84"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Repository",
+      "variant_id": "hasAnalyticalObjectType.Repository.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "84",
+          "score": 7.789681966725392
+        },
+        {
+          "document_id": "6",
+          "score": 6.1480799654029745
+        },
+        {
+          "document_id": "50",
+          "score": 3.8805060598627903
+        }
+      ],
+      "scope": [
+        "6",
+        "50",
+        "84"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Repository",
+      "variant_id": "hasAnalyticalObjectType.Repository.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "84",
+          "score": 4.2555097872939145
+        },
+        {
+          "document_id": "50",
+          "score": 3.756749384507614
+        },
+        {
+          "document_id": "6",
+          "score": 3.5862352035678904
+        }
+      ],
+      "scope": [
+        "6",
+        "50",
+        "84"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Repository",
+      "variant_id": "hasAnalyticalObjectType.Repository.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "83",
+          "score": 10.056482235531767
+        },
+        {
+          "document_id": "51",
+          "score": 9.427357962418366
+        },
+        {
+          "document_id": "72",
+          "score": 3.46374245969508
+        }
+      ],
+      "scope": [
+        "51",
+        "72",
+        "83"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy",
+      "variant_id": "hasAnalyticalObjectType.Taxonomy.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "51",
+          "score": 10.392209195534317
+        },
+        {
+          "document_id": "83",
+          "score": 8.064436728209746
+        },
+        {
+          "document_id": "72",
+          "score": 3.339902859481114
+        }
+      ],
+      "scope": [
+        "51",
+        "72",
+        "83"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy",
+      "variant_id": "hasAnalyticalObjectType.Taxonomy.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "51",
+          "score": 7.318824713908548
+        },
+        {
+          "document_id": "83",
+          "score": 4.232907528560307
+        },
+        {
+          "document_id": "72",
+          "score": 3.0872019363807808
+        }
+      ],
+      "scope": [
+        "51",
+        "72",
+        "83"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy",
+      "variant_id": "hasAnalyticalObjectType.Taxonomy.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "71",
+          "score": 4.418985477355422
+        },
+        {
+          "document_id": "22",
+          "score": 3.7027749261028178
+        },
+        {
+          "document_id": "1",
+          "score": 2.274832313457768
+        }
+      ],
+      "scope": [
+        "1",
+        "22",
+        "71"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Practice",
+      "variant_id": "hasAnalyticalObjectType.Practice.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "71",
+          "score": 7.859318012330054
+        },
+        {
+          "document_id": "22",
+          "score": 5.42729612431607
+        },
+        {
+          "document_id": "1",
+          "score": 4.153544993346878
+        }
+      ],
+      "scope": [
+        "1",
+        "22",
+        "71"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Practice",
+      "variant_id": "hasAnalyticalObjectType.Practice.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "22",
+          "score": 8.210919845428252
+        },
+        {
+          "document_id": "71",
+          "score": 5.543348684862873
+        },
+        {
+          "document_id": "1",
+          "score": 5.215498164683641
+        }
+      ],
+      "scope": [
+        "1",
+        "22",
+        "71"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Practice",
+      "variant_id": "hasAnalyticalObjectType.Practice.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 9.649810635624615
+        },
+        {
+          "document_id": "53",
+          "score": 6.876220887924627
+        },
+        {
+          "document_id": "5",
+          "score": 3.7849032265670717
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "53"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument",
+      "variant_id": "hasAnalyticalObjectType.MeasurementInstrument.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "37",
+          "score": 10.410853191059761
+        },
+        {
+          "document_id": "53",
+          "score": 6.964762501031705
+        },
+        {
+          "document_id": "5",
+          "score": 5.698048593086579
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "53"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument",
+      "variant_id": "hasAnalyticalObjectType.MeasurementInstrument.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "53",
+          "score": 8.795702754913606
+        },
+        {
+          "document_id": "37",
+          "score": 7.906957871954873
+        },
+        {
+          "document_id": "5",
+          "score": 5.193321388507563
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "53"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument",
+      "variant_id": "hasAnalyticalObjectType.MeasurementInstrument.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "48",
+          "score": 5.831116795662694
+        },
+        {
+          "document_id": "20",
+          "score": 3.5628492856770144
+        },
+        {
+          "document_id": "54",
+          "score": 3.21149396185327
+        }
+      ],
+      "scope": [
+        "20",
+        "48",
+        "54"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Preprint",
+      "variant_id": "hasSourceDocumentType.Preprint.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "20",
+          "score": 7.291675329039847
+        },
+        {
+          "document_id": "48",
+          "score": 4.539011886122488
+        },
+        {
+          "document_id": "54",
+          "score": 3.4504115770935604
+        }
+      ],
+      "scope": [
+        "20",
+        "48",
+        "54"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Preprint",
+      "variant_id": "hasSourceDocumentType.Preprint.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "20",
+          "score": 4.61064037177989
+        },
+        {
+          "document_id": "48",
+          "score": 4.1855874238965685
+        },
+        {
+          "document_id": "54",
+          "score": 3.8333754608578636
+        }
+      ],
+      "scope": [
+        "20",
+        "48",
+        "54"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Preprint",
+      "variant_id": "hasSourceDocumentType.Preprint.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "56",
+          "score": 3.5944204779220423
+        },
+        {
+          "document_id": "53",
+          "score": 3.42406963394944
+        },
+        {
+          "document_id": "48",
+          "score": 1.8872084544415006
+        }
+      ],
+      "scope": [
+        "48",
+        "53",
+        "56"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Thesis",
+      "variant_id": "hasSourceDocumentType.Thesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "56",
+          "score": 4.244954855825299
+        },
+        {
+          "document_id": "53",
+          "score": 4.16552237114076
+        },
+        {
+          "document_id": "48",
+          "score": 4.0894479339986605
+        }
+      ],
+      "scope": [
+        "48",
+        "53",
+        "56"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Thesis",
+      "variant_id": "hasSourceDocumentType.Thesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "56",
+          "score": 7.836301595189872
+        },
+        {
+          "document_id": "48",
+          "score": 2.83664173033825
+        },
+        {
+          "document_id": "53",
+          "score": 1.966294938193454
+        }
+      ],
+      "scope": [
+        "48",
+        "53",
+        "56"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Thesis",
+      "variant_id": "hasSourceDocumentType.Thesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "58",
+          "score": 6.399634930412886
+        },
+        {
+          "document_id": "22",
+          "score": 3.904369809960875
+        },
+        {
+          "document_id": "20",
+          "score": 1.3869748247233784
+        }
+      ],
+      "scope": [
+        "20",
+        "22",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport",
+      "variant_id": "hasSourceDocumentType.TechnicalReport.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "58",
+          "score": 5.969807444321137
+        },
+        {
+          "document_id": "22",
+          "score": 5.724368634842473
+        },
+        {
+          "document_id": "20",
+          "score": 2.989679831627328
+        }
+      ],
+      "scope": [
+        "20",
+        "22",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport",
+      "variant_id": "hasSourceDocumentType.TechnicalReport.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "58",
+          "score": 6.916833852275837
+        },
+        {
+          "document_id": "20",
+          "score": 5.923980237246916
+        },
+        {
+          "document_id": "22",
+          "score": 5.807948249916544
+        }
+      ],
+      "scope": [
+        "20",
+        "22",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport",
+      "variant_id": "hasSourceDocumentType.TechnicalReport.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 5.850639267924827
+        },
+        {
+          "document_id": "48",
+          "score": 2.8058474075814988
+        },
+        {
+          "document_id": "59",
+          "score": 2.459826454194518
+        }
+      ],
+      "scope": [
+        "14",
+        "48",
+        "59"
+      ],
+      "term": "revmeta:hasSourceDocumentType.WhitePaper",
+      "variant_id": "hasSourceDocumentType.WhitePaper.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 8.97281898973632
+        },
+        {
+          "document_id": "48",
+          "score": 5.314752646185919
+        },
+        {
+          "document_id": "59",
+          "score": 3.857322741821211
+        }
+      ],
+      "scope": [
+        "14",
+        "48",
+        "59"
+      ],
+      "term": "revmeta:hasSourceDocumentType.WhitePaper",
+      "variant_id": "hasSourceDocumentType.WhitePaper.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 10.868852192754272
+        },
+        {
+          "document_id": "48",
+          "score": 4.942931638170208
+        },
+        {
+          "document_id": "59",
+          "score": 4.596956453635427
+        }
+      ],
+      "scope": [
+        "14",
+        "48",
+        "59"
+      ],
+      "term": "revmeta:hasSourceDocumentType.WhitePaper",
+      "variant_id": "hasSourceDocumentType.WhitePaper.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "22",
+          "score": 3.6907612314678047
+        },
+        {
+          "document_id": "61",
+          "score": 3.215676261680927
+        },
+        {
+          "document_id": "14",
+          "score": 2.72086328795373
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "61"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Guideline",
+      "variant_id": "hasSourceDocumentType.Guideline.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 8.67875630177308
+        },
+        {
+          "document_id": "22",
+          "score": 5.999178501186197
+        },
+        {
+          "document_id": "61",
+          "score": 5.477749323398237
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "61"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Guideline",
+      "variant_id": "hasSourceDocumentType.Guideline.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 7.393470804879239
+        },
+        {
+          "document_id": "61",
+          "score": 5.747541944519191
+        },
+        {
+          "document_id": "22",
+          "score": 5.123776964529754
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "61"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Guideline",
+      "variant_id": "hasSourceDocumentType.Guideline.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "50",
+          "score": 6.018413178576267
+        },
+        {
+          "document_id": "71",
+          "score": 5.285087744744713
+        },
+        {
+          "document_id": "63",
+          "score": 1.9724852980772227
+        }
+      ],
+      "scope": [
+        "50",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary",
+      "variant_id": "hasSourceDocumentType.EditorialCommentary.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "71",
+          "score": 7.857331468213357
+        },
+        {
+          "document_id": "50",
+          "score": 5.2628609082534545
+        },
+        {
+          "document_id": "63",
+          "score": 3.1396584322155587
+        }
+      ],
+      "scope": [
+        "50",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary",
+      "variant_id": "hasSourceDocumentType.EditorialCommentary.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "63",
+          "score": 8.337838696385505
+        },
+        {
+          "document_id": "71",
+          "score": 8.32350394012606
+        },
+        {
+          "document_id": "50",
+          "score": 5.778386352869227
+        }
+      ],
+      "scope": [
+        "50",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary",
+      "variant_id": "hasSourceDocumentType.EditorialCommentary.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "2",
+          "score": 5.596744862591688
+        },
+        {
+          "document_id": "53",
+          "score": 3.569779248221319
+        },
+        {
+          "document_id": "65",
+          "score": 2.6453787197152807
+        }
+      ],
+      "scope": [
+        "2",
+        "53",
+        "65"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BlogPost",
+      "variant_id": "hasSourceDocumentType.BlogPost.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "53",
+          "score": 9.542678147887402
+        },
+        {
+          "document_id": "2",
+          "score": 4.912181430896483
+        },
+        {
+          "document_id": "65",
+          "score": 3.95075931196678
+        }
+      ],
+      "scope": [
+        "2",
+        "53",
+        "65"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BlogPost",
+      "variant_id": "hasSourceDocumentType.BlogPost.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "2",
+          "score": 5.7045388735039015
+        },
+        {
+          "document_id": "53",
+          "score": 5.0612590992368816
+        },
+        {
+          "document_id": "65",
+          "score": 3.5365834435218835
+        }
+      ],
+      "scope": [
+        "2",
+        "53",
+        "65"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BlogPost",
+      "variant_id": "hasSourceDocumentType.BlogPost.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "22",
+          "score": 2.979777178371292
+        },
+        {
+          "document_id": "4",
+          "score": 2.4939161210671257
+        },
+        {
+          "document_id": "66",
+          "score": 1.9040375871768298
+        }
+      ],
+      "scope": [
+        "4",
+        "22",
+        "66"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter",
+      "variant_id": "hasSourceDocumentType.BookOrChapter.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 5.0940232868473085
+        },
+        {
+          "document_id": "22",
+          "score": 4.035860820727404
+        },
+        {
+          "document_id": "66",
+          "score": 3.287658724713608
+        }
+      ],
+      "scope": [
+        "4",
+        "22",
+        "66"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter",
+      "variant_id": "hasSourceDocumentType.BookOrChapter.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "66",
+          "score": 5.343162903140253
+        },
+        {
+          "document_id": "4",
+          "score": 5.2512719016584155
+        },
+        {
+          "document_id": "22",
+          "score": 4.463895995073644
+        }
+      ],
+      "scope": [
+        "4",
+        "22",
+        "66"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter",
+      "variant_id": "hasSourceDocumentType.BookOrChapter.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "76",
+          "score": 6.881104035117394
+        },
+        {
+          "document_id": "61",
+          "score": 5.856882884509911
+        },
+        {
+          "document_id": "1",
+          "score": 2.3478974375831383
+        }
+      ],
+      "scope": [
+        "1",
+        "61",
+        "76"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Documentation",
+      "variant_id": "hasSourceDocumentType.Documentation.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "61",
+          "score": 9.744474830918765
+        },
+        {
+          "document_id": "76",
+          "score": 9.638785688020867
+        },
+        {
+          "document_id": "1",
+          "score": 2.8008126332461307
+        }
+      ],
+      "scope": [
+        "1",
+        "61",
+        "76"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Documentation",
+      "variant_id": "hasSourceDocumentType.Documentation.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "76",
+          "score": 11.393000202042362
+        },
+        {
+          "document_id": "61",
+          "score": 10.618029517208614
+        },
+        {
+          "document_id": "1",
+          "score": 3.1796160550415324
+        }
+      ],
+      "scope": [
+        "1",
+        "61",
+        "76"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Documentation",
+      "variant_id": "hasSourceDocumentType.Documentation.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "74",
+          "score": 5.234692038207377
+        },
+        {
+          "document_id": "48",
+          "score": 4.155696907585639
+        },
+        {
+          "document_id": "45",
+          "score": 3.0451961308736664
+        }
+      ],
+      "scope": [
+        "45",
+        "48",
+        "74"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Standard",
+      "variant_id": "hasSourceDocumentType.Standard.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "48",
+          "score": 6.588778590563972
+        },
+        {
+          "document_id": "74",
+          "score": 5.807547966017135
+        },
+        {
+          "document_id": "45",
+          "score": 5.212919769007648
+        }
+      ],
+      "scope": [
+        "45",
+        "48",
+        "74"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Standard",
+      "variant_id": "hasSourceDocumentType.Standard.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "74",
+          "score": 8.155039299871895
+        },
+        {
+          "document_id": "48",
+          "score": 5.180474699114236
+        },
+        {
+          "document_id": "45",
+          "score": 5.128366871899006
+        }
+      ],
+      "scope": [
+        "45",
+        "48",
+        "74"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Standard",
+      "variant_id": "hasSourceDocumentType.Standard.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "73",
+          "score": 6.041549504888964
+        },
+        {
+          "document_id": "22",
+          "score": 5.889544309874969
+        },
+        {
+          "document_id": "49",
+          "score": 3.6196718676204904
+        }
+      ],
+      "scope": [
+        "22",
+        "49",
+        "73"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual",
+      "variant_id": "hasSourceDocumentType.ProgrammeManual.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "22",
+          "score": 9.022771681436762
+        },
+        {
+          "document_id": "73",
+          "score": 8.478635695180099
+        },
+        {
+          "document_id": "49",
+          "score": 4.467043620312781
+        }
+      ],
+      "scope": [
+        "22",
+        "49",
+        "73"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual",
+      "variant_id": "hasSourceDocumentType.ProgrammeManual.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "73",
+          "score": 7.429416518788916
+        },
+        {
+          "document_id": "22",
+          "score": 7.411517382906713
+        },
+        {
+          "document_id": "49",
+          "score": 5.675026173647509
+        }
+      ],
+      "scope": [
+        "22",
+        "49",
+        "73"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual",
+      "variant_id": "hasSourceDocumentType.ProgrammeManual.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "10",
+          "score": 9.327338736756724
+        },
+        {
+          "document_id": "50",
+          "score": 7.374946878890471
+        },
+        {
+          "document_id": "47",
+          "score": 7.069835576637254
+        }
+      ],
+      "scope": [
+        "10",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.NarrativeSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "10",
+          "score": 11.85836293416488
+        },
+        {
+          "document_id": "50",
+          "score": 10.416164868102378
+        },
+        {
+          "document_id": "47",
+          "score": 8.513476686211206
+        }
+      ],
+      "scope": [
+        "10",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.NarrativeSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "50",
+          "score": 11.738538371866632
+        },
+        {
+          "document_id": "10",
+          "score": 10.389880338182452
+        },
+        {
+          "document_id": "47",
+          "score": 10.064267434510844
+        }
+      ],
+      "scope": [
+        "10",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.NarrativeSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 5.4157644810992736
+        },
+        {
+          "document_id": "56",
+          "score": 4.266098961061868
+        },
+        {
+          "document_id": "5",
+          "score": 2.004432086042588
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "56"
+      ],
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis",
+      "variant_id": "usesSynthesisMethod.ThematicSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 7.079468837735828
+        },
+        {
+          "document_id": "56",
+          "score": 3.3908456715617787
+        },
+        {
+          "document_id": "5",
+          "score": 2.4433422952213473
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "56"
+      ],
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis",
+      "variant_id": "usesSynthesisMethod.ThematicSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 8.821639052377488
+        },
+        {
+          "document_id": "56",
+          "score": 4.8915446082789575
+        },
+        {
+          "document_id": "5",
+          "score": 3.8554031891881917
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "56"
+      ],
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis",
+      "variant_id": "usesSynthesisMethod.ThematicSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "41",
+          "score": 6.943337760930341
+        },
+        {
+          "document_id": "52",
+          "score": 5.806027825157891
+        },
+        {
+          "document_id": "5",
+          "score": 4.510352955354223
+        }
+      ],
+      "scope": [
+        "5",
+        "41",
+        "52"
+      ],
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis",
+      "variant_id": "usesSynthesisMethod.FrameworkSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "41",
+          "score": 12.504267944893494
+        },
+        {
+          "document_id": "52",
+          "score": 8.356595826550596
+        },
+        {
+          "document_id": "5",
+          "score": 6.840562012357989
+        }
+      ],
+      "scope": [
+        "5",
+        "41",
+        "52"
+      ],
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis",
+      "variant_id": "usesSynthesisMethod.FrameworkSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "41",
+          "score": 10.626990233763866
+        },
+        {
+          "document_id": "5",
+          "score": 6.656070477378082
+        },
+        {
+          "document_id": "52",
+          "score": 4.770204853236205
+        }
+      ],
+      "scope": [
+        "5",
+        "41",
+        "52"
+      ],
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis",
+      "variant_id": "usesSynthesisMethod.FrameworkSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "85",
+          "score": 5.618980235572289
+        },
+        {
+          "document_id": "53",
+          "score": 5.042273270680368
+        },
+        {
+          "document_id": "36",
+          "score": 4.00294094489321
+        }
+      ],
+      "scope": [
+        "36",
+        "53",
+        "85"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis",
+      "variant_id": "usesSynthesisMethod.QualitativeMetaSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "53",
+          "score": 10.800532354623291
+        },
+        {
+          "document_id": "85",
+          "score": 4.581426725548672
+        },
+        {
+          "document_id": "36",
+          "score": 4.288695288427868
+        }
+      ],
+      "scope": [
+        "36",
+        "53",
+        "85"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis",
+      "variant_id": "usesSynthesisMethod.QualitativeMetaSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "85",
+          "score": 8.549511517471354
+        },
+        {
+          "document_id": "36",
+          "score": 5.665088553928751
+        },
+        {
+          "document_id": "53",
+          "score": 4.9759710123795795
+        }
+      ],
+      "scope": [
+        "36",
+        "53",
+        "85"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis",
+      "variant_id": "usesSynthesisMethod.QualitativeMetaSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "54",
+          "score": 6.149426413316218
+        },
+        {
+          "document_id": "70",
+          "score": 5.58581056516801
+        },
+        {
+          "document_id": "5",
+          "score": 3.387319163486724
+        }
+      ],
+      "scope": [
+        "5",
+        "54",
+        "70"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis",
+      "variant_id": "usesSynthesisMethod.MixedMethodsSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "70",
+          "score": 6.819927799783755
+        },
+        {
+          "document_id": "54",
+          "score": 6.7757767386072265
+        },
+        {
+          "document_id": "5",
+          "score": 4.239442993064359
+        }
+      ],
+      "scope": [
+        "5",
+        "54",
+        "70"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis",
+      "variant_id": "usesSynthesisMethod.MixedMethodsSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "54",
+          "score": 9.193495976409224
+        },
+        {
+          "document_id": "5",
+          "score": 4.659858597299699
+        },
+        {
+          "document_id": "70",
+          "score": 4.218003991865454
+        }
+      ],
+      "scope": [
+        "5",
+        "54",
+        "70"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis",
+      "variant_id": "usesSynthesisMethod.MixedMethodsSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "77",
+          "score": 11.071345744112625
+        },
+        {
+          "document_id": "56",
+          "score": 4.263133142150984
+        },
+        {
+          "document_id": "5",
+          "score": 3.4502461944610454
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "77"
+      ],
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis",
+      "variant_id": "usesSynthesisMethod.RealistSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "77",
+          "score": 15.541420422672525
+        },
+        {
+          "document_id": "56",
+          "score": 6.48804843213772
+        },
+        {
+          "document_id": "5",
+          "score": 4.639294820939151
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "77"
+      ],
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis",
+      "variant_id": "usesSynthesisMethod.RealistSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "77",
+          "score": 16.36482952854512
+        },
+        {
+          "document_id": "56",
+          "score": 7.143236577991698
+        },
+        {
+          "document_id": "5",
+          "score": 6.040443905493179
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "77"
+      ],
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis",
+      "variant_id": "usesSynthesisMethod.RealistSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 15.412325596124168
+        },
+        {
+          "document_id": "58",
+          "score": 8.834296417396653
+        },
+        {
+          "document_id": "10",
+          "score": 6.109424346972713
+        }
+      ],
+      "scope": [
+        "10",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis",
+      "variant_id": "usesSynthesisMethod.BibliometricNetworkSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 13.568974474459132
+        },
+        {
+          "document_id": "58",
+          "score": 8.514785459594219
+        },
+        {
+          "document_id": "10",
+          "score": 6.3320751061898255
+        }
+      ],
+      "scope": [
+        "10",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis",
+      "variant_id": "usesSynthesisMethod.BibliometricNetworkSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 13.480105085068189
+        },
+        {
+          "document_id": "58",
+          "score": 9.70025296191297
+        },
+        {
+          "document_id": "10",
+          "score": 9.660364313691018
+        }
+      ],
+      "scope": [
+        "10",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis",
+      "variant_id": "usesSynthesisMethod.BibliometricNetworkSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 10.612904393785563
+        },
+        {
+          "document_id": "59",
+          "score": 4.575101391930351
+        },
+        {
+          "document_id": "5",
+          "score": 3.020864278635832
+        }
+      ],
+      "scope": [
+        "4",
+        "5",
+        "59"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.MetaNarrativeSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 9.756839307299677
+        },
+        {
+          "document_id": "5",
+          "score": 3.4591404975601603
+        },
+        {
+          "document_id": "59",
+          "score": 3.0830149541909915
+        }
+      ],
+      "scope": [
+        "4",
+        "5",
+        "59"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.MetaNarrativeSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 10.931067235049785
+        },
+        {
+          "document_id": "59",
+          "score": 5.703112644179531
+        },
+        {
+          "document_id": "5",
+          "score": 5.4619455072212535
+        }
+      ],
+      "scope": [
+        "4",
+        "5",
+        "59"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.MetaNarrativeSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 8.719615921620141
+        },
+        {
+          "document_id": "36",
+          "score": 5.001421814383372
+        },
+        {
+          "document_id": "1",
+          "score": 4.239775017631304
+        }
+      ],
+      "scope": [
+        "1",
+        "14",
+        "36"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis",
+      "variant_id": "usesSynthesisMethod.QualitativeContentAnalysis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 12.565199597626389
+        },
+        {
+          "document_id": "36",
+          "score": 7.473283483287319
+        },
+        {
+          "document_id": "1",
+          "score": 3.9313273157645217
+        }
+      ],
+      "scope": [
+        "1",
+        "14",
+        "36"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis",
+      "variant_id": "usesSynthesisMethod.QualitativeContentAnalysis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "1",
+          "score": 7.536722445692622
+        },
+        {
+          "document_id": "14",
+          "score": 7.006911709641247
+        },
+        {
+          "document_id": "36",
+          "score": 5.866890431607501
+        }
+      ],
+      "scope": [
+        "1",
+        "14",
+        "36"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis",
+      "variant_id": "usesSynthesisMethod.QualitativeContentAnalysis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 7.234194107217635
+        },
+        {
+          "document_id": "19",
+          "score": 5.056936930407447
+        },
+        {
+          "document_id": "59",
+          "score": 4.381390999283134
+        }
+      ],
+      "scope": [
+        "4",
+        "19",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey",
+      "variant_id": "hasEvidenceSourceRole.ExistingSurvey.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 10.403612727911472
+        },
+        {
+          "document_id": "19",
+          "score": 6.578825023311645
+        },
+        {
+          "document_id": "59",
+          "score": 4.624970282392175
+        }
+      ],
+      "scope": [
+        "4",
+        "19",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey",
+      "variant_id": "hasEvidenceSourceRole.ExistingSurvey.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "19",
+          "score": 7.189076743760865
+        },
+        {
+          "document_id": "4",
+          "score": 4.770063011314619
+        },
+        {
+          "document_id": "59",
+          "score": 4.143927822230661
+        }
+      ],
+      "scope": [
+        "4",
+        "19",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey",
+      "variant_id": "hasEvidenceSourceRole.ExistingSurvey.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "64",
+          "score": 8.966517877801435
+        },
+        {
+          "document_id": "22",
+          "score": 7.5804946066818415
+        },
+        {
+          "document_id": "14",
+          "score": 7.057274379498741
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "64"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource",
+      "variant_id": "hasEvidenceSourceRole.PracticeBasedSource.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 11.79462960758466
+        },
+        {
+          "document_id": "64",
+          "score": 11.317974053110685
+        },
+        {
+          "document_id": "22",
+          "score": 11.273743872901393
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "64"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource",
+      "variant_id": "hasEvidenceSourceRole.PracticeBasedSource.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 12.239501973907512
+        },
+        {
+          "document_id": "64",
+          "score": 7.190580596648383
+        },
+        {
+          "document_id": "22",
+          "score": 7.025393689736562
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "64"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource",
+      "variant_id": "hasEvidenceSourceRole.PracticeBasedSource.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 10.397592472718053
+        },
+        {
+          "document_id": "51",
+          "score": 8.139543764053059
+        },
+        {
+          "document_id": "65",
+          "score": 6.596025191699745
+        }
+      ],
+      "scope": [
+        "4",
+        "51",
+        "65"
+      ],
+      "term": "revmeta:claimsContributionType.ConceptualContribution",
+      "variant_id": "claimsContributionType.ConceptualContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 12.500654631513537
+        },
+        {
+          "document_id": "51",
+          "score": 7.231986771040093
+        },
+        {
+          "document_id": "65",
+          "score": 2.9493990325531865
+        }
+      ],
+      "scope": [
+        "4",
+        "51",
+        "65"
+      ],
+      "term": "revmeta:claimsContributionType.ConceptualContribution",
+      "variant_id": "claimsContributionType.ConceptualContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 17.498311113334726
+        },
+        {
+          "document_id": "51",
+          "score": 9.53095183240771
+        },
+        {
+          "document_id": "65",
+          "score": 6.252377277564747
+        }
+      ],
+      "scope": [
+        "4",
+        "51",
+        "65"
+      ],
+      "term": "revmeta:claimsContributionType.ConceptualContribution",
+      "variant_id": "claimsContributionType.ConceptualContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "66",
+          "score": 6.127299133525969
+        },
+        {
+          "document_id": "81",
+          "score": 5.613945320449123
+        },
+        {
+          "document_id": "42",
+          "score": 4.048953098574151
+        }
+      ],
+      "scope": [
+        "42",
+        "66",
+        "81"
+      ],
+      "term": "revmeta:claimsContributionType.MethodologicalContribution",
+      "variant_id": "claimsContributionType.MethodologicalContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "42",
+          "score": 8.024090391461735
+        },
+        {
+          "document_id": "81",
+          "score": 7.156517191133181
+        },
+        {
+          "document_id": "66",
+          "score": 6.876050222039831
+        }
+      ],
+      "scope": [
+        "42",
+        "66",
+        "81"
+      ],
+      "term": "revmeta:claimsContributionType.MethodologicalContribution",
+      "variant_id": "claimsContributionType.MethodologicalContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "66",
+          "score": 9.552949502128635
+        },
+        {
+          "document_id": "81",
+          "score": 9.216929210651271
+        },
+        {
+          "document_id": "42",
+          "score": 7.302901103549407
+        }
+      ],
+      "scope": [
+        "42",
+        "66",
+        "81"
+      ],
+      "term": "revmeta:claimsContributionType.MethodologicalContribution",
+      "variant_id": "claimsContributionType.MethodologicalContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 13.81241947958782
+        },
+        {
+          "document_id": "42",
+          "score": 6.467206460610945
+        },
+        {
+          "document_id": "1",
+          "score": 5.21195514737738
+        }
+      ],
+      "scope": [
+        "1",
+        "42",
+        "60"
+      ],
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution",
+      "variant_id": "claimsContributionType.DesignArtifactContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 15.412254045071105
+        },
+        {
+          "document_id": "1",
+          "score": 6.946429578775226
+        },
+        {
+          "document_id": "42",
+          "score": 6.946294851965499
+        }
+      ],
+      "scope": [
+        "1",
+        "42",
+        "60"
+      ],
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution",
+      "variant_id": "claimsContributionType.DesignArtifactContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "60",
+          "score": 8.906470434304566
+        },
+        {
+          "document_id": "42",
+          "score": 8.678253266691044
+        },
+        {
+          "document_id": "1",
+          "score": 5.862857682291825
+        }
+      ],
+      "scope": [
+        "1",
+        "42",
+        "60"
+      ],
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution",
+      "variant_id": "claimsContributionType.DesignArtifactContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "76",
+          "score": 14.419480528271594
+        },
+        {
+          "document_id": "49",
+          "score": 4.014533563567567
+        },
+        {
+          "document_id": "20",
+          "score": 3.8705487497932483
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "76"
+      ],
+      "term": "revmeta:claimsContributionType.BenchmarkContribution",
+      "variant_id": "claimsContributionType.BenchmarkContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "76",
+          "score": 13.920631513783674
+        },
+        {
+          "document_id": "20",
+          "score": 4.313796084560307
+        },
+        {
+          "document_id": "49",
+          "score": 4.307882474245104
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "76"
+      ],
+      "term": "revmeta:claimsContributionType.BenchmarkContribution",
+      "variant_id": "claimsContributionType.BenchmarkContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "76",
+          "score": 15.334386485887327
+        },
+        {
+          "document_id": "20",
+          "score": 6.16289251170156
+        },
+        {
+          "document_id": "49",
+          "score": 5.617881365898292
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "76"
+      ],
+      "term": "revmeta:claimsContributionType.BenchmarkContribution",
+      "variant_id": "claimsContributionType.BenchmarkContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 11.214943761409128
+        },
+        {
+          "document_id": "45",
+          "score": 6.431346470604527
+        },
+        {
+          "document_id": "39",
+          "score": 4.600359442221655
+        }
+      ],
+      "scope": [
+        "6",
+        "39",
+        "45"
+      ],
+      "term": "revmeta:claimsContributionType.ResourceContribution",
+      "variant_id": "claimsContributionType.ResourceContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 18.637008886810936
+        },
+        {
+          "document_id": "39",
+          "score": 9.758651283917002
+        },
+        {
+          "document_id": "45",
+          "score": 5.680676863504291
+        }
+      ],
+      "scope": [
+        "6",
+        "39",
+        "45"
+      ],
+      "term": "revmeta:claimsContributionType.ResourceContribution",
+      "variant_id": "claimsContributionType.ResourceContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 11.360481757170806
+        },
+        {
+          "document_id": "39",
+          "score": 6.027215181816035
+        },
+        {
+          "document_id": "45",
+          "score": 5.912485865992851
+        }
+      ],
+      "scope": [
+        "6",
+        "39",
+        "45"
+      ],
+      "term": "revmeta:claimsContributionType.ResourceContribution",
+      "variant_id": "claimsContributionType.ResourceContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 12.934920007602367
+        },
+        {
+          "document_id": "50",
+          "score": 9.936740343937641
+        },
+        {
+          "document_id": "49",
+          "score": 3.7944929897211876
+        }
+      ],
+      "scope": [
+        "4",
+        "49",
+        "50"
+      ],
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution",
+      "variant_id": "claimsContributionType.ArgumentativeContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 14.910782979871136
+        },
+        {
+          "document_id": "50",
+          "score": 6.623418932902444
+        },
+        {
+          "document_id": "49",
+          "score": 4.270015043335559
+        }
+      ],
+      "scope": [
+        "4",
+        "49",
+        "50"
+      ],
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution",
+      "variant_id": "claimsContributionType.ArgumentativeContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 11.160944614338181
+        },
+        {
+          "document_id": "49",
+          "score": 7.897593002898725
+        },
+        {
+          "document_id": "50",
+          "score": 7.2986189700267525
+        }
+      ],
+      "scope": [
+        "4",
+        "49",
+        "50"
+      ],
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution",
+      "variant_id": "claimsContributionType.ArgumentativeContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 9.456579976771323
+        },
+        {
+          "document_id": "43",
+          "score": 9.266397120506479
+        },
+        {
+          "document_id": "56",
+          "score": 6.904514724940966
+        }
+      ],
+      "scope": [
+        "6",
+        "43",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact",
+      "variant_id": "producesOutputArtifact.ConceptualModelArtifact.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "56",
+          "score": 11.720681409951858
+        },
+        {
+          "document_id": "43",
+          "score": 9.942052166133097
+        },
+        {
+          "document_id": "6",
+          "score": 8.97902586828807
+        }
+      ],
+      "scope": [
+        "6",
+        "43",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact",
+      "variant_id": "producesOutputArtifact.ConceptualModelArtifact.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 9.329672162007803
+        },
+        {
+          "document_id": "43",
+          "score": 8.40279184198174
+        },
+        {
+          "document_id": "56",
+          "score": 7.44743590430005
+        }
+      ],
+      "scope": [
+        "6",
+        "43",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact",
+      "variant_id": "producesOutputArtifact.ConceptualModelArtifact.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "51",
+          "score": 8.481723890901945
+        },
+        {
+          "document_id": "52",
+          "score": 6.596621935502143
+        },
+        {
+          "document_id": "42",
+          "score": 6.323644887206083
+        }
+      ],
+      "scope": [
+        "42",
+        "51",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.DesignArtifact",
+      "variant_id": "producesOutputArtifact.DesignArtifact.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "52",
+          "score": 6.663721169097744
+        },
+        {
+          "document_id": "51",
+          "score": 6.475955715871213
+        },
+        {
+          "document_id": "42",
+          "score": 5.71870464654702
+        }
+      ],
+      "scope": [
+        "42",
+        "51",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.DesignArtifact",
+      "variant_id": "producesOutputArtifact.DesignArtifact.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "51",
+          "score": 13.112576658678543
+        },
+        {
+          "document_id": "42",
+          "score": 7.578553096380756
+        },
+        {
+          "document_id": "52",
+          "score": 6.469234278285916
+        }
+      ],
+      "scope": [
+        "42",
+        "51",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.DesignArtifact",
+      "variant_id": "producesOutputArtifact.DesignArtifact.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "76",
+          "score": 8.761306962909812
+        },
+        {
+          "document_id": "6",
+          "score": 6.988677626546198
+        },
+        {
+          "document_id": "54",
+          "score": 4.421449045253244
+        }
+      ],
+      "scope": [
+        "6",
+        "54",
+        "76"
+      ],
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact",
+      "variant_id": "producesOutputArtifact.BenchmarkArtifact.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "76",
+          "score": 11.361643428039274
+        },
+        {
+          "document_id": "54",
+          "score": 7.545222357408847
+        },
+        {
+          "document_id": "6",
+          "score": 6.319796132630488
+        }
+      ],
+      "scope": [
+        "6",
+        "54",
+        "76"
+      ],
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact",
+      "variant_id": "producesOutputArtifact.BenchmarkArtifact.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "76",
+          "score": 11.421883088066238
+        },
+        {
+          "document_id": "6",
+          "score": 7.706446841779752
+        },
+        {
+          "document_id": "54",
+          "score": 6.965101086493036
+        }
+      ],
+      "scope": [
+        "6",
+        "54",
+        "76"
+      ],
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact",
+      "variant_id": "producesOutputArtifact.BenchmarkArtifact.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 12.916117996418349
+        },
+        {
+          "document_id": "56",
+          "score": 7.792163473197482
+        },
+        {
+          "document_id": "5",
+          "score": 4.952900059436602
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "57"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchResource",
+      "variant_id": "producesOutputArtifact.ResearchResource.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 18.708442624912333
+        },
+        {
+          "document_id": "56",
+          "score": 10.751226946315272
+        },
+        {
+          "document_id": "5",
+          "score": 5.229332229493968
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "57"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchResource",
+      "variant_id": "producesOutputArtifact.ResearchResource.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "57",
+          "score": 14.922055872431422
+        },
+        {
+          "document_id": "5",
+          "score": 10.605552947697412
+        },
+        {
+          "document_id": "56",
+          "score": 6.819987935347445
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "57"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchResource",
+      "variant_id": "producesOutputArtifact.ResearchResource.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "58",
+          "score": 8.260939455664548
+        },
+        {
+          "document_id": "6",
+          "score": 5.458673191955688
+        },
+        {
+          "document_id": "59",
+          "score": 5.060663138049545
+        }
+      ],
+      "scope": [
+        "6",
+        "58",
+        "59"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda",
+      "variant_id": "producesOutputArtifact.ResearchAgenda.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "58",
+          "score": 12.012987425794568
+        },
+        {
+          "document_id": "6",
+          "score": 6.425941415900096
+        },
+        {
+          "document_id": "59",
+          "score": 3.420217465473923
+        }
+      ],
+      "scope": [
+        "6",
+        "58",
+        "59"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda",
+      "variant_id": "producesOutputArtifact.ResearchAgenda.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 14.948840611987505
+        },
+        {
+          "document_id": "59",
+          "score": 8.364437884812649
+        },
+        {
+          "document_id": "58",
+          "score": 6.500079848254618
+        }
+      ],
+      "scope": [
+        "6",
+        "58",
+        "59"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda",
+      "variant_id": "producesOutputArtifact.ResearchAgenda.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 7.380929706200826
+        },
+        {
+          "document_id": "61",
+          "score": 6.524901960629754
+        },
+        {
+          "document_id": "78",
+          "score": 5.424501631421123
+        }
+      ],
+      "scope": [
+        "4",
+        "61",
+        "78"
+      ],
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.NarrativeReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "78",
+          "score": 9.246790775370032
+        },
+        {
+          "document_id": "4",
+          "score": 9.120634428161459
+        },
+        {
+          "document_id": "61",
+          "score": 6.442060866653359
+        }
+      ],
+      "scope": [
+        "4",
+        "61",
+        "78"
+      ],
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.NarrativeReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 11.5762688023191
+        },
+        {
+          "document_id": "78",
+          "score": 8.515681053595781
+        },
+        {
+          "document_id": "61",
+          "score": 7.205897312847949
+        }
+      ],
+      "scope": [
+        "4",
+        "61",
+        "78"
+      ],
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.NarrativeReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 9.843135649847383
+        },
+        {
+          "document_id": "71",
+          "score": 5.905416439131127
+        },
+        {
+          "document_id": "63",
+          "score": 4.748696651412188
+        }
+      ],
+      "scope": [
+        "4",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign",
+      "variant_id": "hasReviewDesign.IntegrativeReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 8.815975439992954
+        },
+        {
+          "document_id": "71",
+          "score": 6.307768347869305
+        },
+        {
+          "document_id": "63",
+          "score": 5.030235044107802
+        }
+      ],
+      "scope": [
+        "4",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign",
+      "variant_id": "hasReviewDesign.IntegrativeReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 7.728510626694137
+        },
+        {
+          "document_id": "71",
+          "score": 5.498938879588694
+        },
+        {
+          "document_id": "63",
+          "score": 5.066359828009673
+        }
+      ],
+      "scope": [
+        "4",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign",
+      "variant_id": "hasReviewDesign.IntegrativeReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "64",
+          "score": 4.388936695105839
+        },
+        {
+          "document_id": "9",
+          "score": 3.711783845933816
+        },
+        {
+          "document_id": "6",
+          "score": 3.3324894424332547
+        }
+      ],
+      "scope": [
+        "6",
+        "9",
+        "64"
+      ],
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign",
+      "variant_id": "hasReviewDesign.QualitativeEvidenceSynthesisDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "6",
+          "score": 6.425700653001792
+        },
+        {
+          "document_id": "64",
+          "score": 5.702481926018945
+        },
+        {
+          "document_id": "9",
+          "score": 3.954741428618556
+        }
+      ],
+      "scope": [
+        "6",
+        "9",
+        "64"
+      ],
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign",
+      "variant_id": "hasReviewDesign.QualitativeEvidenceSynthesisDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "64",
+          "score": 6.91206501216621
+        },
+        {
+          "document_id": "6",
+          "score": 4.824430751411682
+        },
+        {
+          "document_id": "9",
+          "score": 4.119241360409755
+        }
+      ],
+      "scope": [
+        "6",
+        "9",
+        "64"
+      ],
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign",
+      "variant_id": "hasReviewDesign.QualitativeEvidenceSynthesisDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "77",
+          "score": 12.842686540727318
+        },
+        {
+          "document_id": "65",
+          "score": 6.101262148856105
+        },
+        {
+          "document_id": "20",
+          "score": 3.4734742684970508
+        }
+      ],
+      "scope": [
+        "20",
+        "65",
+        "77"
+      ],
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign",
+      "variant_id": "hasReviewDesign.RealistReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "77",
+          "score": 13.216675530814326
+        },
+        {
+          "document_id": "20",
+          "score": 4.894883037156676
+        },
+        {
+          "document_id": "65",
+          "score": 4.8600889651010375
+        }
+      ],
+      "scope": [
+        "20",
+        "65",
+        "77"
+      ],
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign",
+      "variant_id": "hasReviewDesign.RealistReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "77",
+          "score": 14.57009271092586
+        },
+        {
+          "document_id": "20",
+          "score": 6.300366572395328
+        },
+        {
+          "document_id": "65",
+          "score": 4.695212546463986
+        }
+      ],
+      "scope": [
+        "20",
+        "65",
+        "77"
+      ],
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign",
+      "variant_id": "hasReviewDesign.RealistReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 11.124229143150416
+        },
+        {
+          "document_id": "66",
+          "score": 5.050813314867929
+        },
+        {
+          "document_id": "6",
+          "score": 3.901942691165868
+        }
+      ],
+      "scope": [
+        "4",
+        "6",
+        "66"
+      ],
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.MetaNarrativeReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 7.491262636490587
+        },
+        {
+          "document_id": "6",
+          "score": 5.311586800496263
+        },
+        {
+          "document_id": "66",
+          "score": 3.879565343706141
+        }
+      ],
+      "scope": [
+        "4",
+        "6",
+        "66"
+      ],
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.MetaNarrativeReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 10.448413071430739
+        },
+        {
+          "document_id": "66",
+          "score": 6.04447308688253
+        },
+        {
+          "document_id": "6",
+          "score": 5.696984318871815
+        }
+      ],
+      "scope": [
+        "4",
+        "6",
+        "66"
+      ],
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.MetaNarrativeReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "5",
+          "score": 6.104997058164556
+        },
+        {
+          "document_id": "4",
+          "score": 5.954562303155473
+        },
+        {
+          "document_id": "1",
+          "score": 4.249246384103169
+        }
+      ],
+      "scope": [
+        "1",
+        "4",
+        "5"
+      ],
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign",
+      "variant_id": "hasReviewDesign.UmbrellaReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 8.97736194562967
+        },
+        {
+          "document_id": "5",
+          "score": 5.6754257948911775
+        },
+        {
+          "document_id": "1",
+          "score": 5.54546817034367
+        }
+      ],
+      "scope": [
+        "1",
+        "4",
+        "5"
+      ],
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign",
+      "variant_id": "hasReviewDesign.UmbrellaReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 12.07764022534938
+        },
+        {
+          "document_id": "5",
+          "score": 7.753000275505177
+        },
+        {
+          "document_id": "1",
+          "score": 5.553817979976884
+        }
+      ],
+      "scope": [
+        "1",
+        "4",
+        "5"
+      ],
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign",
+      "variant_id": "hasReviewDesign.UmbrellaReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "79",
+          "score": 13.55836855765796
+        },
+        {
+          "document_id": "45",
+          "score": 10.032151242002149
+        },
+        {
+          "document_id": "5",
+          "score": 9.023747989535714
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "79"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign",
+      "variant_id": "hasReviewDesign.SystematizedReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "5",
+          "score": 12.402900293314653
+        },
+        {
+          "document_id": "79",
+          "score": 9.809303388505688
+        },
+        {
+          "document_id": "45",
+          "score": 9.010833586515723
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "79"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign",
+      "variant_id": "hasReviewDesign.SystematizedReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "79",
+          "score": 11.43740051004969
+        },
+        {
+          "document_id": "5",
+          "score": 10.746939462702912
+        },
+        {
+          "document_id": "45",
+          "score": 8.106272032297685
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "79"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign",
+      "variant_id": "hasReviewDesign.SystematizedReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "2",
+          "score": 12.202085717053306
+        },
+        {
+          "document_id": "43",
+          "score": 8.290316410218614
+        },
+        {
+          "document_id": "50",
+          "score": 6.569801289026141
+        }
+      ],
+      "scope": [
+        "2",
+        "43",
+        "50"
+      ],
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction",
+      "variant_id": "hasPublicationFunction.StateOfTheArtFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "2",
+          "score": 13.12342594955655
+        },
+        {
+          "document_id": "50",
+          "score": 7.463700532136791
+        },
+        {
+          "document_id": "43",
+          "score": 5.800646173584567
+        }
+      ],
+      "scope": [
+        "2",
+        "43",
+        "50"
+      ],
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction",
+      "variant_id": "hasPublicationFunction.StateOfTheArtFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "2",
+          "score": 17.432386399534202
+        },
+        {
+          "document_id": "50",
+          "score": 7.269224601820114
+        },
+        {
+          "document_id": "43",
+          "score": 7.075842088164062
+        }
+      ],
+      "scope": [
+        "2",
+        "43",
+        "50"
+      ],
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction",
+      "variant_id": "hasPublicationFunction.StateOfTheArtFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "51",
+          "score": 7.308367354241472
+        },
+        {
+          "document_id": "37",
+          "score": 5.701596900754956
+        },
+        {
+          "document_id": "49",
+          "score": 2.8861826682480483
+        }
+      ],
+      "scope": [
+        "37",
+        "49",
+        "51"
+      ],
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction",
+      "variant_id": "hasPublicationFunction.CriticalSynthesisFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "51",
+          "score": 10.612645078198582
+        },
+        {
+          "document_id": "37",
+          "score": 8.65414824248879
+        },
+        {
+          "document_id": "49",
+          "score": 6.0854680299478385
+        }
+      ],
+      "scope": [
+        "37",
+        "49",
+        "51"
+      ],
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction",
+      "variant_id": "hasPublicationFunction.CriticalSynthesisFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "51",
+          "score": 9.6466333080293
+        },
+        {
+          "document_id": "37",
+          "score": 7.96665032136312
+        },
+        {
+          "document_id": "49",
+          "score": 4.387727243637088
+        }
+      ],
+      "scope": [
+        "37",
+        "49",
+        "51"
+      ],
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction",
+      "variant_id": "hasPublicationFunction.CriticalSynthesisFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "52",
+          "score": 8.435234403010643
+        },
+        {
+          "document_id": "49",
+          "score": 4.801929185412496
+        },
+        {
+          "document_id": "75",
+          "score": 3.0060057347105453
+        }
+      ],
+      "scope": [
+        "49",
+        "52",
+        "75"
+      ],
+      "term": "revmeta:hasPublicationFunction.TutorialFunction",
+      "variant_id": "hasPublicationFunction.TutorialFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "52",
+          "score": 7.487078448513569
+        },
+        {
+          "document_id": "75",
+          "score": 5.807195718396636
+        },
+        {
+          "document_id": "49",
+          "score": 4.672791937296988
+        }
+      ],
+      "scope": [
+        "49",
+        "52",
+        "75"
+      ],
+      "term": "revmeta:hasPublicationFunction.TutorialFunction",
+      "variant_id": "hasPublicationFunction.TutorialFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "49",
+          "score": 8.273498465096731
+        },
+        {
+          "document_id": "75",
+          "score": 5.889954554761825
+        },
+        {
+          "document_id": "52",
+          "score": 4.889903168672809
+        }
+      ],
+      "scope": [
+        "49",
+        "52",
+        "75"
+      ],
+      "term": "revmeta:hasPublicationFunction.TutorialFunction",
+      "variant_id": "hasPublicationFunction.TutorialFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "58",
+          "score": 5.77441733880926
+        },
+        {
+          "document_id": "43",
+          "score": 3.8508027547599735
+        },
+        {
+          "document_id": "56",
+          "score": 2.089953930879345
+        }
+      ],
+      "scope": [
+        "43",
+        "56",
+        "58"
+      ],
+      "term": "revmeta:hasPublicationFunction.PositionFunction",
+      "variant_id": "hasPublicationFunction.PositionFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "43",
+          "score": 6.694828922142101
+        },
+        {
+          "document_id": "58",
+          "score": 5.290232285244264
+        },
+        {
+          "document_id": "56",
+          "score": 5.270295744085299
+        }
+      ],
+      "scope": [
+        "43",
+        "56",
+        "58"
+      ],
+      "term": "revmeta:hasPublicationFunction.PositionFunction",
+      "variant_id": "hasPublicationFunction.PositionFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "43",
+          "score": 6.26303166187429
+        },
+        {
+          "document_id": "56",
+          "score": 6.147850233839425
+        },
+        {
+          "document_id": "58",
+          "score": 5.36180743501189
+        }
+      ],
+      "scope": [
+        "43",
+        "56",
+        "58"
+      ],
+      "term": "revmeta:hasPublicationFunction.PositionFunction",
+      "variant_id": "hasPublicationFunction.PositionFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 6.377978033934848
+        },
+        {
+          "document_id": "54",
+          "score": 6.359034650200253
+        },
+        {
+          "document_id": "62",
+          "score": 2.934239535178559
+        }
+      ],
+      "scope": [
+        "4",
+        "54",
+        "62"
+      ],
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction",
+      "variant_id": "hasPublicationFunction.PerspectiveFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 7.519945639765512
+        },
+        {
+          "document_id": "54",
+          "score": 6.064162107843239
+        },
+        {
+          "document_id": "62",
+          "score": 5.575639614763784
+        }
+      ],
+      "scope": [
+        "4",
+        "54",
+        "62"
+      ],
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction",
+      "variant_id": "hasPublicationFunction.PerspectiveFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "4",
+          "score": 12.320494357831265
+        },
+        {
+          "document_id": "54",
+          "score": 7.962355004266069
+        },
+        {
+          "document_id": "62",
+          "score": 6.8604538741351355
+        }
+      ],
+      "scope": [
+        "4",
+        "54",
+        "62"
+      ],
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction",
+      "variant_id": "hasPublicationFunction.PerspectiveFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "17",
+          "score": 7.099237162149716
+        },
+        {
+          "document_id": "49",
+          "score": 6.7479933543328805
+        },
+        {
+          "document_id": "56",
+          "score": 6.202314034011349
+        }
+      ],
+      "scope": [
+        "17",
+        "49",
+        "56"
+      ],
+      "term": "revmeta:hasPublicationFunction.VisionFunction",
+      "variant_id": "hasPublicationFunction.VisionFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "17",
+          "score": 9.78413970699581
+        },
+        {
+          "document_id": "49",
+          "score": 8.296088701322684
+        },
+        {
+          "document_id": "56",
+          "score": 7.8130678179689195
+        }
+      ],
+      "scope": [
+        "17",
+        "49",
+        "56"
+      ],
+      "term": "revmeta:hasPublicationFunction.VisionFunction",
+      "variant_id": "hasPublicationFunction.VisionFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "17",
+          "score": 22.203124007460566
+        },
+        {
+          "document_id": "49",
+          "score": 10.09971513201527
+        },
+        {
+          "document_id": "56",
+          "score": 5.376923925015126
+        }
+      ],
+      "scope": [
+        "17",
+        "49",
+        "56"
+      ],
+      "term": "revmeta:hasPublicationFunction.VisionFunction",
+      "variant_id": "hasPublicationFunction.VisionFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "55",
+          "score": 6.136963412185781
+        },
+        {
+          "document_id": "59",
+          "score": 6.132983479496168
+        },
+        {
+          "document_id": "45",
+          "score": 4.093538462438033
+        }
+      ],
+      "scope": [
+        "45",
+        "55",
+        "59"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicLiteratureCorpus.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "59",
+          "score": 7.30511527547971
+        },
+        {
+          "document_id": "55",
+          "score": 5.817186597513881
+        },
+        {
+          "document_id": "45",
+          "score": 3.4877308829009372
+        }
+      ],
+      "scope": [
+        "45",
+        "55",
+        "59"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicLiteratureCorpus.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "55",
+          "score": 9.226830781098393
+        },
+        {
+          "document_id": "45",
+          "score": 6.968502217122747
+        },
+        {
+          "document_id": "59",
+          "score": 6.907844512308579
+        }
+      ],
+      "scope": [
+        "45",
+        "55",
+        "59"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicLiteratureCorpus.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "14",
+          "score": 7.423183282922829
+        },
+        {
+          "document_id": "61",
+          "score": 5.74817154408219
+        },
+        {
+          "document_id": "55",
+          "score": 5.397085605125993
+        }
+      ],
+      "scope": [
+        "14",
+        "55",
+        "61"
+      ],
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.GreyLiteratureCorpus.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "61",
+          "score": 7.999821010396356
+        },
+        {
+          "document_id": "14",
+          "score": 7.913811877704308
+        },
+        {
+          "document_id": "55",
+          "score": 7.885780867528552
+        }
+      ],
+      "scope": [
+        "14",
+        "55",
+        "61"
+      ],
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.GreyLiteratureCorpus.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "61",
+          "score": 7.1732303440323015
+        },
+        {
+          "document_id": "14",
+          "score": 6.844086359077784
+        },
+        {
+          "document_id": "55",
+          "score": 4.911212415610908
+        }
+      ],
+      "scope": [
+        "14",
+        "55",
+        "61"
+      ],
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.GreyLiteratureCorpus.q3"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "62",
+          "score": 3.8170876310996036
+        },
+        {
+          "document_id": "82",
+          "score": 2.5686976372491652
+        },
+        {
+          "document_id": "50",
+          "score": 2.122601288340324
+        }
+      ],
+      "scope": [
+        "50",
+        "62",
+        "82"
+      ],
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered",
+      "variant_id": "hasRegistrationStatus.ExplicitlyNotRegistered.q1"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "82",
+          "score": 4.255416863240864
+        },
+        {
+          "document_id": "50",
+          "score": 3.8960587448675397
+        },
+        {
+          "document_id": "62",
+          "score": 3.334259705540588
+        }
+      ],
+      "scope": [
+        "50",
+        "62",
+        "82"
+      ],
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered",
+      "variant_id": "hasRegistrationStatus.ExplicitlyNotRegistered.q2"
+    },
+    {
+      "ranking": [
+        {
+          "document_id": "82",
+          "score": 4.3146354130457665
+        },
+        {
+          "document_id": "62",
+          "score": 2.532644017212107
+        },
+        {
+          "document_id": "50",
+          "score": 2.23519407377378
+        }
+      ],
+      "scope": [
+        "50",
+        "62",
+        "82"
+      ],
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered",
+      "variant_id": "hasRegistrationStatus.ExplicitlyNotRegistered.q3"
+    }
+  ],
+  "schema_version": 2,
+  "scientific_lock": {
+    "codebook": {
+      "path": "docs/development/semantics/proposals/rev3/revmeta-codebook-102-consolidated-candidate.md",
+      "revision": "ea49afd319532417fbc0ed70b4da10afa5a87a78",
+      "sha256": "4224214fc10ab430502612ad6110114d8ed1e65ca27dd9f7917777f4f7ea627e"
+    },
+    "contract": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/inputs/engine-contract.json",
+      "revision": "4fe68e84be522c231653dc513cd7547eda9c5a44",
+      "sha256": "3fc5c1c3867986db45972936a4c57bdb9f60603919788c30765feae9eced7f8d"
+    },
+    "registry": {
+      "path": "resources/vocabulary/inputs/registry.json",
+      "revision": "f47f05eea9d4a9e6987e23b051cb103dfb4fb707",
+      "sha256": "352f832524975847b000ef097bcb2da98406791a511b5d6eecbb1491ab6b2e4e"
+    },
+    "vocabulary_version": "0008_revmeta_2; SCALE-97 pinned Rev3 candidate Codebook"
+  },
+  "variant_warnings": []
+}

@@ -1,0 +1,6362 @@
+{
+  "missing_planned_pairs": [],
+  "not_for_manuscript": true,
+  "pilot": true,
+  "provenance": {
+    "archived_results_zip": {
+      "path": "resources/profiles/experiments/PROF-021-scale97/raw/RevMeta_scale97-gpt6-20261122-01_RESULTS.zip",
+      "sha256": "f2aebc0ad703af48ae6bd3f819d1cd1cb75f3f393bbd69e02d891f24ceeb4a64"
+    },
+    "archived_results_zip_sha256": "f2aebc0ad703af48ae6bd3f819d1cd1cb75f3f393bbd69e02d891f24ceeb4a64",
+    "codebook_git_blob": "ea49afd319532417fbc0ed70b4da10afa5a87a78",
+    "contract_git_blob": "4fe68e84be522c231653dc513cd7547eda9c5a44",
+    "contract_sha256": "3fc5c1c3867986db45972936a4c57bdb9f60603919788c30765feae9eced7f8d",
+    "engine_code_commit": "c7e0290325f04de928febd1748e5c651a412d3ed",
+    "evaluator_git_blob": "10aaa5a0fb197c8012dcd3387bb8102805c22faf",
+    "evaluator_module": "revmeta.profiles.io.evaluation",
+    "evaluator_module_path": "src/revmeta/profiles/io/evaluation.py",
+    "evaluator_sha256": "baae3f9098f9d807ced8a8d18064d7b62feee7f7dba0a73a7db4d85066010ef0",
+    "input_packet_identity": {
+      "member_identity": "PASS",
+      "members": 68,
+      "original_container_sha256_provenance": "eb658c7f0729e05b5fdb1d68f446ee0959a747c242d897d3475ba0601811bf81",
+      "rebuilt_container_sha256_observed_platform_dependent": "9bcb85be900dff9cbb9e88afb1519610e17fde58b2e700078cec4f171117d689",
+      "run_target": {
+        "model_id": "GPT-6",
+        "prompt_version": "scale97-gateonly-v0.1",
+        "run_id": "scale97-gpt6-20261122-01"
+      },
+      "run_target_matches": true,
+      "scientific_members_matched": 66,
+      "sha256sums_matches": true
+    },
+    "model_id": "GPT-6",
+    "registry_git_blob": "f47f05eea9d4a9e6987e23b051cb103dfb4fb707",
+    "run_id": "scale97-gpt6-20261122-01",
+    "study": {
+      "path": "resources/profiles/experiments/PROF-021-scale97/receipts/inputs/scale97-two-model-agreement-prefreeze-v01.json",
+      "sha256": "6ccc61dd627626670350f65964eee514a5ce64312a744f7834e5a3af9bde4f52"
+    },
+    "study_id": "SCALE97-CONCORDANCE-01",
+    "study_sha256": "6ccc61dd627626670350f65964eee514a5ce64312a744f7834e5a3af9bde4f52"
+  },
+  "records": [
+    {
+      "all_gates_met": true,
+      "document_id": "26",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasPublicationFunction.SurveyFunction"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "39",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasPublicationFunction.SurveyFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "1",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasPublicationFunction.SurveyFunction"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "60",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "67",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "14",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "10",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "72",
+      "errors": [
+        "pooling_combines_results_from_multiple_included_studies: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "41",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "19",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "8",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "19",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "67",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "57",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "36",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "22",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [
+        "own_review_creates_or_substantively_revises_map_product: no own-publication citation with qualified referent",
+        "map_product_has_discernible_boundaries_and_structure: no own-publication citation with qualified referent",
+        "map_product_has_independently_referable_scholarly_identity: no own-publication citation with qualified referent",
+        "map_product_scope_and_substantive_dimensions_identifiable: no own-publication citation with qualified referent",
+        "map_product_systematically_represents_evidence_distribution_or_gaps: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:producesOutputArtifact.EvidenceMap"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:producesOutputArtifact.EvidenceMap"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:producesOutputArtifact.EvidenceMap"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "49",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "39",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "43",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "81",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "22",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "72",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "68",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "45",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "72",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Study"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "55",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Study"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Study"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "8",
+      "errors": [
+        "academic_journal_only_eligibility_rule_mandatory: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.JournalArticle"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "22",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.JournalArticle"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.JournalArticle"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "72",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "14",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "42",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:claimsContributionType.FrameworkContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:claimsContributionType.FrameworkContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "52",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:claimsContributionType.FrameworkContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "42",
+      "errors": [
+        "own_review_creates_assembles_or_substantively_revises_framework: no own-publication citation with qualified referent",
+        "framework_product_has_discernible_boundaries_and_structured_content: no own-publication citation with qualified referent",
+        "framework_product_has_independently_referable_scholarly_identity: no own-publication citation with qualified referent",
+        "framework_product_contains_meaningful_organizing_relations_or_rules: no own-publication citation with qualified referent",
+        "framework_function_exceeds_only_classification_or_unstructured_list: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "52",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "69",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "54",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "19",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "60",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Dataset"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Dataset"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Dataset"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "57",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "58",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "49",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "41",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "14",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "59",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "10",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:claimsContributionType.TaxonomyContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:claimsContributionType.TaxonomyContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "61",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:claimsContributionType.TaxonomyContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "10",
+      "errors": [
+        "own_review_creates_or_materially_revises_taxonomy_product: no own-publication citation with qualified referent",
+        "taxonomy_output_has_bounded_structure_and_content: no own-publication citation with qualified referent",
+        "taxonomy_output_is_independently_referable_scholarly_product: no own-publication citation with qualified referent",
+        "taxonomic_output_classifies_domain_entities_or_concepts: no own-publication citation with qualified referent",
+        "taxonomic_output_has_meaningful_categories_dimensions_or_assignment: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "62",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "20",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "49",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "63",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "1",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "20",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "64",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "72",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasRegistrationStatus.Registered"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasRegistrationStatus.Registered"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "19",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasRegistrationStatus.Registered"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "60",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "66",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "19",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "14",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "60",
+      "errors": [
+        "object_analysis_uses_multiple_included_sources: no own-publication citation with qualified referent",
+        "object_analysis_materially_synthesized_across_corpus: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "39",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "36",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "47",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Indicator"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "43",
+      "errors": [
+        "object_analysis_materially_synthesized_across_corpus: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Indicator"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Indicator"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "64",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Framework"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "39",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Framework"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Framework"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "64",
+      "errors": [
+        "object_analysis_uses_multiple_included_sources: no own-publication citation with qualified referent",
+        "object_analysis_materially_synthesized_across_corpus: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "53",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "80",
+      "errors": [
+        "object_analysis_uses_multiple_included_sources: no own-publication citation with qualified referent",
+        "object_analysis_materially_synthesized_across_corpus: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Standard"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "39",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Standard"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "54",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Standard"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "41",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "41",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "43",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "58",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "57",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Architecture"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "39",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Architecture"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "59",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Architecture"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "60",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "72",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "62",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "57",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "43",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "65",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "42",
+      "errors": [
+        "object_analysis_uses_multiple_included_sources: no own-publication citation with qualified referent",
+        "object_analysis_materially_synthesized_across_corpus: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Concept"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "47",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Concept"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "66",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Concept"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Theory"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "39",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Theory"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "20",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Theory"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Finding"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Finding"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "22",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Finding"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "62",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "45",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "43",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "47",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "48",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "84",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Repository"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Repository"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Repository"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "83",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "72",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "51",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "71",
+      "errors": [
+        "object_analysis_uses_multiple_included_sources: no own-publication citation with qualified referent",
+        "object_analysis_materially_synthesized_across_corpus: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.Practice"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "22",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.Practice"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "1",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.Practice"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "53",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "20",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.Preprint"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "48",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.Preprint"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "54",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.Preprint"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "53",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.Thesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "48",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.Thesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.Thesis"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "20",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "22",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "58",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "14",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.WhitePaper"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "48",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.WhitePaper"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "59",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.WhitePaper"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "14",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.Guideline"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "22",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.Guideline"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "61",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.Guideline"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "71",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "63",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "2",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.BlogPost"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "53",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.BlogPost"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "65",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.BlogPost"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "22",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "66",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "76",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.Documentation"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "61",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.Documentation"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "1",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.Documentation"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "74",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.Standard"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "48",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.Standard"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "45",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.Standard"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "73",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "22",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "49",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "47",
+      "errors": [
+        "narrative_evidence_spans_multiple_included_sources: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "10",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "42",
+      "errors": [
+        "themes_developed_across_multiple_textual_sources: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "41",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "52",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "85",
+      "errors": [
+        "meta_synthesis_integrates_qualitative_findings_multiple_studies: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "36",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "53",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "70",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "54",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "77",
+      "errors": [
+        "realist_explanation_draws_on_multiple_included_sources: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "57",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "10",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "58",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "4",
+      "errors": [
+        "at_least_two_distinguishable_research_traditions_reconstructed: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "59",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "14",
+      "errors": [
+        "qualitative_content_coding_across_multiple_included_sources: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "36",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "1",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "19",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "59",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "14",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "22",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "64",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:claimsContributionType.ConceptualContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "51",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:claimsContributionType.ConceptualContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "65",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:claimsContributionType.ConceptualContribution"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "81",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:claimsContributionType.MethodologicalContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "42",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:claimsContributionType.MethodologicalContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "66",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:claimsContributionType.MethodologicalContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "60",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "42",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "1",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "76",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:claimsContributionType.BenchmarkContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "49",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:claimsContributionType.BenchmarkContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "20",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:claimsContributionType.BenchmarkContribution"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "6",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:claimsContributionType.ResourceContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "39",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:claimsContributionType.ResourceContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "45",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:claimsContributionType.ResourceContribution"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "49",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "43",
+      "errors": [
+        "own_review_creates_or_substantively_revises_conceptual_model: no own-publication citation with qualified referent",
+        "conceptual_model_has_bounded_structure_and_content: no own-publication citation with qualified referent",
+        "conceptual_model_independently_referable_scholarly_product: no own-publication citation with qualified referent",
+        "conceptual_model_has_substantive_domain_relationships: no own-publication citation with qualified referent",
+        "conceptual_model_is_coherent_domain_explanation_not_ornamental_workflow: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "42",
+      "errors": [
+        "own_review_creates_or_substantively_revises_engineered_design: no own-publication citation with qualified referent",
+        "engineered_design_has_identifiable_bounded_components: no own-publication citation with qualified referent",
+        "engineered_design_has_separately_referable_scholarly_solution_identity: no own-publication citation with qualified referent",
+        "design_artifact_proposes_engineered_solution_not_abstract_model: no own-publication citation with qualified referent",
+        "design_artifact_specifies_solution_components_interfaces_or_operations: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:producesOutputArtifact.DesignArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "51",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:producesOutputArtifact.DesignArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "52",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:producesOutputArtifact.DesignArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "76",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "54",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "57",
+      "errors": [
+        "own_review_produces_or_releases_own_reusable_research_resource: no own-publication citation with qualified referent",
+        "research_resource_recognizable_product_identity_and_attribution: no own-publication citation with qualified referent",
+        "research_resource_content_or_scope_identifiable_within_or_linked: no own-publication citation with qualified referent",
+        "research_resource_curated_or_structured_for_substantive_reuse: no own-publication citation with qualified referent",
+        "research_resource_exceeds_routine_supplementary_support_material: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:producesOutputArtifact.ResearchResource"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:producesOutputArtifact.ResearchResource"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:producesOutputArtifact.ResearchResource"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "58",
+      "errors": [
+        "own_review_produces_distinct_structured_future_research_agenda: no own-publication citation with qualified referent",
+        "research_agenda_discernibly_bounded_and_structured_product: no own-publication citation with qualified referent",
+        "research_agenda_independently_identifiable_scholarly_product: no own-publication citation with qualified referent",
+        "research_agenda_has_two_distinct_substantive_future_priorities: no own-publication citation with qualified referent",
+        "research_agenda_priorities_coherently_related_and_synthesis_grounded: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [
+        "research_agenda_independently_identifiable_scholarly_product: no own-publication citation with qualified referent",
+        "research_agenda_has_two_distinct_substantive_future_priorities: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "59",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 3",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "78",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "61",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "71",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "63",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "9",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "64",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "77",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "20",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "65",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "6",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "66",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [
+        "included_principal_evidence_units_are_prior_reviews_or_syntheses: no own-publication citation with qualified referent"
+      ],
+      "gates": [],
+      "mechanically_valid": false,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "1",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "79",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "5",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "45",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "2",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "43",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "37",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "49",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "51",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "75",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasPublicationFunction.TutorialFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "49",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasPublicationFunction.TutorialFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "52",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasPublicationFunction.TutorialFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "43",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasPublicationFunction.PositionFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "58",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasPublicationFunction.PositionFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasPublicationFunction.PositionFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "4",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "62",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "54",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "17",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasPublicationFunction.VisionFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "49",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasPublicationFunction.VisionFunction"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "56",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasPublicationFunction.VisionFunction"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "45",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "55",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "59",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "14",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "55",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "61",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        },
+        {
+          "gate_id": "Gate 2",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus"
+    },
+    {
+      "all_gates_met": true,
+      "document_id": "82",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": true,
+          "result": "met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "matched",
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "50",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "boundary",
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered"
+    },
+    {
+      "all_gates_met": false,
+      "document_id": "62",
+      "errors": [],
+      "gates": [
+        {
+          "gate_id": "Gate 1",
+          "gate_open": false,
+          "result": "not_met"
+        }
+      ],
+      "mechanically_valid": true,
+      "pilot_stratum": "contrast",
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered"
+    }
+  ],
+  "scientific_lock": {
+    "codebook": {
+      "path": "docs/development/semantics/proposals/rev3/revmeta-codebook-102-consolidated-candidate.md",
+      "revision": "ea49afd319532417fbc0ed70b4da10afa5a87a78",
+      "sha256": "4224214fc10ab430502612ad6110114d8ed1e65ca27dd9f7917777f4f7ea627e"
+    },
+    "contract": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/inputs/engine-contract.json",
+      "revision": "4fe68e84be522c231653dc513cd7547eda9c5a44",
+      "sha256": "3fc5c1c3867986db45972936a4c57bdb9f60603919788c30765feae9eced7f8d"
+    },
+    "registry": {
+      "path": "resources/vocabulary/inputs/registry.json",
+      "revision": "f47f05eea9d4a9e6987e23b051cb103dfb4fb707",
+      "sha256": "352f832524975847b000ef097bcb2da98406791a511b5d6eecbb1491ab6b2e4e"
+    },
+    "vocabulary_version": "0008_revmeta_2; SCALE-97 pinned Rev3 candidate Codebook"
+  },
+  "series_id": "A",
+  "unbound_returns": []
+}

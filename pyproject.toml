@@ -10,8 +10,17 @@ requires-python = ">=3.12"
 dependencies = ["rdflib==7.6.0"]
 
 [project.optional-dependencies]
-validation = ["pyshacl==0.40.2", "sssom==0.4.21", "openpyxl==3.1.5"]
+validation = ["pyshacl==0.40.2", "sssom==0.4.21", "openpyxl==3.1.5", "jsonschema==4.25.1"]
 analysis = ["matplotlib==3.10.6"]
+profiles = ["PyMuPDF==1.26.6", "jsonschema==4.25.1"]
+retrieval = ["PyMuPDF==1.26.6", "numpy==2.5.5"]
+retrieval-analysis = [
+    "numpy==2.5.5", "pandas==3.1.1", "scipy==1.18.1", "matplotlib==3.10.6",
+    "jinja2==3.1.6", "ipython==9.19.1", "nbformat==5.11.1", "nbclient==0.11.0",
+    "jupyter==1.1.1", "nbconvert==7.17.2", "ipykernel==7.4.0",
+]
+# Only `revmeta retrieval embed` loads a model; install torch from the CPU wheel index (see src/revmeta/retrieval/README.md).
+retrieval-dense = ["PyMuPDF==1.26.6", "numpy==2.5.5", "torch==2.15.0", "transformers==5.24.1", "sentence-transformers==6.3.0"]
 
 [project.scripts]
 revmeta = "revmeta.cli:main"
@@ -20,4 +29,8 @@ revmeta = "revmeta.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-"revmeta.build" = ["shapes/*.ttl"]
+"revmeta.vocabulary" = ["shapes/*.ttl"]
+
+[tool.pytest.ini_options]
+# Keep pytest's usual exclusions except `build`, which contains vocabulary tests.
+norecursedirs = [".*", "*.egg", "_darcs", "CVS", "dist", "node_modules", "venv", "{arch}"]

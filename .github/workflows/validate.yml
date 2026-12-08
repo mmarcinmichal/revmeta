@@ -21,13 +21,15 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install declared validation dependencies
-        run: python -m pip install -e ".[validation]"
-      - name: Run the portable source and RDF/SSSOM tests
-        run: PYTHONPATH=src python -m unittest discover -s tests/build -v
+        run: python -m pip install -e ".[validation,retrieval-analysis]" "pytest==9.0.2"
+      - name: Run portable vocabulary and retrieval-analysis tests
+        run: PYTHONPATH=src python -m pytest -q tests/vocabulary tests/retrieval/test_analysis.py
+      - name: Check the public command-line entry point
+        run: PYTHONPATH=src python -m revmeta --help
       - name: Independently rebuild and compare eight committed files byte-for-byte
         run: |
           set -euo pipefail
           python -m revmeta build --require-complete --output /tmp/revmeta-public-rebuild
           for file in index.html vocabulary.ttl vocabulary.jsonld mappings.sssom.tsv mappings.sssom.ttl alignments.ttl decision-states.ttl manifest.json; do
-            cmp "resources/outputs/vocabulary/$file" "/tmp/revmeta-public-rebuild/$file"
+            cmp "resources/vocabulary/outputs/$file" "/tmp/revmeta-public-rebuild/$file"
           done

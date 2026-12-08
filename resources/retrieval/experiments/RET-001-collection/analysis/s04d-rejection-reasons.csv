@@ -1,0 +1,3 @@
+series,records,rejected_records,rejected_with_only_rule_error,rule_error
+A,291,23,23,no own-publication citation with qualified referent
+B,291,45,45,no own-publication citation with qualified referent

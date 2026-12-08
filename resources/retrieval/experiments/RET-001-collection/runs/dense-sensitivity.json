@@ -1,0 +1,7635 @@
+{
+  "code_commit": "0416f5ed95c092106a359e467d9473290c688e8c",
+  "freeze": {
+    "path": "resources/retrieval/experiments/RET-001-collection/inputs/freeze.json",
+    "sha256": "9af911eeec2c4dc47f571c02d946820ef4dadeeffe50c8095a8c444d694eb5f7"
+  },
+  "freeze_commit": "ebea6fa63bcc0c662356818372b73ff2464d841a",
+  "inputs": {
+    "chunks": {
+      "path": "resources/retrieval/experiments/RET-001-collection/dense/sensitivity/chunks.json",
+      "sha256": "3028a4485f57f82aea6a50eb408e7865fbf80e2a54e2cfa07751348802194172"
+    },
+    "config": {
+      "path": "resources/retrieval/experiments/RET-001-collection/inputs/retrieval-config.json",
+      "sha256": "3035c02f9a02b6656e5194ed6b13996e779dc47cd804ca2d5801ab84ae164b83"
+    },
+    "dense_manifest": {
+      "path": "resources/retrieval/experiments/RET-001-collection/dense/manifest.json",
+      "sha256": "3dabaa83f2034e750a36dd41d33791e667120f4e16e19fceea2814e92c733363"
+    },
+    "query_provenance": {
+      "path": "resources/retrieval/experiments/RET-001-collection/runs/dense-sensitivity.queries.json",
+      "sha256": "807c83e032f4299f8e2c9d8519e4b9fa9553ac56aefdb015c4023451d39c1f87"
+    },
+    "query_vectors": {
+      "path": "resources/retrieval/experiments/RET-001-collection/runs/dense-sensitivity.queries.npy",
+      "sha256": "f55cb9157164c85c7a182523d955df6881b726dc6567fc81b0f5eec87f52c85d"
+    },
+    "text_cache": {
+      "path": "resources/retrieval/experiments/RET-001-collection/text/manifest.json",
+      "sha256": "f64b7990198c5f5e4a221e7e56754838b2ce7cc1e949c9c4b8cb8bd386ba90f3"
+    },
+    "variants": {
+      "path": "resources/retrieval/experiments/RET-001-collection/inputs/query-variants.json",
+      "sha256": "bf1b8f8980446208acbf5ededd99a8af9f49d3696e774e610c28a39e7d831bd4"
+    },
+    "vectors": {
+      "path": "resources/retrieval/experiments/RET-001-collection/dense/sensitivity/vectors.npy",
+      "sha256": "e49eca4a49c5d90ae0900e212c06b4e5ca7ac34b4440102559a4754e7b26474b"
+    }
+  },
+  "kind": "dense",
+  "model": "BAAI/bge-m3",
+  "model_role": "sensitivity",
+  "queries": [
+    {
+      "ranking": [
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5088828206062317
+        },
+        {
+          "chunk_id": "26#4",
+          "document_id": "26",
+          "score": 0.4907382130622864
+        },
+        {
+          "chunk_id": "39#48",
+          "document_id": "39",
+          "score": 0.48282164335250854
+        }
+      ],
+      "scope": [
+        "1",
+        "26",
+        "39"
+      ],
+      "term": "revmeta:hasPublicationFunction.SurveyFunction",
+      "variant_id": "hasPublicationFunction.SurveyFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5169198513031006
+        },
+        {
+          "chunk_id": "39#48",
+          "document_id": "39",
+          "score": 0.5146531462669373
+        },
+        {
+          "chunk_id": "26#5",
+          "document_id": "26",
+          "score": 0.5037989020347595
+        }
+      ],
+      "scope": [
+        "1",
+        "26",
+        "39"
+      ],
+      "term": "revmeta:hasPublicationFunction.SurveyFunction",
+      "variant_id": "hasPublicationFunction.SurveyFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5113008618354797
+        },
+        {
+          "chunk_id": "39#48",
+          "document_id": "39",
+          "score": 0.48856475949287415
+        },
+        {
+          "chunk_id": "26#4",
+          "document_id": "26",
+          "score": 0.4872129261493683
+        }
+      ],
+      "scope": [
+        "1",
+        "26",
+        "39"
+      ],
+      "term": "revmeta:hasPublicationFunction.SurveyFunction",
+      "variant_id": "hasPublicationFunction.SurveyFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#11",
+          "document_id": "60",
+          "score": 0.5813954472541809
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.4994508624076843
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.45627614855766296
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction",
+      "variant_id": "hasPublicationFunction.AgendaSettingFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#32",
+          "document_id": "60",
+          "score": 0.5594653487205505
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.5116033554077148
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5073230266571045
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction",
+      "variant_id": "hasPublicationFunction.AgendaSettingFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#30",
+          "document_id": "60",
+          "score": 0.5487251877784729
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5210601091384888
+        },
+        {
+          "chunk_id": "37#103",
+          "document_id": "37",
+          "score": 0.4916548430919647
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasPublicationFunction.AgendaSettingFunction",
+      "variant_id": "hasPublicationFunction.AgendaSettingFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "67#11",
+          "document_id": "67",
+          "score": 0.5753412246704102
+        },
+        {
+          "chunk_id": "5#45",
+          "document_id": "5",
+          "score": 0.5231366753578186
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.48870909214019775
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "67"
+      ],
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction",
+      "variant_id": "hasPublicationFunction.ProtocolFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "67#11",
+          "document_id": "67",
+          "score": 0.6073352694511414
+        },
+        {
+          "chunk_id": "5#3",
+          "document_id": "5",
+          "score": 0.5624395608901978
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.5167173743247986
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "67"
+      ],
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction",
+      "variant_id": "hasPublicationFunction.ProtocolFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "67#11",
+          "document_id": "67",
+          "score": 0.5563139319419861
+        },
+        {
+          "chunk_id": "5#3",
+          "document_id": "5",
+          "score": 0.5097045302391052
+        },
+        {
+          "chunk_id": "37#50",
+          "document_id": "37",
+          "score": 0.4844237267971039
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "67"
+      ],
+      "term": "revmeta:hasPublicationFunction.ProtocolFunction",
+      "variant_id": "hasPublicationFunction.ProtocolFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5425243973731995
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5375809073448181
+        },
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5219530463218689
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "14"
+      ],
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign",
+      "variant_id": "hasReviewDesign.ScopingReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5758416056632996
+        },
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5722147822380066
+        },
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5471860766410828
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "14"
+      ],
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign",
+      "variant_id": "hasReviewDesign.ScopingReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5615063905715942
+        },
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5511777400970459
+        },
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5305876135826111
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "14"
+      ],
+      "term": "revmeta:hasReviewDesign.ScopingReviewDesign",
+      "variant_id": "hasReviewDesign.ScopingReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.5437681078910828
+        },
+        {
+          "chunk_id": "19#5",
+          "document_id": "19",
+          "score": 0.5245034098625183
+        },
+        {
+          "chunk_id": "72#7",
+          "document_id": "72",
+          "score": 0.5093078017234802
+        }
+      ],
+      "scope": [
+        "19",
+        "41",
+        "72"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis",
+      "variant_id": "usesSynthesisMethod.MetaAnalysis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.5395380854606628
+        },
+        {
+          "chunk_id": "72#7",
+          "document_id": "72",
+          "score": 0.5254303216934204
+        },
+        {
+          "chunk_id": "19#5",
+          "document_id": "19",
+          "score": 0.5140751600265503
+        }
+      ],
+      "scope": [
+        "19",
+        "41",
+        "72"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis",
+      "variant_id": "usesSynthesisMethod.MetaAnalysis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#51",
+          "document_id": "41",
+          "score": 0.5123487710952759
+        },
+        {
+          "chunk_id": "19#5",
+          "document_id": "19",
+          "score": 0.49484536051750183
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.47104907035827637
+        }
+      ],
+      "scope": [
+        "19",
+        "41",
+        "72"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaAnalysis",
+      "variant_id": "usesSynthesisMethod.MetaAnalysis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "67#6",
+          "document_id": "67",
+          "score": 0.6363766193389893
+        },
+        {
+          "chunk_id": "8#41",
+          "document_id": "8",
+          "score": 0.6224750876426697
+        },
+        {
+          "chunk_id": "19#5",
+          "document_id": "19",
+          "score": 0.5685915350914001
+        }
+      ],
+      "scope": [
+        "8",
+        "19",
+        "67"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign",
+      "variant_id": "hasReviewDesign.SystematicReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "8#7",
+          "document_id": "8",
+          "score": 0.6332921385765076
+        },
+        {
+          "chunk_id": "67#13",
+          "document_id": "67",
+          "score": 0.6146337389945984
+        },
+        {
+          "chunk_id": "19#4",
+          "document_id": "19",
+          "score": 0.6106924414634705
+        }
+      ],
+      "scope": [
+        "8",
+        "19",
+        "67"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign",
+      "variant_id": "hasReviewDesign.SystematicReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "8#7",
+          "document_id": "8",
+          "score": 0.6100981831550598
+        },
+        {
+          "chunk_id": "67#13",
+          "document_id": "67",
+          "score": 0.5822038650512695
+        },
+        {
+          "chunk_id": "19#5",
+          "document_id": "19",
+          "score": 0.5482887029647827
+        }
+      ],
+      "scope": [
+        "8",
+        "19",
+        "67"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicReviewDesign",
+      "variant_id": "hasReviewDesign.SystematicReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#18",
+          "document_id": "57",
+          "score": 0.5901771783828735
+        },
+        {
+          "chunk_id": "22#17",
+          "document_id": "22",
+          "score": 0.5816493630409241
+        },
+        {
+          "chunk_id": "36#5",
+          "document_id": "36",
+          "score": 0.5515382289886475
+        }
+      ],
+      "scope": [
+        "22",
+        "36",
+        "57"
+      ],
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis",
+      "variant_id": "usesSynthesisMethod.DescriptiveMappingSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#18",
+          "document_id": "57",
+          "score": 0.593113899230957
+        },
+        {
+          "chunk_id": "22#14",
+          "document_id": "22",
+          "score": 0.5923734307289124
+        },
+        {
+          "chunk_id": "36#5",
+          "document_id": "36",
+          "score": 0.5843154191970825
+        }
+      ],
+      "scope": [
+        "22",
+        "36",
+        "57"
+      ],
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis",
+      "variant_id": "usesSynthesisMethod.DescriptiveMappingSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#14",
+          "document_id": "22",
+          "score": 0.6160582304000854
+        },
+        {
+          "chunk_id": "57#15",
+          "document_id": "57",
+          "score": 0.5772762894630432
+        },
+        {
+          "chunk_id": "36#5",
+          "document_id": "36",
+          "score": 0.5702579021453857
+        }
+      ],
+      "scope": [
+        "22",
+        "36",
+        "57"
+      ],
+      "term": "revmeta:usesSynthesisMethod.DescriptiveMappingSynthesis",
+      "variant_id": "usesSynthesisMethod.DescriptiveMappingSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "6#5",
+          "document_id": "6",
+          "score": 0.5833702087402344
+        },
+        {
+          "chunk_id": "37#72",
+          "document_id": "37",
+          "score": 0.564460277557373
+        },
+        {
+          "chunk_id": "56#32",
+          "document_id": "56",
+          "score": 0.5450819134712219
+        }
+      ],
+      "scope": [
+        "6",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.EvidenceMap",
+      "variant_id": "producesOutputArtifact.EvidenceMap.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "37#72",
+          "document_id": "37",
+          "score": 0.5676811933517456
+        },
+        {
+          "chunk_id": "6#5",
+          "document_id": "6",
+          "score": 0.5607615113258362
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5541926026344299
+        }
+      ],
+      "scope": [
+        "6",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.EvidenceMap",
+      "variant_id": "producesOutputArtifact.EvidenceMap.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "6#5",
+          "document_id": "6",
+          "score": 0.5853984355926514
+        },
+        {
+          "chunk_id": "37#69",
+          "document_id": "37",
+          "score": 0.5730273127555847
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5501335859298706
+        }
+      ],
+      "scope": [
+        "6",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.EvidenceMap",
+      "variant_id": "producesOutputArtifact.EvidenceMap.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.5461648106575012
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5236969590187073
+        },
+        {
+          "chunk_id": "43#39",
+          "document_id": "43",
+          "score": 0.48432403802871704
+        }
+      ],
+      "scope": [
+        "39",
+        "43",
+        "49"
+      ],
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution",
+      "variant_id": "claimsContributionType.ResearchAgendaContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.5482384562492371
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5304785966873169
+        },
+        {
+          "chunk_id": "43#42",
+          "document_id": "43",
+          "score": 0.5064343810081482
+        }
+      ],
+      "scope": [
+        "39",
+        "43",
+        "49"
+      ],
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution",
+      "variant_id": "claimsContributionType.ResearchAgendaContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.5587278604507446
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5509692430496216
+        },
+        {
+          "chunk_id": "43#41",
+          "document_id": "43",
+          "score": 0.5216314792633057
+        }
+      ],
+      "scope": [
+        "39",
+        "43",
+        "49"
+      ],
+      "term": "revmeta:claimsContributionType.ResearchAgendaContribution",
+      "variant_id": "claimsContributionType.ResearchAgendaContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "81#28",
+          "document_id": "81",
+          "score": 0.6500515937805176
+        },
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.5809584259986877
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.5037282109260559
+        }
+      ],
+      "scope": [
+        "22",
+        "72",
+        "81"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource",
+      "variant_id": "hasEvidenceSourceRole.MethodologicalGuidanceSource.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "81#28",
+          "document_id": "81",
+          "score": 0.6212290525436401
+        },
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.6102233529090881
+        },
+        {
+          "chunk_id": "72#43",
+          "document_id": "72",
+          "score": 0.5103985071182251
+        }
+      ],
+      "scope": [
+        "22",
+        "72",
+        "81"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource",
+      "variant_id": "hasEvidenceSourceRole.MethodologicalGuidanceSource.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "81#19",
+          "document_id": "81",
+          "score": 0.6275642514228821
+        },
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.6064828634262085
+        },
+        {
+          "chunk_id": "72#43",
+          "document_id": "72",
+          "score": 0.5427252650260925
+        }
+      ],
+      "scope": [
+        "22",
+        "72",
+        "81"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.MethodologicalGuidanceSource",
+      "variant_id": "hasEvidenceSourceRole.MethodologicalGuidanceSource.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "68#5",
+          "document_id": "68",
+          "score": 0.6344614028930664
+        },
+        {
+          "chunk_id": "5#46",
+          "document_id": "5",
+          "score": 0.515185534954071
+        },
+        {
+          "chunk_id": "45#7",
+          "document_id": "45",
+          "score": 0.48516952991485596
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "68"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign",
+      "variant_id": "hasReviewDesign.SystematicMappingDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "68#12",
+          "document_id": "68",
+          "score": 0.5940456986427307
+        },
+        {
+          "chunk_id": "5#46",
+          "document_id": "5",
+          "score": 0.5627448558807373
+        },
+        {
+          "chunk_id": "45#5",
+          "document_id": "45",
+          "score": 0.5213986039161682
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "68"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign",
+      "variant_id": "hasReviewDesign.SystematicMappingDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "68#12",
+          "document_id": "68",
+          "score": 0.6201962232589722
+        },
+        {
+          "chunk_id": "5#45",
+          "document_id": "5",
+          "score": 0.5614713430404663
+        },
+        {
+          "chunk_id": "45#5",
+          "document_id": "45",
+          "score": 0.519341230392456
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "68"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematicMappingDesign",
+      "variant_id": "hasReviewDesign.SystematicMappingDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.599908709526062
+        },
+        {
+          "chunk_id": "55#10",
+          "document_id": "55",
+          "score": 0.5588615536689758
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.5166499614715576
+        }
+      ],
+      "scope": [
+        "50",
+        "55",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Study",
+      "variant_id": "hasAnalyticalObjectType.Study.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.6357149481773376
+        },
+        {
+          "chunk_id": "55#10",
+          "document_id": "55",
+          "score": 0.5589302182197571
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.5122411847114563
+        }
+      ],
+      "scope": [
+        "50",
+        "55",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Study",
+      "variant_id": "hasAnalyticalObjectType.Study.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#6",
+          "document_id": "50",
+          "score": 0.5821586847305298
+        },
+        {
+          "chunk_id": "55#10",
+          "document_id": "55",
+          "score": 0.5604945421218872
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.5393567085266113
+        }
+      ],
+      "scope": [
+        "50",
+        "55",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Study",
+      "variant_id": "hasAnalyticalObjectType.Study.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#22",
+          "document_id": "50",
+          "score": 0.6201929450035095
+        },
+        {
+          "chunk_id": "8#45",
+          "document_id": "8",
+          "score": 0.605890154838562
+        },
+        {
+          "chunk_id": "22#18",
+          "document_id": "22",
+          "score": 0.5852767825126648
+        }
+      ],
+      "scope": [
+        "8",
+        "22",
+        "50"
+      ],
+      "term": "revmeta:hasSourceDocumentType.JournalArticle",
+      "variant_id": "hasSourceDocumentType.JournalArticle.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#22",
+          "document_id": "50",
+          "score": 0.6049712300300598
+        },
+        {
+          "chunk_id": "8#8",
+          "document_id": "8",
+          "score": 0.5949774980545044
+        },
+        {
+          "chunk_id": "22#18",
+          "document_id": "22",
+          "score": 0.5676872134208679
+        }
+      ],
+      "scope": [
+        "8",
+        "22",
+        "50"
+      ],
+      "term": "revmeta:hasSourceDocumentType.JournalArticle",
+      "variant_id": "hasSourceDocumentType.JournalArticle.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#22",
+          "document_id": "50",
+          "score": 0.5843249559402466
+        },
+        {
+          "chunk_id": "8#56",
+          "document_id": "8",
+          "score": 0.5521937608718872
+        },
+        {
+          "chunk_id": "22#20",
+          "document_id": "22",
+          "score": 0.5480189919471741
+        }
+      ],
+      "scope": [
+        "8",
+        "22",
+        "50"
+      ],
+      "term": "revmeta:hasSourceDocumentType.JournalArticle",
+      "variant_id": "hasSourceDocumentType.JournalArticle.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.6396182775497437
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5469294190406799
+        },
+        {
+          "chunk_id": "72#39",
+          "document_id": "72",
+          "score": 0.5209881663322449
+        }
+      ],
+      "scope": [
+        "14",
+        "50",
+        "72"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.PrimaryStudyReport.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#6",
+          "document_id": "50",
+          "score": 0.5996255278587341
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5630853772163391
+        },
+        {
+          "chunk_id": "72#43",
+          "document_id": "72",
+          "score": 0.534945547580719
+        }
+      ],
+      "scope": [
+        "14",
+        "50",
+        "72"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.PrimaryStudyReport.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#21",
+          "document_id": "50",
+          "score": 0.5701988935470581
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.549619197845459
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.546666145324707
+        }
+      ],
+      "scope": [
+        "14",
+        "50",
+        "72"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PrimaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.PrimaryStudyReport.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#4",
+          "document_id": "42",
+          "score": 0.5440238118171692
+        },
+        {
+          "chunk_id": "52#27",
+          "document_id": "52",
+          "score": 0.5078913569450378
+        },
+        {
+          "chunk_id": "5#46",
+          "document_id": "5",
+          "score": 0.47262129187583923
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:claimsContributionType.FrameworkContribution",
+      "variant_id": "claimsContributionType.FrameworkContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#36",
+          "document_id": "42",
+          "score": 0.5449079275131226
+        },
+        {
+          "chunk_id": "52#7",
+          "document_id": "52",
+          "score": 0.5002833604812622
+        },
+        {
+          "chunk_id": "5#46",
+          "document_id": "5",
+          "score": 0.48946380615234375
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:claimsContributionType.FrameworkContribution",
+      "variant_id": "claimsContributionType.FrameworkContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#18",
+          "document_id": "42",
+          "score": 0.553006112575531
+        },
+        {
+          "chunk_id": "52#7",
+          "document_id": "52",
+          "score": 0.5336394906044006
+        },
+        {
+          "chunk_id": "5#45",
+          "document_id": "5",
+          "score": 0.5175799131393433
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:claimsContributionType.FrameworkContribution",
+      "variant_id": "claimsContributionType.FrameworkContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#37",
+          "document_id": "42",
+          "score": 0.6000441908836365
+        },
+        {
+          "chunk_id": "6#15",
+          "document_id": "6",
+          "score": 0.5362794995307922
+        },
+        {
+          "chunk_id": "52#27",
+          "document_id": "52",
+          "score": 0.5168267488479614
+        }
+      ],
+      "scope": [
+        "6",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact",
+      "variant_id": "producesOutputArtifact.FrameworkArtifact.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#37",
+          "document_id": "42",
+          "score": 0.5598867535591125
+        },
+        {
+          "chunk_id": "6#10",
+          "document_id": "6",
+          "score": 0.523583173751831
+        },
+        {
+          "chunk_id": "52#7",
+          "document_id": "52",
+          "score": 0.5174757838249207
+        }
+      ],
+      "scope": [
+        "6",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact",
+      "variant_id": "producesOutputArtifact.FrameworkArtifact.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#37",
+          "document_id": "42",
+          "score": 0.6003121733665466
+        },
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5533594489097595
+        },
+        {
+          "chunk_id": "52#7",
+          "document_id": "52",
+          "score": 0.5348802804946899
+        }
+      ],
+      "scope": [
+        "6",
+        "42",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.FrameworkArtifact",
+      "variant_id": "producesOutputArtifact.FrameworkArtifact.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "54#22",
+          "document_id": "54",
+          "score": 0.5842819213867188
+        },
+        {
+          "chunk_id": "69#3",
+          "document_id": "69",
+          "score": 0.5523209571838379
+        },
+        {
+          "chunk_id": "19#7",
+          "document_id": "19",
+          "score": 0.507024884223938
+        }
+      ],
+      "scope": [
+        "19",
+        "54",
+        "69"
+      ],
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode",
+      "variant_id": "hasUpdateMode.LivingUpdateMode.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "69#3",
+          "document_id": "69",
+          "score": 0.5799845457077026
+        },
+        {
+          "chunk_id": "19#35",
+          "document_id": "19",
+          "score": 0.5295280814170837
+        },
+        {
+          "chunk_id": "54#0",
+          "document_id": "54",
+          "score": 0.5284261703491211
+        }
+      ],
+      "scope": [
+        "19",
+        "54",
+        "69"
+      ],
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode",
+      "variant_id": "hasUpdateMode.LivingUpdateMode.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "54#0",
+          "document_id": "54",
+          "score": 0.558127760887146
+        },
+        {
+          "chunk_id": "69#3",
+          "document_id": "69",
+          "score": 0.5296195149421692
+        },
+        {
+          "chunk_id": "19#4",
+          "document_id": "19",
+          "score": 0.5271843671798706
+        }
+      ],
+      "scope": [
+        "19",
+        "54",
+        "69"
+      ],
+      "term": "revmeta:hasUpdateMode.LivingUpdateMode",
+      "variant_id": "hasUpdateMode.LivingUpdateMode.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#14",
+          "document_id": "60",
+          "score": 0.5643514394760132
+        },
+        {
+          "chunk_id": "56#10",
+          "document_id": "56",
+          "score": 0.5224929451942444
+        },
+        {
+          "chunk_id": "37#72",
+          "document_id": "37",
+          "score": 0.4973224699497223
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Dataset",
+      "variant_id": "hasAnalyticalObjectType.Dataset.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#10",
+          "document_id": "60",
+          "score": 0.5698222517967224
+        },
+        {
+          "chunk_id": "56#7",
+          "document_id": "56",
+          "score": 0.5459343194961548
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.5437273383140564
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Dataset",
+      "variant_id": "hasAnalyticalObjectType.Dataset.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#10",
+          "document_id": "60",
+          "score": 0.5927993655204773
+        },
+        {
+          "chunk_id": "56#7",
+          "document_id": "56",
+          "score": 0.5859084129333496
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.5856403708457947
+        }
+      ],
+      "scope": [
+        "37",
+        "56",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Dataset",
+      "variant_id": "hasAnalyticalObjectType.Dataset.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#44",
+          "document_id": "57",
+          "score": 0.5502439737319946
+        },
+        {
+          "chunk_id": "58#1",
+          "document_id": "58",
+          "score": 0.5232574939727783
+        },
+        {
+          "chunk_id": "49#7",
+          "document_id": "49",
+          "score": 0.49448975920677185
+        }
+      ],
+      "scope": [
+        "49",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper",
+      "variant_id": "hasSourceDocumentType.ConferencePaper.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#88",
+          "document_id": "57",
+          "score": 0.5179857015609741
+        },
+        {
+          "chunk_id": "58#8",
+          "document_id": "58",
+          "score": 0.5065475106239319
+        },
+        {
+          "chunk_id": "49#4",
+          "document_id": "49",
+          "score": 0.5056815147399902
+        }
+      ],
+      "scope": [
+        "49",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper",
+      "variant_id": "hasSourceDocumentType.ConferencePaper.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "58#9",
+          "document_id": "58",
+          "score": 0.5719896554946899
+        },
+        {
+          "chunk_id": "49#4",
+          "document_id": "49",
+          "score": 0.5422971248626709
+        },
+        {
+          "chunk_id": "57#86",
+          "document_id": "57",
+          "score": 0.5336804389953613
+        }
+      ],
+      "scope": [
+        "49",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ConferencePaper",
+      "variant_id": "hasSourceDocumentType.ConferencePaper.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.5600789785385132
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5497793555259705
+        },
+        {
+          "chunk_id": "59#11",
+          "document_id": "59",
+          "score": 0.5399372577667236
+        }
+      ],
+      "scope": [
+        "14",
+        "41",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.SecondaryStudyReport.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "59#30",
+          "document_id": "59",
+          "score": 0.5814817547798157
+        },
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.560457170009613
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5580350160598755
+        }
+      ],
+      "scope": [
+        "14",
+        "41",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.SecondaryStudyReport.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.5581362247467041
+        },
+        {
+          "chunk_id": "59#11",
+          "document_id": "59",
+          "score": 0.5447870492935181
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.520928680896759
+        }
+      ],
+      "scope": [
+        "14",
+        "41",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.SecondaryStudyReport",
+      "variant_id": "hasEvidenceSourceRole.SecondaryStudyReport.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5139862298965454
+        },
+        {
+          "chunk_id": "6#3",
+          "document_id": "6",
+          "score": 0.48829329013824463
+        },
+        {
+          "chunk_id": "61#39",
+          "document_id": "61",
+          "score": 0.47751671075820923
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "61"
+      ],
+      "term": "revmeta:claimsContributionType.TaxonomyContribution",
+      "variant_id": "claimsContributionType.TaxonomyContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "61#39",
+          "document_id": "61",
+          "score": 0.5175669193267822
+        },
+        {
+          "chunk_id": "6#17",
+          "document_id": "6",
+          "score": 0.5121591687202454
+        },
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5115375518798828
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "61"
+      ],
+      "term": "revmeta:claimsContributionType.TaxonomyContribution",
+      "variant_id": "claimsContributionType.TaxonomyContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5715112090110779
+        },
+        {
+          "chunk_id": "6#5",
+          "document_id": "6",
+          "score": 0.5310134887695312
+        },
+        {
+          "chunk_id": "61#39",
+          "document_id": "61",
+          "score": 0.5132031440734863
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "61"
+      ],
+      "term": "revmeta:claimsContributionType.TaxonomyContribution",
+      "variant_id": "claimsContributionType.TaxonomyContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5957903265953064
+        },
+        {
+          "chunk_id": "62#14",
+          "document_id": "62",
+          "score": 0.5283474326133728
+        },
+        {
+          "chunk_id": "6#3",
+          "document_id": "6",
+          "score": 0.5190582871437073
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "62"
+      ],
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact",
+      "variant_id": "producesOutputArtifact.TaxonomyArtifact.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.6105663776397705
+        },
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5437518954277039
+        },
+        {
+          "chunk_id": "62#23",
+          "document_id": "62",
+          "score": 0.5367886424064636
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "62"
+      ],
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact",
+      "variant_id": "producesOutputArtifact.TaxonomyArtifact.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5564051866531372
+        },
+        {
+          "chunk_id": "6#9",
+          "document_id": "6",
+          "score": 0.520850419998169
+        },
+        {
+          "chunk_id": "62#23",
+          "document_id": "62",
+          "score": 0.4940858781337738
+        }
+      ],
+      "scope": [
+        "6",
+        "10",
+        "62"
+      ],
+      "term": "revmeta:producesOutputArtifact.TaxonomyArtifact",
+      "variant_id": "producesOutputArtifact.TaxonomyArtifact.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "49#4",
+          "document_id": "49",
+          "score": 0.5542644262313843
+        },
+        {
+          "chunk_id": "63#7",
+          "document_id": "63",
+          "score": 0.5448076128959656
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.4694940447807312
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "63"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicAndGreyLiteratureCorpus.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "63#28",
+          "document_id": "63",
+          "score": 0.5426812171936035
+        },
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.5340030193328857
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.4545641541481018
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "63"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicAndGreyLiteratureCorpus.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "49#4",
+          "document_id": "49",
+          "score": 0.5797510743141174
+        },
+        {
+          "chunk_id": "63#7",
+          "document_id": "63",
+          "score": 0.5479718446731567
+        },
+        {
+          "chunk_id": "20#6",
+          "document_id": "20",
+          "score": 0.4871334731578827
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "63"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicAndGreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicAndGreyLiteratureCorpus.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5661731958389282
+        },
+        {
+          "chunk_id": "64#59",
+          "document_id": "64",
+          "score": 0.5426429510116577
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.4100189507007599
+        }
+      ],
+      "scope": [
+        "1",
+        "20",
+        "64"
+      ],
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode",
+      "variant_id": "hasExecutionMode.RapidExecutionMode.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "64#59",
+          "document_id": "64",
+          "score": 0.5498237609863281
+        },
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5467138886451721
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.445038765668869
+        }
+      ],
+      "scope": [
+        "1",
+        "20",
+        "64"
+      ],
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode",
+      "variant_id": "hasExecutionMode.RapidExecutionMode.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5573729276657104
+        },
+        {
+          "chunk_id": "64#13",
+          "document_id": "64",
+          "score": 0.5285152792930603
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.4540765583515167
+        }
+      ],
+      "scope": [
+        "1",
+        "20",
+        "64"
+      ],
+      "term": "revmeta:hasExecutionMode.RapidExecutionMode",
+      "variant_id": "hasExecutionMode.RapidExecutionMode.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "56#4",
+          "document_id": "56",
+          "score": 0.5083630084991455
+        },
+        {
+          "chunk_id": "72#4",
+          "document_id": "72",
+          "score": 0.5054203867912292
+        },
+        {
+          "chunk_id": "19#28",
+          "document_id": "19",
+          "score": 0.49810653924942017
+        }
+      ],
+      "scope": [
+        "19",
+        "56",
+        "72"
+      ],
+      "term": "revmeta:hasRegistrationStatus.Registered",
+      "variant_id": "hasRegistrationStatus.Registered.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "56#4",
+          "document_id": "56",
+          "score": 0.5308921337127686
+        },
+        {
+          "chunk_id": "19#28",
+          "document_id": "19",
+          "score": 0.5191819071769714
+        },
+        {
+          "chunk_id": "72#4",
+          "document_id": "72",
+          "score": 0.5094233155250549
+        }
+      ],
+      "scope": [
+        "19",
+        "56",
+        "72"
+      ],
+      "term": "revmeta:hasRegistrationStatus.Registered",
+      "variant_id": "hasRegistrationStatus.Registered.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "19#15",
+          "document_id": "19",
+          "score": 0.5067533850669861
+        },
+        {
+          "chunk_id": "56#38",
+          "document_id": "56",
+          "score": 0.4979645907878876
+        },
+        {
+          "chunk_id": "72#4",
+          "document_id": "72",
+          "score": 0.4936904013156891
+        }
+      ],
+      "scope": [
+        "19",
+        "56",
+        "72"
+      ],
+      "term": "revmeta:hasRegistrationStatus.Registered",
+      "variant_id": "hasRegistrationStatus.Registered.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "66#10",
+          "document_id": "66",
+          "score": 0.5772077441215515
+        },
+        {
+          "chunk_id": "60#36",
+          "document_id": "60",
+          "score": 0.5749219059944153
+        },
+        {
+          "chunk_id": "37#69",
+          "document_id": "37",
+          "score": 0.48655569553375244
+        }
+      ],
+      "scope": [
+        "37",
+        "60",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm",
+      "variant_id": "hasAnalyticalObjectType.Algorithm.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "66#10",
+          "document_id": "66",
+          "score": 0.5834306478500366
+        },
+        {
+          "chunk_id": "60#30",
+          "document_id": "60",
+          "score": 0.5719913840293884
+        },
+        {
+          "chunk_id": "37#69",
+          "document_id": "37",
+          "score": 0.513744592666626
+        }
+      ],
+      "scope": [
+        "37",
+        "60",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm",
+      "variant_id": "hasAnalyticalObjectType.Algorithm.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "66#12",
+          "document_id": "66",
+          "score": 0.5872379541397095
+        },
+        {
+          "chunk_id": "60#30",
+          "document_id": "60",
+          "score": 0.5834546685218811
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.5129702687263489
+        }
+      ],
+      "scope": [
+        "37",
+        "60",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Algorithm",
+      "variant_id": "hasAnalyticalObjectType.Algorithm.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.662519633769989
+        },
+        {
+          "chunk_id": "14#50",
+          "document_id": "14",
+          "score": 0.5771602988243103
+        },
+        {
+          "chunk_id": "19#5",
+          "document_id": "19",
+          "score": 0.5760936141014099
+        }
+      ],
+      "scope": [
+        "4",
+        "14",
+        "19"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod",
+      "variant_id": "hasAnalyticalObjectType.ResearchMethod.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.6356068253517151
+        },
+        {
+          "chunk_id": "19#5",
+          "document_id": "19",
+          "score": 0.5952204465866089
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5816786289215088
+        }
+      ],
+      "scope": [
+        "4",
+        "14",
+        "19"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod",
+      "variant_id": "hasAnalyticalObjectType.ResearchMethod.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#47",
+          "document_id": "4",
+          "score": 0.6178242564201355
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5612378120422363
+        },
+        {
+          "chunk_id": "19#5",
+          "document_id": "19",
+          "score": 0.5540164709091187
+        }
+      ],
+      "scope": [
+        "4",
+        "14",
+        "19"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchMethod",
+      "variant_id": "hasAnalyticalObjectType.ResearchMethod.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5781494379043579
+        },
+        {
+          "chunk_id": "60#16",
+          "document_id": "60",
+          "score": 0.5689305067062378
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.519628643989563
+        }
+      ],
+      "scope": [
+        "39",
+        "50",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel",
+      "variant_id": "hasAnalyticalObjectType.ComputationalModel.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5949338674545288
+        },
+        {
+          "chunk_id": "60#16",
+          "document_id": "60",
+          "score": 0.5600668787956238
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5207854509353638
+        }
+      ],
+      "scope": [
+        "39",
+        "50",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel",
+      "variant_id": "hasAnalyticalObjectType.ComputationalModel.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#36",
+          "document_id": "60",
+          "score": 0.5629010200500488
+        },
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5609628558158875
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5065423846244812
+        }
+      ],
+      "scope": [
+        "39",
+        "50",
+        "60"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ComputationalModel",
+      "variant_id": "hasAnalyticalObjectType.ComputationalModel.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5736750960350037
+        },
+        {
+          "chunk_id": "37#69",
+          "document_id": "37",
+          "score": 0.5398843288421631
+        },
+        {
+          "chunk_id": "36#29",
+          "document_id": "36",
+          "score": 0.5332351922988892
+        }
+      ],
+      "scope": [
+        "36",
+        "37",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate",
+      "variant_id": "hasAnalyticalObjectType.EffectEstimate.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "37#70",
+          "document_id": "37",
+          "score": 0.5886419415473938
+        },
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5507507920265198
+        },
+        {
+          "chunk_id": "36#29",
+          "document_id": "36",
+          "score": 0.5081439018249512
+        }
+      ],
+      "scope": [
+        "36",
+        "37",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate",
+      "variant_id": "hasAnalyticalObjectType.EffectEstimate.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "37#70",
+          "document_id": "37",
+          "score": 0.5676267743110657
+        },
+        {
+          "chunk_id": "50#22",
+          "document_id": "50",
+          "score": 0.5342772006988525
+        },
+        {
+          "chunk_id": "36#29",
+          "document_id": "36",
+          "score": 0.5117302536964417
+        }
+      ],
+      "scope": [
+        "36",
+        "37",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.EffectEstimate",
+      "variant_id": "hasAnalyticalObjectType.EffectEstimate.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#13",
+          "document_id": "50",
+          "score": 0.5741450190544128
+        },
+        {
+          "chunk_id": "47#9",
+          "document_id": "47",
+          "score": 0.5728670954704285
+        },
+        {
+          "chunk_id": "43#9",
+          "document_id": "43",
+          "score": 0.5206453800201416
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Indicator",
+      "variant_id": "hasAnalyticalObjectType.Indicator.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5726907253265381
+        },
+        {
+          "chunk_id": "47#9",
+          "document_id": "47",
+          "score": 0.5556522011756897
+        },
+        {
+          "chunk_id": "43#9",
+          "document_id": "43",
+          "score": 0.5165578722953796
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Indicator",
+      "variant_id": "hasAnalyticalObjectType.Indicator.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "47#9",
+          "document_id": "47",
+          "score": 0.5720201730728149
+        },
+        {
+          "chunk_id": "50#12",
+          "document_id": "50",
+          "score": 0.5579725503921509
+        },
+        {
+          "chunk_id": "43#20",
+          "document_id": "43",
+          "score": 0.521361768245697
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Indicator",
+      "variant_id": "hasAnalyticalObjectType.Indicator.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "64#9",
+          "document_id": "64",
+          "score": 0.5325823426246643
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5025008320808411
+        },
+        {
+          "chunk_id": "56#4",
+          "document_id": "56",
+          "score": 0.5012268424034119
+        }
+      ],
+      "scope": [
+        "39",
+        "56",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Framework",
+      "variant_id": "hasAnalyticalObjectType.Framework.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "64#12",
+          "document_id": "64",
+          "score": 0.5470337271690369
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5102864503860474
+        },
+        {
+          "chunk_id": "56#7",
+          "document_id": "56",
+          "score": 0.507452666759491
+        }
+      ],
+      "scope": [
+        "39",
+        "56",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Framework",
+      "variant_id": "hasAnalyticalObjectType.Framework.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "64#12",
+          "document_id": "64",
+          "score": 0.6012333035469055
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5159265398979187
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.49110084772109985
+        }
+      ],
+      "scope": [
+        "39",
+        "56",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Framework",
+      "variant_id": "hasAnalyticalObjectType.Framework.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "53#16",
+          "document_id": "53",
+          "score": 0.5120490193367004
+        },
+        {
+          "chunk_id": "64#12",
+          "document_id": "64",
+          "score": 0.5118985176086426
+        },
+        {
+          "chunk_id": "37#5",
+          "document_id": "37",
+          "score": 0.47841593623161316
+        }
+      ],
+      "scope": [
+        "37",
+        "53",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool",
+      "variant_id": "hasAnalyticalObjectType.SoftwareTool.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "64#12",
+          "document_id": "64",
+          "score": 0.564906895160675
+        },
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.5438750982284546
+        },
+        {
+          "chunk_id": "37#5",
+          "document_id": "37",
+          "score": 0.5307679772377014
+        }
+      ],
+      "scope": [
+        "37",
+        "53",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool",
+      "variant_id": "hasAnalyticalObjectType.SoftwareTool.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "64#12",
+          "document_id": "64",
+          "score": 0.5796497464179993
+        },
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.5700834393501282
+        },
+        {
+          "chunk_id": "37#103",
+          "document_id": "37",
+          "score": 0.5389083623886108
+        }
+      ],
+      "scope": [
+        "37",
+        "53",
+        "64"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.SoftwareTool",
+      "variant_id": "hasAnalyticalObjectType.SoftwareTool.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "54#77",
+          "document_id": "54",
+          "score": 0.6237589716911316
+        },
+        {
+          "chunk_id": "80#12",
+          "document_id": "80",
+          "score": 0.5549829006195068
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.487125962972641
+        }
+      ],
+      "scope": [
+        "39",
+        "54",
+        "80"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Standard",
+      "variant_id": "hasAnalyticalObjectType.Standard.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "54#19",
+          "document_id": "54",
+          "score": 0.6145503520965576
+        },
+        {
+          "chunk_id": "80#28",
+          "document_id": "80",
+          "score": 0.5529576539993286
+        },
+        {
+          "chunk_id": "39#48",
+          "document_id": "39",
+          "score": 0.4865812659263611
+        }
+      ],
+      "scope": [
+        "39",
+        "54",
+        "80"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Standard",
+      "variant_id": "hasAnalyticalObjectType.Standard.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "80#36",
+          "document_id": "80",
+          "score": 0.5566949248313904
+        },
+        {
+          "chunk_id": "54#77",
+          "document_id": "54",
+          "score": 0.5543888807296753
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.4823927581310272
+        }
+      ],
+      "scope": [
+        "39",
+        "54",
+        "80"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Standard",
+      "variant_id": "hasAnalyticalObjectType.Standard.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.5829900503158569
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5582382678985596
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.5417802929878235
+        }
+      ],
+      "scope": [
+        "37",
+        "41",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview",
+      "variant_id": "hasAnalyticalObjectType.ExistingReview.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#53",
+          "document_id": "41",
+          "score": 0.5819993019104004
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5530085563659668
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.5427342653274536
+        }
+      ],
+      "scope": [
+        "37",
+        "41",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview",
+      "variant_id": "hasAnalyticalObjectType.ExistingReview.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#54",
+          "document_id": "41",
+          "score": 0.5749796628952026
+        },
+        {
+          "chunk_id": "37#103",
+          "document_id": "37",
+          "score": 0.5691613554954529
+        },
+        {
+          "chunk_id": "56#38",
+          "document_id": "56",
+          "score": 0.5645573735237122
+        }
+      ],
+      "scope": [
+        "37",
+        "41",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingReview",
+      "variant_id": "hasAnalyticalObjectType.ExistingReview.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.5963020324707031
+        },
+        {
+          "chunk_id": "43#9",
+          "document_id": "43",
+          "score": 0.5303518176078796
+        },
+        {
+          "chunk_id": "58#10",
+          "document_id": "58",
+          "score": 0.5299679636955261
+        }
+      ],
+      "scope": [
+        "41",
+        "43",
+        "58"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey",
+      "variant_id": "hasAnalyticalObjectType.ExistingSurvey.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.5770014524459839
+        },
+        {
+          "chunk_id": "58#42",
+          "document_id": "58",
+          "score": 0.5336078405380249
+        },
+        {
+          "chunk_id": "43#42",
+          "document_id": "43",
+          "score": 0.5281417965888977
+        }
+      ],
+      "scope": [
+        "41",
+        "43",
+        "58"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey",
+      "variant_id": "hasAnalyticalObjectType.ExistingSurvey.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#11",
+          "document_id": "41",
+          "score": 0.5633378028869629
+        },
+        {
+          "chunk_id": "58#10",
+          "document_id": "58",
+          "score": 0.5193170309066772
+        },
+        {
+          "chunk_id": "43#42",
+          "document_id": "43",
+          "score": 0.5158735513687134
+        }
+      ],
+      "scope": [
+        "41",
+        "43",
+        "58"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ExistingSurvey",
+      "variant_id": "hasAnalyticalObjectType.ExistingSurvey.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#83",
+          "document_id": "57",
+          "score": 0.5939217805862427
+        },
+        {
+          "chunk_id": "59#8",
+          "document_id": "59",
+          "score": 0.5008141994476318
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.49658438563346863
+        }
+      ],
+      "scope": [
+        "39",
+        "57",
+        "59"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Architecture",
+      "variant_id": "hasAnalyticalObjectType.Architecture.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#19",
+          "document_id": "57",
+          "score": 0.5827126502990723
+        },
+        {
+          "chunk_id": "59#17",
+          "document_id": "59",
+          "score": 0.5334292650222778
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5255137085914612
+        }
+      ],
+      "scope": [
+        "39",
+        "57",
+        "59"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Architecture",
+      "variant_id": "hasAnalyticalObjectType.Architecture.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#83",
+          "document_id": "57",
+          "score": 0.5528643727302551
+        },
+        {
+          "chunk_id": "59#27",
+          "document_id": "59",
+          "score": 0.4827219247817993
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.4734412431716919
+        }
+      ],
+      "scope": [
+        "39",
+        "57",
+        "59"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Architecture",
+      "variant_id": "hasAnalyticalObjectType.Architecture.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#14",
+          "document_id": "60",
+          "score": 0.5674058198928833
+        },
+        {
+          "chunk_id": "62#21",
+          "document_id": "62",
+          "score": 0.544541597366333
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.4738222360610962
+        }
+      ],
+      "scope": [
+        "60",
+        "62",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark",
+      "variant_id": "hasAnalyticalObjectType.Benchmark.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#32",
+          "document_id": "60",
+          "score": 0.5298396944999695
+        },
+        {
+          "chunk_id": "62#21",
+          "document_id": "62",
+          "score": 0.5058033466339111
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.4769105315208435
+        }
+      ],
+      "scope": [
+        "60",
+        "62",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark",
+      "variant_id": "hasAnalyticalObjectType.Benchmark.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#14",
+          "document_id": "60",
+          "score": 0.579284131526947
+        },
+        {
+          "chunk_id": "62#21",
+          "document_id": "62",
+          "score": 0.5618267059326172
+        },
+        {
+          "chunk_id": "72#7",
+          "document_id": "72",
+          "score": 0.523445725440979
+        }
+      ],
+      "scope": [
+        "60",
+        "62",
+        "72"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Benchmark",
+      "variant_id": "hasAnalyticalObjectType.Benchmark.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6352620124816895
+        },
+        {
+          "chunk_id": "56#4",
+          "document_id": "56",
+          "score": 0.5233259797096252
+        },
+        {
+          "chunk_id": "37#69",
+          "document_id": "37",
+          "score": 0.47833970189094543
+        }
+      ],
+      "scope": [
+        "4",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition",
+      "variant_id": "hasAnalyticalObjectType.ResearchTradition.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6435295939445496
+        },
+        {
+          "chunk_id": "56#4",
+          "document_id": "56",
+          "score": 0.5195320248603821
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.4975251853466034
+        }
+      ],
+      "scope": [
+        "4",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition",
+      "variant_id": "hasAnalyticalObjectType.ResearchTradition.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6253545880317688
+        },
+        {
+          "chunk_id": "56#4",
+          "document_id": "56",
+          "score": 0.5261964201927185
+        },
+        {
+          "chunk_id": "37#70",
+          "document_id": "37",
+          "score": 0.49316754937171936
+        }
+      ],
+      "scope": [
+        "4",
+        "37",
+        "56"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.ResearchTradition",
+      "variant_id": "hasAnalyticalObjectType.ResearchTradition.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "65#8",
+          "document_id": "65",
+          "score": 0.6187918186187744
+        },
+        {
+          "chunk_id": "57#12",
+          "document_id": "57",
+          "score": 0.5879292488098145
+        },
+        {
+          "chunk_id": "43#41",
+          "document_id": "43",
+          "score": 0.545947790145874
+        }
+      ],
+      "scope": [
+        "43",
+        "57",
+        "65"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata",
+      "variant_id": "hasAnalyticalObjectType.BibliographicMetadata.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "65#8",
+          "document_id": "65",
+          "score": 0.6104251146316528
+        },
+        {
+          "chunk_id": "57#12",
+          "document_id": "57",
+          "score": 0.6053494811058044
+        },
+        {
+          "chunk_id": "43#42",
+          "document_id": "43",
+          "score": 0.5137803554534912
+        }
+      ],
+      "scope": [
+        "43",
+        "57",
+        "65"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata",
+      "variant_id": "hasAnalyticalObjectType.BibliographicMetadata.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "65#13",
+          "document_id": "65",
+          "score": 0.5355269312858582
+        },
+        {
+          "chunk_id": "57#18",
+          "document_id": "57",
+          "score": 0.5284566879272461
+        },
+        {
+          "chunk_id": "43#42",
+          "document_id": "43",
+          "score": 0.4916031062602997
+        }
+      ],
+      "scope": [
+        "43",
+        "57",
+        "65"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.BibliographicMetadata",
+      "variant_id": "hasAnalyticalObjectType.BibliographicMetadata.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "66#10",
+          "document_id": "66",
+          "score": 0.5371206402778625
+        },
+        {
+          "chunk_id": "42#4",
+          "document_id": "42",
+          "score": 0.51405268907547
+        },
+        {
+          "chunk_id": "47#8",
+          "document_id": "47",
+          "score": 0.5034857988357544
+        }
+      ],
+      "scope": [
+        "42",
+        "47",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Concept",
+      "variant_id": "hasAnalyticalObjectType.Concept.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#37",
+          "document_id": "42",
+          "score": 0.5690585374832153
+        },
+        {
+          "chunk_id": "66#17",
+          "document_id": "66",
+          "score": 0.5635198354721069
+        },
+        {
+          "chunk_id": "47#8",
+          "document_id": "47",
+          "score": 0.5008500814437866
+        }
+      ],
+      "scope": [
+        "42",
+        "47",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Concept",
+      "variant_id": "hasAnalyticalObjectType.Concept.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "66#16",
+          "document_id": "66",
+          "score": 0.5923376083374023
+        },
+        {
+          "chunk_id": "42#37",
+          "document_id": "42",
+          "score": 0.580263614654541
+        },
+        {
+          "chunk_id": "47#8",
+          "document_id": "47",
+          "score": 0.533591091632843
+        }
+      ],
+      "scope": [
+        "42",
+        "47",
+        "66"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Concept",
+      "variant_id": "hasAnalyticalObjectType.Concept.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.5975329279899597
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.529610276222229
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.41596779227256775
+        }
+      ],
+      "scope": [
+        "4",
+        "20",
+        "39"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Theory",
+      "variant_id": "hasAnalyticalObjectType.Theory.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6026423573493958
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5374176502227783
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.44275665283203125
+        }
+      ],
+      "scope": [
+        "4",
+        "20",
+        "39"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Theory",
+      "variant_id": "hasAnalyticalObjectType.Theory.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6299511790275574
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5179111361503601
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.4753948748111725
+        }
+      ],
+      "scope": [
+        "4",
+        "20",
+        "39"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Theory",
+      "variant_id": "hasAnalyticalObjectType.Theory.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#17",
+          "document_id": "22",
+          "score": 0.5568569302558899
+        },
+        {
+          "chunk_id": "5#6",
+          "document_id": "5",
+          "score": 0.5106180310249329
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.5016534924507141
+        }
+      ],
+      "scope": [
+        "5",
+        "22",
+        "37"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Finding",
+      "variant_id": "hasAnalyticalObjectType.Finding.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#17",
+          "document_id": "22",
+          "score": 0.5841773152351379
+        },
+        {
+          "chunk_id": "37#69",
+          "document_id": "37",
+          "score": 0.575068473815918
+        },
+        {
+          "chunk_id": "5#6",
+          "document_id": "5",
+          "score": 0.5466057062149048
+        }
+      ],
+      "scope": [
+        "5",
+        "22",
+        "37"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Finding",
+      "variant_id": "hasAnalyticalObjectType.Finding.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#17",
+          "document_id": "22",
+          "score": 0.5664836168289185
+        },
+        {
+          "chunk_id": "5#45",
+          "document_id": "5",
+          "score": 0.5577203631401062
+        },
+        {
+          "chunk_id": "37#69",
+          "document_id": "37",
+          "score": 0.5183624625205994
+        }
+      ],
+      "scope": [
+        "5",
+        "22",
+        "37"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Finding",
+      "variant_id": "hasAnalyticalObjectType.Finding.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "62#23",
+          "document_id": "62",
+          "score": 0.5685152411460876
+        },
+        {
+          "chunk_id": "37#69",
+          "document_id": "37",
+          "score": 0.5225861668586731
+        },
+        {
+          "chunk_id": "45#30",
+          "document_id": "45",
+          "score": 0.47106513381004333
+        }
+      ],
+      "scope": [
+        "37",
+        "45",
+        "62"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme",
+      "variant_id": "hasAnalyticalObjectType.InterventionOrProgramme.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "62#23",
+          "document_id": "62",
+          "score": 0.5586884021759033
+        },
+        {
+          "chunk_id": "37#69",
+          "document_id": "37",
+          "score": 0.5427181124687195
+        },
+        {
+          "chunk_id": "45#30",
+          "document_id": "45",
+          "score": 0.4943275451660156
+        }
+      ],
+      "scope": [
+        "37",
+        "45",
+        "62"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme",
+      "variant_id": "hasAnalyticalObjectType.InterventionOrProgramme.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "62#23",
+          "document_id": "62",
+          "score": 0.5265183448791504
+        },
+        {
+          "chunk_id": "37#69",
+          "document_id": "37",
+          "score": 0.5134843587875366
+        },
+        {
+          "chunk_id": "45#5",
+          "document_id": "45",
+          "score": 0.46058958768844604
+        }
+      ],
+      "scope": [
+        "37",
+        "45",
+        "62"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.InterventionOrProgramme",
+      "variant_id": "hasAnalyticalObjectType.InterventionOrProgramme.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "47#9",
+          "document_id": "47",
+          "score": 0.5744025111198425
+        },
+        {
+          "chunk_id": "48#2",
+          "document_id": "48",
+          "score": 0.5375564694404602
+        },
+        {
+          "chunk_id": "43#9",
+          "document_id": "43",
+          "score": 0.48601922392845154
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "48"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism",
+      "variant_id": "hasAnalyticalObjectType.Mechanism.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "47#8",
+          "document_id": "47",
+          "score": 0.5665386319160461
+        },
+        {
+          "chunk_id": "48#3",
+          "document_id": "48",
+          "score": 0.5528286099433899
+        },
+        {
+          "chunk_id": "43#42",
+          "document_id": "43",
+          "score": 0.5368487238883972
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "48"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism",
+      "variant_id": "hasAnalyticalObjectType.Mechanism.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "48#9",
+          "document_id": "48",
+          "score": 0.5168609619140625
+        },
+        {
+          "chunk_id": "43#42",
+          "document_id": "43",
+          "score": 0.5143374800682068
+        },
+        {
+          "chunk_id": "47#26",
+          "document_id": "47",
+          "score": 0.5092952847480774
+        }
+      ],
+      "scope": [
+        "43",
+        "47",
+        "48"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Mechanism",
+      "variant_id": "hasAnalyticalObjectType.Mechanism.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5653566122055054
+        },
+        {
+          "chunk_id": "84#3",
+          "document_id": "84",
+          "score": 0.5495967864990234
+        },
+        {
+          "chunk_id": "6#13",
+          "document_id": "6",
+          "score": 0.5088375210762024
+        }
+      ],
+      "scope": [
+        "6",
+        "50",
+        "84"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Repository",
+      "variant_id": "hasAnalyticalObjectType.Repository.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "84#52",
+          "document_id": "84",
+          "score": 0.5894572734832764
+        },
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5513394474983215
+        },
+        {
+          "chunk_id": "6#13",
+          "document_id": "6",
+          "score": 0.5221722722053528
+        }
+      ],
+      "scope": [
+        "6",
+        "50",
+        "84"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Repository",
+      "variant_id": "hasAnalyticalObjectType.Repository.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "84#3",
+          "document_id": "84",
+          "score": 0.514291524887085
+        },
+        {
+          "chunk_id": "6#13",
+          "document_id": "6",
+          "score": 0.502407968044281
+        },
+        {
+          "chunk_id": "50#7",
+          "document_id": "50",
+          "score": 0.48875692486763
+        }
+      ],
+      "scope": [
+        "6",
+        "50",
+        "84"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Repository",
+      "variant_id": "hasAnalyticalObjectType.Repository.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "83#2",
+          "document_id": "83",
+          "score": 0.6268391609191895
+        },
+        {
+          "chunk_id": "51#68",
+          "document_id": "51",
+          "score": 0.5429911613464355
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.4954352080821991
+        }
+      ],
+      "scope": [
+        "51",
+        "72",
+        "83"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy",
+      "variant_id": "hasAnalyticalObjectType.Taxonomy.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "83#4",
+          "document_id": "83",
+          "score": 0.6259897351264954
+        },
+        {
+          "chunk_id": "51#68",
+          "document_id": "51",
+          "score": 0.5676825046539307
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.511876106262207
+        }
+      ],
+      "scope": [
+        "51",
+        "72",
+        "83"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy",
+      "variant_id": "hasAnalyticalObjectType.Taxonomy.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "83#4",
+          "document_id": "83",
+          "score": 0.5705003142356873
+        },
+        {
+          "chunk_id": "51#68",
+          "document_id": "51",
+          "score": 0.5598770976066589
+        },
+        {
+          "chunk_id": "72#5",
+          "document_id": "72",
+          "score": 0.490185409784317
+        }
+      ],
+      "scope": [
+        "51",
+        "72",
+        "83"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Taxonomy",
+      "variant_id": "hasAnalyticalObjectType.Taxonomy.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.5478062033653259
+        },
+        {
+          "chunk_id": "71#12",
+          "document_id": "71",
+          "score": 0.5337978005409241
+        },
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.512188732624054
+        }
+      ],
+      "scope": [
+        "1",
+        "22",
+        "71"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Practice",
+      "variant_id": "hasAnalyticalObjectType.Practice.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.5982954502105713
+        },
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5823628902435303
+        },
+        {
+          "chunk_id": "71#12",
+          "document_id": "71",
+          "score": 0.5517863035202026
+        }
+      ],
+      "scope": [
+        "1",
+        "22",
+        "71"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Practice",
+      "variant_id": "hasAnalyticalObjectType.Practice.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#17",
+          "document_id": "22",
+          "score": 0.5662963390350342
+        },
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.564385175704956
+        },
+        {
+          "chunk_id": "71#3",
+          "document_id": "71",
+          "score": 0.5220241546630859
+        }
+      ],
+      "scope": [
+        "1",
+        "22",
+        "71"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.Practice",
+      "variant_id": "hasAnalyticalObjectType.Practice.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "37#5",
+          "document_id": "37",
+          "score": 0.5922225117683411
+        },
+        {
+          "chunk_id": "5#7",
+          "document_id": "5",
+          "score": 0.5067004561424255
+        },
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.4958508014678955
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "53"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument",
+      "variant_id": "hasAnalyticalObjectType.MeasurementInstrument.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "37#5",
+          "document_id": "37",
+          "score": 0.5947101712226868
+        },
+        {
+          "chunk_id": "53#29",
+          "document_id": "53",
+          "score": 0.5232545137405396
+        },
+        {
+          "chunk_id": "5#46",
+          "document_id": "5",
+          "score": 0.5134144425392151
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "53"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument",
+      "variant_id": "hasAnalyticalObjectType.MeasurementInstrument.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "37#5",
+          "document_id": "37",
+          "score": 0.6146824359893799
+        },
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.5417885184288025
+        },
+        {
+          "chunk_id": "5#46",
+          "document_id": "5",
+          "score": 0.5269176363945007
+        }
+      ],
+      "scope": [
+        "5",
+        "37",
+        "53"
+      ],
+      "term": "revmeta:hasAnalyticalObjectType.MeasurementInstrument",
+      "variant_id": "hasAnalyticalObjectType.MeasurementInstrument.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "48#12",
+          "document_id": "48",
+          "score": 0.5050013661384583
+        },
+        {
+          "chunk_id": "20#20",
+          "document_id": "20",
+          "score": 0.4321538507938385
+        },
+        {
+          "chunk_id": "54#90",
+          "document_id": "54",
+          "score": 0.4190090298652649
+        }
+      ],
+      "scope": [
+        "20",
+        "48",
+        "54"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Preprint",
+      "variant_id": "hasSourceDocumentType.Preprint.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "48#12",
+          "document_id": "48",
+          "score": 0.4951604902744293
+        },
+        {
+          "chunk_id": "54#83",
+          "document_id": "54",
+          "score": 0.4665548801422119
+        },
+        {
+          "chunk_id": "20#20",
+          "document_id": "20",
+          "score": 0.444115549325943
+        }
+      ],
+      "scope": [
+        "20",
+        "48",
+        "54"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Preprint",
+      "variant_id": "hasSourceDocumentType.Preprint.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "48#12",
+          "document_id": "48",
+          "score": 0.49700671434402466
+        },
+        {
+          "chunk_id": "54#78",
+          "document_id": "54",
+          "score": 0.4738033711910248
+        },
+        {
+          "chunk_id": "20#20",
+          "document_id": "20",
+          "score": 0.4619031548500061
+        }
+      ],
+      "scope": [
+        "20",
+        "48",
+        "54"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Preprint",
+      "variant_id": "hasSourceDocumentType.Preprint.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "48#12",
+          "document_id": "48",
+          "score": 0.5636908411979675
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5134097337722778
+        },
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.5012973546981812
+        }
+      ],
+      "scope": [
+        "48",
+        "53",
+        "56"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Thesis",
+      "variant_id": "hasSourceDocumentType.Thesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5057775378227234
+        },
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.5011425018310547
+        },
+        {
+          "chunk_id": "48#12",
+          "document_id": "48",
+          "score": 0.4910743534564972
+        }
+      ],
+      "scope": [
+        "48",
+        "53",
+        "56"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Thesis",
+      "variant_id": "hasSourceDocumentType.Thesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.4809000790119171
+        },
+        {
+          "chunk_id": "48#12",
+          "document_id": "48",
+          "score": 0.45094799995422363
+        },
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.4400322437286377
+        }
+      ],
+      "scope": [
+        "48",
+        "53",
+        "56"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Thesis",
+      "variant_id": "hasSourceDocumentType.Thesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#14",
+          "document_id": "22",
+          "score": 0.5378454923629761
+        },
+        {
+          "chunk_id": "58#9",
+          "document_id": "58",
+          "score": 0.4978072941303253
+        },
+        {
+          "chunk_id": "20#20",
+          "document_id": "20",
+          "score": 0.4805254340171814
+        }
+      ],
+      "scope": [
+        "20",
+        "22",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport",
+      "variant_id": "hasSourceDocumentType.TechnicalReport.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#14",
+          "document_id": "22",
+          "score": 0.5476145148277283
+        },
+        {
+          "chunk_id": "20#20",
+          "document_id": "20",
+          "score": 0.47856566309928894
+        },
+        {
+          "chunk_id": "58#9",
+          "document_id": "58",
+          "score": 0.4779279828071594
+        }
+      ],
+      "scope": [
+        "20",
+        "22",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport",
+      "variant_id": "hasSourceDocumentType.TechnicalReport.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#18",
+          "document_id": "22",
+          "score": 0.48751261830329895
+        },
+        {
+          "chunk_id": "20#20",
+          "document_id": "20",
+          "score": 0.470446914434433
+        },
+        {
+          "chunk_id": "58#9",
+          "document_id": "58",
+          "score": 0.44788965582847595
+        }
+      ],
+      "scope": [
+        "20",
+        "22",
+        "58"
+      ],
+      "term": "revmeta:hasSourceDocumentType.TechnicalReport",
+      "variant_id": "hasSourceDocumentType.TechnicalReport.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "14#49",
+          "document_id": "14",
+          "score": 0.5494637489318848
+        },
+        {
+          "chunk_id": "48#9",
+          "document_id": "48",
+          "score": 0.5476636290550232
+        },
+        {
+          "chunk_id": "59#11",
+          "document_id": "59",
+          "score": 0.5184580683708191
+        }
+      ],
+      "scope": [
+        "14",
+        "48",
+        "59"
+      ],
+      "term": "revmeta:hasSourceDocumentType.WhitePaper",
+      "variant_id": "hasSourceDocumentType.WhitePaper.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5681532025337219
+        },
+        {
+          "chunk_id": "59#20",
+          "document_id": "59",
+          "score": 0.5328466892242432
+        },
+        {
+          "chunk_id": "48#12",
+          "document_id": "48",
+          "score": 0.5291549563407898
+        }
+      ],
+      "scope": [
+        "14",
+        "48",
+        "59"
+      ],
+      "term": "revmeta:hasSourceDocumentType.WhitePaper",
+      "variant_id": "hasSourceDocumentType.WhitePaper.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "14#36",
+          "document_id": "14",
+          "score": 0.5502079129219055
+        },
+        {
+          "chunk_id": "48#15",
+          "document_id": "48",
+          "score": 0.5169536471366882
+        },
+        {
+          "chunk_id": "59#30",
+          "document_id": "59",
+          "score": 0.499544233083725
+        }
+      ],
+      "scope": [
+        "14",
+        "48",
+        "59"
+      ],
+      "term": "revmeta:hasSourceDocumentType.WhitePaper",
+      "variant_id": "hasSourceDocumentType.WhitePaper.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.5733447670936584
+        },
+        {
+          "chunk_id": "61#69",
+          "document_id": "61",
+          "score": 0.5463511347770691
+        },
+        {
+          "chunk_id": "14#49",
+          "document_id": "14",
+          "score": 0.5343132019042969
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "61"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Guideline",
+      "variant_id": "hasSourceDocumentType.Guideline.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.624560534954071
+        },
+        {
+          "chunk_id": "14#49",
+          "document_id": "14",
+          "score": 0.5608637928962708
+        },
+        {
+          "chunk_id": "61#8",
+          "document_id": "61",
+          "score": 0.5395273566246033
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "61"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Guideline",
+      "variant_id": "hasSourceDocumentType.Guideline.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.6008166670799255
+        },
+        {
+          "chunk_id": "14#36",
+          "document_id": "14",
+          "score": 0.5367227792739868
+        },
+        {
+          "chunk_id": "61#72",
+          "document_id": "61",
+          "score": 0.5249135494232178
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "61"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Guideline",
+      "variant_id": "hasSourceDocumentType.Guideline.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5941714644432068
+        },
+        {
+          "chunk_id": "71#13",
+          "document_id": "71",
+          "score": 0.5500256419181824
+        },
+        {
+          "chunk_id": "63#43",
+          "document_id": "63",
+          "score": 0.5159532427787781
+        }
+      ],
+      "scope": [
+        "50",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary",
+      "variant_id": "hasSourceDocumentType.EditorialCommentary.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5883161425590515
+        },
+        {
+          "chunk_id": "71#13",
+          "document_id": "71",
+          "score": 0.5055593252182007
+        },
+        {
+          "chunk_id": "63#42",
+          "document_id": "63",
+          "score": 0.48223739862442017
+        }
+      ],
+      "scope": [
+        "50",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary",
+      "variant_id": "hasSourceDocumentType.EditorialCommentary.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "71#13",
+          "document_id": "71",
+          "score": 0.5409838557243347
+        },
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5389065146446228
+        },
+        {
+          "chunk_id": "63#42",
+          "document_id": "63",
+          "score": 0.5058472752571106
+        }
+      ],
+      "scope": [
+        "50",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasSourceDocumentType.EditorialCommentary",
+      "variant_id": "hasSourceDocumentType.EditorialCommentary.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.5669109225273132
+        },
+        {
+          "chunk_id": "65#16",
+          "document_id": "65",
+          "score": 0.5624674558639526
+        },
+        {
+          "chunk_id": "2#15",
+          "document_id": "2",
+          "score": 0.551863431930542
+        }
+      ],
+      "scope": [
+        "2",
+        "53",
+        "65"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BlogPost",
+      "variant_id": "hasSourceDocumentType.BlogPost.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.6197173595428467
+        },
+        {
+          "chunk_id": "65#16",
+          "document_id": "65",
+          "score": 0.5737589001655579
+        },
+        {
+          "chunk_id": "2#15",
+          "document_id": "2",
+          "score": 0.5705165266990662
+        }
+      ],
+      "scope": [
+        "2",
+        "53",
+        "65"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BlogPost",
+      "variant_id": "hasSourceDocumentType.BlogPost.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.5583825707435608
+        },
+        {
+          "chunk_id": "65#16",
+          "document_id": "65",
+          "score": 0.5430808663368225
+        },
+        {
+          "chunk_id": "2#46",
+          "document_id": "2",
+          "score": 0.5382733941078186
+        }
+      ],
+      "scope": [
+        "2",
+        "53",
+        "65"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BlogPost",
+      "variant_id": "hasSourceDocumentType.BlogPost.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.5326133370399475
+        },
+        {
+          "chunk_id": "66#9",
+          "document_id": "66",
+          "score": 0.5091912150382996
+        },
+        {
+          "chunk_id": "22#8",
+          "document_id": "22",
+          "score": 0.5087461471557617
+        }
+      ],
+      "scope": [
+        "4",
+        "22",
+        "66"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter",
+      "variant_id": "hasSourceDocumentType.BookOrChapter.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.5375505685806274
+        },
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.5106736421585083
+        },
+        {
+          "chunk_id": "66#17",
+          "document_id": "66",
+          "score": 0.4986896216869354
+        }
+      ],
+      "scope": [
+        "4",
+        "22",
+        "66"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter",
+      "variant_id": "hasSourceDocumentType.BookOrChapter.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.5144269466400146
+        },
+        {
+          "chunk_id": "4#5",
+          "document_id": "4",
+          "score": 0.5125695466995239
+        },
+        {
+          "chunk_id": "66#9",
+          "document_id": "66",
+          "score": 0.49322643876075745
+        }
+      ],
+      "scope": [
+        "4",
+        "22",
+        "66"
+      ],
+      "term": "revmeta:hasSourceDocumentType.BookOrChapter",
+      "variant_id": "hasSourceDocumentType.BookOrChapter.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "61#50",
+          "document_id": "61",
+          "score": 0.6085849404335022
+        },
+        {
+          "chunk_id": "76#55",
+          "document_id": "76",
+          "score": 0.5868604183197021
+        },
+        {
+          "chunk_id": "1#9",
+          "document_id": "1",
+          "score": 0.5204780101776123
+        }
+      ],
+      "scope": [
+        "1",
+        "61",
+        "76"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Documentation",
+      "variant_id": "hasSourceDocumentType.Documentation.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "61#50",
+          "document_id": "61",
+          "score": 0.592650830745697
+        },
+        {
+          "chunk_id": "76#23",
+          "document_id": "76",
+          "score": 0.5853550434112549
+        },
+        {
+          "chunk_id": "1#9",
+          "document_id": "1",
+          "score": 0.5075284838676453
+        }
+      ],
+      "scope": [
+        "1",
+        "61",
+        "76"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Documentation",
+      "variant_id": "hasSourceDocumentType.Documentation.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "76#25",
+          "document_id": "76",
+          "score": 0.5809572339057922
+        },
+        {
+          "chunk_id": "61#50",
+          "document_id": "61",
+          "score": 0.5741146802902222
+        },
+        {
+          "chunk_id": "1#9",
+          "document_id": "1",
+          "score": 0.5167118906974792
+        }
+      ],
+      "scope": [
+        "1",
+        "61",
+        "76"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Documentation",
+      "variant_id": "hasSourceDocumentType.Documentation.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "74#14",
+          "document_id": "74",
+          "score": 0.5634458661079407
+        },
+        {
+          "chunk_id": "48#5",
+          "document_id": "48",
+          "score": 0.5306397676467896
+        },
+        {
+          "chunk_id": "45#26",
+          "document_id": "45",
+          "score": 0.4846000373363495
+        }
+      ],
+      "scope": [
+        "45",
+        "48",
+        "74"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Standard",
+      "variant_id": "hasSourceDocumentType.Standard.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "74#50",
+          "document_id": "74",
+          "score": 0.5596404671669006
+        },
+        {
+          "chunk_id": "48#12",
+          "document_id": "48",
+          "score": 0.5316036343574524
+        },
+        {
+          "chunk_id": "45#4",
+          "document_id": "45",
+          "score": 0.5018443465232849
+        }
+      ],
+      "scope": [
+        "45",
+        "48",
+        "74"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Standard",
+      "variant_id": "hasSourceDocumentType.Standard.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "74#50",
+          "document_id": "74",
+          "score": 0.5634191632270813
+        },
+        {
+          "chunk_id": "48#11",
+          "document_id": "48",
+          "score": 0.5004632472991943
+        },
+        {
+          "chunk_id": "45#7",
+          "document_id": "45",
+          "score": 0.47633111476898193
+        }
+      ],
+      "scope": [
+        "45",
+        "48",
+        "74"
+      ],
+      "term": "revmeta:hasSourceDocumentType.Standard",
+      "variant_id": "hasSourceDocumentType.Standard.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "73#9",
+          "document_id": "73",
+          "score": 0.5781000852584839
+        },
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.5337238907814026
+        },
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.49087098240852356
+        }
+      ],
+      "scope": [
+        "22",
+        "49",
+        "73"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual",
+      "variant_id": "hasSourceDocumentType.ProgrammeManual.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "73#33",
+          "document_id": "73",
+          "score": 0.6244586706161499
+        },
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.580240786075592
+        },
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.531594455242157
+        }
+      ],
+      "scope": [
+        "22",
+        "49",
+        "73"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual",
+      "variant_id": "hasSourceDocumentType.ProgrammeManual.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "73#33",
+          "document_id": "73",
+          "score": 0.616458535194397
+        },
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.5852527022361755
+        },
+        {
+          "chunk_id": "49#7",
+          "document_id": "49",
+          "score": 0.5150437355041504
+        }
+      ],
+      "scope": [
+        "22",
+        "49",
+        "73"
+      ],
+      "term": "revmeta:hasSourceDocumentType.ProgrammeManual",
+      "variant_id": "hasSourceDocumentType.ProgrammeManual.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.6485772728919983
+        },
+        {
+          "chunk_id": "10#7",
+          "document_id": "10",
+          "score": 0.5319051146507263
+        },
+        {
+          "chunk_id": "47#6",
+          "document_id": "47",
+          "score": 0.5247831344604492
+        }
+      ],
+      "scope": [
+        "10",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.NarrativeSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.6228986382484436
+        },
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5843288898468018
+        },
+        {
+          "chunk_id": "47#6",
+          "document_id": "47",
+          "score": 0.5430909991264343
+        }
+      ],
+      "scope": [
+        "10",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.NarrativeSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5834759473800659
+        },
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5366368889808655
+        },
+        {
+          "chunk_id": "47#25",
+          "document_id": "47",
+          "score": 0.5170807838439941
+        }
+      ],
+      "scope": [
+        "10",
+        "47",
+        "50"
+      ],
+      "term": "revmeta:usesSynthesisMethod.NarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.NarrativeSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#5",
+          "document_id": "42",
+          "score": 0.5485751032829285
+        },
+        {
+          "chunk_id": "56#7",
+          "document_id": "56",
+          "score": 0.5057857036590576
+        },
+        {
+          "chunk_id": "5#7",
+          "document_id": "5",
+          "score": 0.4938204288482666
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "56"
+      ],
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis",
+      "variant_id": "usesSynthesisMethod.ThematicSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#6",
+          "document_id": "42",
+          "score": 0.5596941709518433
+        },
+        {
+          "chunk_id": "56#7",
+          "document_id": "56",
+          "score": 0.5283344388008118
+        },
+        {
+          "chunk_id": "5#6",
+          "document_id": "5",
+          "score": 0.5282593965530396
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "56"
+      ],
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis",
+      "variant_id": "usesSynthesisMethod.ThematicSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#5",
+          "document_id": "42",
+          "score": 0.5520293116569519
+        },
+        {
+          "chunk_id": "5#7",
+          "document_id": "5",
+          "score": 0.5235400199890137
+        },
+        {
+          "chunk_id": "56#7",
+          "document_id": "56",
+          "score": 0.5094593167304993
+        }
+      ],
+      "scope": [
+        "5",
+        "42",
+        "56"
+      ],
+      "term": "revmeta:usesSynthesisMethod.ThematicSynthesis",
+      "variant_id": "usesSynthesisMethod.ThematicSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.5497807264328003
+        },
+        {
+          "chunk_id": "52#27",
+          "document_id": "52",
+          "score": 0.5408278703689575
+        },
+        {
+          "chunk_id": "5#7",
+          "document_id": "5",
+          "score": 0.5230611562728882
+        }
+      ],
+      "scope": [
+        "5",
+        "41",
+        "52"
+      ],
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis",
+      "variant_id": "usesSynthesisMethod.FrameworkSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "5#38",
+          "document_id": "5",
+          "score": 0.590469241142273
+        },
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.5771498680114746
+        },
+        {
+          "chunk_id": "52#27",
+          "document_id": "52",
+          "score": 0.5592218637466431
+        }
+      ],
+      "scope": [
+        "5",
+        "41",
+        "52"
+      ],
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis",
+      "variant_id": "usesSynthesisMethod.FrameworkSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "41#8",
+          "document_id": "41",
+          "score": 0.5522477626800537
+        },
+        {
+          "chunk_id": "5#7",
+          "document_id": "5",
+          "score": 0.5387164354324341
+        },
+        {
+          "chunk_id": "52#7",
+          "document_id": "52",
+          "score": 0.5160467624664307
+        }
+      ],
+      "scope": [
+        "5",
+        "41",
+        "52"
+      ],
+      "term": "revmeta:usesSynthesisMethod.FrameworkSynthesis",
+      "variant_id": "usesSynthesisMethod.FrameworkSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "85#8",
+          "document_id": "85",
+          "score": 0.5812515616416931
+        },
+        {
+          "chunk_id": "36#6",
+          "document_id": "36",
+          "score": 0.5036665201187134
+        },
+        {
+          "chunk_id": "53#29",
+          "document_id": "53",
+          "score": 0.4735402464866638
+        }
+      ],
+      "scope": [
+        "36",
+        "53",
+        "85"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis",
+      "variant_id": "usesSynthesisMethod.QualitativeMetaSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "85#8",
+          "document_id": "85",
+          "score": 0.6260991096496582
+        },
+        {
+          "chunk_id": "53#29",
+          "document_id": "53",
+          "score": 0.5414018630981445
+        },
+        {
+          "chunk_id": "36#28",
+          "document_id": "36",
+          "score": 0.5306450128555298
+        }
+      ],
+      "scope": [
+        "36",
+        "53",
+        "85"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis",
+      "variant_id": "usesSynthesisMethod.QualitativeMetaSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "85#8",
+          "document_id": "85",
+          "score": 0.6199102401733398
+        },
+        {
+          "chunk_id": "36#29",
+          "document_id": "36",
+          "score": 0.5506590604782104
+        },
+        {
+          "chunk_id": "53#35",
+          "document_id": "53",
+          "score": 0.540715754032135
+        }
+      ],
+      "scope": [
+        "36",
+        "53",
+        "85"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeMetaSynthesis",
+      "variant_id": "usesSynthesisMethod.QualitativeMetaSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "54#77",
+          "document_id": "54",
+          "score": 0.5779007077217102
+        },
+        {
+          "chunk_id": "70#8",
+          "document_id": "70",
+          "score": 0.5680872797966003
+        },
+        {
+          "chunk_id": "5#38",
+          "document_id": "5",
+          "score": 0.5096721053123474
+        }
+      ],
+      "scope": [
+        "5",
+        "54",
+        "70"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis",
+      "variant_id": "usesSynthesisMethod.MixedMethodsSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "70#8",
+          "document_id": "70",
+          "score": 0.6133527755737305
+        },
+        {
+          "chunk_id": "54#77",
+          "document_id": "54",
+          "score": 0.599327564239502
+        },
+        {
+          "chunk_id": "5#38",
+          "document_id": "5",
+          "score": 0.559311032295227
+        }
+      ],
+      "scope": [
+        "5",
+        "54",
+        "70"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis",
+      "variant_id": "usesSynthesisMethod.MixedMethodsSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "54#15",
+          "document_id": "54",
+          "score": 0.5893881320953369
+        },
+        {
+          "chunk_id": "5#38",
+          "document_id": "5",
+          "score": 0.553091824054718
+        },
+        {
+          "chunk_id": "70#7",
+          "document_id": "70",
+          "score": 0.5411806702613831
+        }
+      ],
+      "scope": [
+        "5",
+        "54",
+        "70"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MixedMethodsSynthesis",
+      "variant_id": "usesSynthesisMethod.MixedMethodsSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "77#6",
+          "document_id": "77",
+          "score": 0.6529421806335449
+        },
+        {
+          "chunk_id": "56#3",
+          "document_id": "56",
+          "score": 0.4967271685600281
+        },
+        {
+          "chunk_id": "5#7",
+          "document_id": "5",
+          "score": 0.47961801290512085
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "77"
+      ],
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis",
+      "variant_id": "usesSynthesisMethod.RealistSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "77#30",
+          "document_id": "77",
+          "score": 0.6589280962944031
+        },
+        {
+          "chunk_id": "56#4",
+          "document_id": "56",
+          "score": 0.5520811676979065
+        },
+        {
+          "chunk_id": "5#38",
+          "document_id": "5",
+          "score": 0.5252821445465088
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "77"
+      ],
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis",
+      "variant_id": "usesSynthesisMethod.RealistSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "77#30",
+          "document_id": "77",
+          "score": 0.6412716507911682
+        },
+        {
+          "chunk_id": "56#3",
+          "document_id": "56",
+          "score": 0.5439677238464355
+        },
+        {
+          "chunk_id": "5#41",
+          "document_id": "5",
+          "score": 0.5180346369743347
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "77"
+      ],
+      "term": "revmeta:usesSynthesisMethod.RealistSynthesis",
+      "variant_id": "usesSynthesisMethod.RealistSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#12",
+          "document_id": "57",
+          "score": 0.5890514254570007
+        },
+        {
+          "chunk_id": "58#9",
+          "document_id": "58",
+          "score": 0.5852653384208679
+        },
+        {
+          "chunk_id": "10#59",
+          "document_id": "10",
+          "score": 0.5569018721580505
+        }
+      ],
+      "scope": [
+        "10",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis",
+      "variant_id": "usesSynthesisMethod.BibliometricNetworkSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5801432132720947
+        },
+        {
+          "chunk_id": "57#12",
+          "document_id": "57",
+          "score": 0.5702573657035828
+        },
+        {
+          "chunk_id": "58#42",
+          "document_id": "58",
+          "score": 0.560162365436554
+        }
+      ],
+      "scope": [
+        "10",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis",
+      "variant_id": "usesSynthesisMethod.BibliometricNetworkSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "10#8",
+          "document_id": "10",
+          "score": 0.5822679400444031
+        },
+        {
+          "chunk_id": "57#35",
+          "document_id": "57",
+          "score": 0.5686451196670532
+        },
+        {
+          "chunk_id": "58#42",
+          "document_id": "58",
+          "score": 0.5525708794593811
+        }
+      ],
+      "scope": [
+        "10",
+        "57",
+        "58"
+      ],
+      "term": "revmeta:usesSynthesisMethod.BibliometricNetworkSynthesis",
+      "variant_id": "usesSynthesisMethod.BibliometricNetworkSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.6821610927581787
+        },
+        {
+          "chunk_id": "59#27",
+          "document_id": "59",
+          "score": 0.5211023092269897
+        },
+        {
+          "chunk_id": "5#62",
+          "document_id": "5",
+          "score": 0.47177329659461975
+        }
+      ],
+      "scope": [
+        "4",
+        "5",
+        "59"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.MetaNarrativeSynthesis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.6715956330299377
+        },
+        {
+          "chunk_id": "59#10",
+          "document_id": "59",
+          "score": 0.4872264862060547
+        },
+        {
+          "chunk_id": "5#38",
+          "document_id": "5",
+          "score": 0.4557702839374542
+        }
+      ],
+      "scope": [
+        "4",
+        "5",
+        "59"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.MetaNarrativeSynthesis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6529189944267273
+        },
+        {
+          "chunk_id": "59#27",
+          "document_id": "59",
+          "score": 0.5334854125976562
+        },
+        {
+          "chunk_id": "5#38",
+          "document_id": "5",
+          "score": 0.5210275650024414
+        }
+      ],
+      "scope": [
+        "4",
+        "5",
+        "59"
+      ],
+      "term": "revmeta:usesSynthesisMethod.MetaNarrativeSynthesis",
+      "variant_id": "usesSynthesisMethod.MetaNarrativeSynthesis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "14#23",
+          "document_id": "14",
+          "score": 0.5712513327598572
+        },
+        {
+          "chunk_id": "36#6",
+          "document_id": "36",
+          "score": 0.5532334446907043
+        },
+        {
+          "chunk_id": "1#9",
+          "document_id": "1",
+          "score": 0.54973965883255
+        }
+      ],
+      "scope": [
+        "1",
+        "14",
+        "36"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis",
+      "variant_id": "usesSynthesisMethod.QualitativeContentAnalysis.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "36#28",
+          "document_id": "36",
+          "score": 0.6156562566757202
+        },
+        {
+          "chunk_id": "14#23",
+          "document_id": "14",
+          "score": 0.6153930425643921
+        },
+        {
+          "chunk_id": "1#9",
+          "document_id": "1",
+          "score": 0.5894203782081604
+        }
+      ],
+      "scope": [
+        "1",
+        "14",
+        "36"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis",
+      "variant_id": "usesSynthesisMethod.QualitativeContentAnalysis.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5839731097221375
+        },
+        {
+          "chunk_id": "36#5",
+          "document_id": "36",
+          "score": 0.5729568600654602
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5698739290237427
+        }
+      ],
+      "scope": [
+        "1",
+        "14",
+        "36"
+      ],
+      "term": "revmeta:usesSynthesisMethod.QualitativeContentAnalysis",
+      "variant_id": "usesSynthesisMethod.QualitativeContentAnalysis.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6129993200302124
+        },
+        {
+          "chunk_id": "19#15",
+          "document_id": "19",
+          "score": 0.5312739014625549
+        },
+        {
+          "chunk_id": "59#11",
+          "document_id": "59",
+          "score": 0.5183654427528381
+        }
+      ],
+      "scope": [
+        "4",
+        "19",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey",
+      "variant_id": "hasEvidenceSourceRole.ExistingSurvey.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "19#28",
+          "document_id": "19",
+          "score": 0.565682053565979
+        },
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.5618861317634583
+        },
+        {
+          "chunk_id": "59#27",
+          "document_id": "59",
+          "score": 0.5460428595542908
+        }
+      ],
+      "scope": [
+        "4",
+        "19",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey",
+      "variant_id": "hasEvidenceSourceRole.ExistingSurvey.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#33",
+          "document_id": "4",
+          "score": 0.5850279331207275
+        },
+        {
+          "chunk_id": "19#15",
+          "document_id": "19",
+          "score": 0.5652022361755371
+        },
+        {
+          "chunk_id": "59#27",
+          "document_id": "59",
+          "score": 0.5495947599411011
+        }
+      ],
+      "scope": [
+        "4",
+        "19",
+        "59"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.ExistingSurvey",
+      "variant_id": "hasEvidenceSourceRole.ExistingSurvey.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "14#51",
+          "document_id": "14",
+          "score": 0.5554112792015076
+        },
+        {
+          "chunk_id": "22#8",
+          "document_id": "22",
+          "score": 0.5346075296401978
+        },
+        {
+          "chunk_id": "64#9",
+          "document_id": "64",
+          "score": 0.5066039562225342
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "64"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource",
+      "variant_id": "hasEvidenceSourceRole.PracticeBasedSource.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.590522050857544
+        },
+        {
+          "chunk_id": "14#52",
+          "document_id": "14",
+          "score": 0.5739829540252686
+        },
+        {
+          "chunk_id": "64#53",
+          "document_id": "64",
+          "score": 0.5458498001098633
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "64"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource",
+      "variant_id": "hasEvidenceSourceRole.PracticeBasedSource.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "22#19",
+          "document_id": "22",
+          "score": 0.5918977856636047
+        },
+        {
+          "chunk_id": "14#36",
+          "document_id": "14",
+          "score": 0.5715774893760681
+        },
+        {
+          "chunk_id": "64#9",
+          "document_id": "64",
+          "score": 0.5498251914978027
+        }
+      ],
+      "scope": [
+        "14",
+        "22",
+        "64"
+      ],
+      "term": "revmeta:hasEvidenceSourceRole.PracticeBasedSource",
+      "variant_id": "hasEvidenceSourceRole.PracticeBasedSource.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#29",
+          "document_id": "4",
+          "score": 0.5762225389480591
+        },
+        {
+          "chunk_id": "65#12",
+          "document_id": "65",
+          "score": 0.5619944930076599
+        },
+        {
+          "chunk_id": "51#13",
+          "document_id": "51",
+          "score": 0.5112142562866211
+        }
+      ],
+      "scope": [
+        "4",
+        "51",
+        "65"
+      ],
+      "term": "revmeta:claimsContributionType.ConceptualContribution",
+      "variant_id": "claimsContributionType.ConceptualContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "65#12",
+          "document_id": "65",
+          "score": 0.6013887524604797
+        },
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.5886605381965637
+        },
+        {
+          "chunk_id": "51#68",
+          "document_id": "51",
+          "score": 0.5331312417984009
+        }
+      ],
+      "scope": [
+        "4",
+        "51",
+        "65"
+      ],
+      "term": "revmeta:claimsContributionType.ConceptualContribution",
+      "variant_id": "claimsContributionType.ConceptualContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#30",
+          "document_id": "4",
+          "score": 0.5763202905654907
+        },
+        {
+          "chunk_id": "65#12",
+          "document_id": "65",
+          "score": 0.5325567126274109
+        },
+        {
+          "chunk_id": "51#68",
+          "document_id": "51",
+          "score": 0.5173463225364685
+        }
+      ],
+      "scope": [
+        "4",
+        "51",
+        "65"
+      ],
+      "term": "revmeta:claimsContributionType.ConceptualContribution",
+      "variant_id": "claimsContributionType.ConceptualContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "81#24",
+          "document_id": "81",
+          "score": 0.5667980313301086
+        },
+        {
+          "chunk_id": "66#0",
+          "document_id": "66",
+          "score": 0.5507141947746277
+        },
+        {
+          "chunk_id": "42#37",
+          "document_id": "42",
+          "score": 0.5399495959281921
+        }
+      ],
+      "scope": [
+        "42",
+        "66",
+        "81"
+      ],
+      "term": "revmeta:claimsContributionType.MethodologicalContribution",
+      "variant_id": "claimsContributionType.MethodologicalContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "66#0",
+          "document_id": "66",
+          "score": 0.5825806260108948
+        },
+        {
+          "chunk_id": "81#24",
+          "document_id": "81",
+          "score": 0.5799626708030701
+        },
+        {
+          "chunk_id": "42#37",
+          "document_id": "42",
+          "score": 0.5336024165153503
+        }
+      ],
+      "scope": [
+        "42",
+        "66",
+        "81"
+      ],
+      "term": "revmeta:claimsContributionType.MethodologicalContribution",
+      "variant_id": "claimsContributionType.MethodologicalContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "81#33",
+          "document_id": "81",
+          "score": 0.6078991889953613
+        },
+        {
+          "chunk_id": "42#4",
+          "document_id": "42",
+          "score": 0.5698476433753967
+        },
+        {
+          "chunk_id": "66#12",
+          "document_id": "66",
+          "score": 0.5687365531921387
+        }
+      ],
+      "scope": [
+        "42",
+        "66",
+        "81"
+      ],
+      "term": "revmeta:claimsContributionType.MethodologicalContribution",
+      "variant_id": "claimsContributionType.MethodologicalContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#43",
+          "document_id": "60",
+          "score": 0.5553080439567566
+        },
+        {
+          "chunk_id": "42#4",
+          "document_id": "42",
+          "score": 0.5364409685134888
+        },
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.4996051788330078
+        }
+      ],
+      "scope": [
+        "1",
+        "42",
+        "60"
+      ],
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution",
+      "variant_id": "claimsContributionType.DesignArtifactContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "60#16",
+          "document_id": "60",
+          "score": 0.5476387739181519
+        },
+        {
+          "chunk_id": "42#4",
+          "document_id": "42",
+          "score": 0.5384621620178223
+        },
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5258391499519348
+        }
+      ],
+      "scope": [
+        "1",
+        "42",
+        "60"
+      ],
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution",
+      "variant_id": "claimsContributionType.DesignArtifactContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5798753499984741
+        },
+        {
+          "chunk_id": "60#43",
+          "document_id": "60",
+          "score": 0.5469865798950195
+        },
+        {
+          "chunk_id": "42#4",
+          "document_id": "42",
+          "score": 0.523395836353302
+        }
+      ],
+      "scope": [
+        "1",
+        "42",
+        "60"
+      ],
+      "term": "revmeta:claimsContributionType.DesignArtifactContribution",
+      "variant_id": "claimsContributionType.DesignArtifactContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "76#19",
+          "document_id": "76",
+          "score": 0.5300422310829163
+        },
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.5012140870094299
+        },
+        {
+          "chunk_id": "20#20",
+          "document_id": "20",
+          "score": 0.43476733565330505
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "76"
+      ],
+      "term": "revmeta:claimsContributionType.BenchmarkContribution",
+      "variant_id": "claimsContributionType.BenchmarkContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "76#19",
+          "document_id": "76",
+          "score": 0.5648146867752075
+        },
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.514911949634552
+        },
+        {
+          "chunk_id": "20#20",
+          "document_id": "20",
+          "score": 0.43582427501678467
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "76"
+      ],
+      "term": "revmeta:claimsContributionType.BenchmarkContribution",
+      "variant_id": "claimsContributionType.BenchmarkContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "76#6",
+          "document_id": "76",
+          "score": 0.5353026986122131
+        },
+        {
+          "chunk_id": "49#4",
+          "document_id": "49",
+          "score": 0.5052939653396606
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.4571698307991028
+        }
+      ],
+      "scope": [
+        "20",
+        "49",
+        "76"
+      ],
+      "term": "revmeta:claimsContributionType.BenchmarkContribution",
+      "variant_id": "claimsContributionType.BenchmarkContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "6#21",
+          "document_id": "6",
+          "score": 0.5540129542350769
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5016259551048279
+        },
+        {
+          "chunk_id": "45#5",
+          "document_id": "45",
+          "score": 0.49964162707328796
+        }
+      ],
+      "scope": [
+        "6",
+        "39",
+        "45"
+      ],
+      "term": "revmeta:claimsContributionType.ResourceContribution",
+      "variant_id": "claimsContributionType.ResourceContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "6#3",
+          "document_id": "6",
+          "score": 0.5375964045524597
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.52066969871521
+        },
+        {
+          "chunk_id": "45#5",
+          "document_id": "45",
+          "score": 0.5073882937431335
+        }
+      ],
+      "scope": [
+        "6",
+        "39",
+        "45"
+      ],
+      "term": "revmeta:claimsContributionType.ResourceContribution",
+      "variant_id": "claimsContributionType.ResourceContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "6#21",
+          "document_id": "6",
+          "score": 0.5586650371551514
+        },
+        {
+          "chunk_id": "39#49",
+          "document_id": "39",
+          "score": 0.5581674575805664
+        },
+        {
+          "chunk_id": "45#5",
+          "document_id": "45",
+          "score": 0.5260712504386902
+        }
+      ],
+      "scope": [
+        "6",
+        "39",
+        "45"
+      ],
+      "term": "revmeta:claimsContributionType.ResourceContribution",
+      "variant_id": "claimsContributionType.ResourceContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.5933166146278381
+        },
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.584140419960022
+        },
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.5023422241210938
+        }
+      ],
+      "scope": [
+        "4",
+        "49",
+        "50"
+      ],
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution",
+      "variant_id": "claimsContributionType.ArgumentativeContribution.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.6183295845985413
+        },
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5819042325019836
+        },
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.5192604660987854
+        }
+      ],
+      "scope": [
+        "4",
+        "49",
+        "50"
+      ],
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution",
+      "variant_id": "claimsContributionType.ArgumentativeContribution.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6060150265693665
+        },
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5683823823928833
+        },
+        {
+          "chunk_id": "49#4",
+          "document_id": "49",
+          "score": 0.5607473254203796
+        }
+      ],
+      "scope": [
+        "4",
+        "49",
+        "50"
+      ],
+      "term": "revmeta:claimsContributionType.ArgumentativeContribution",
+      "variant_id": "claimsContributionType.ArgumentativeContribution.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "43#39",
+          "document_id": "43",
+          "score": 0.5387739539146423
+        },
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5316599607467651
+        },
+        {
+          "chunk_id": "56#32",
+          "document_id": "56",
+          "score": 0.5147083401679993
+        }
+      ],
+      "scope": [
+        "6",
+        "43",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact",
+      "variant_id": "producesOutputArtifact.ConceptualModelArtifact.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5499008893966675
+        },
+        {
+          "chunk_id": "43#8",
+          "document_id": "43",
+          "score": 0.5244483351707458
+        },
+        {
+          "chunk_id": "56#4",
+          "document_id": "56",
+          "score": 0.5242104530334473
+        }
+      ],
+      "scope": [
+        "6",
+        "43",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact",
+      "variant_id": "producesOutputArtifact.ConceptualModelArtifact.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5200154185295105
+        },
+        {
+          "chunk_id": "43#9",
+          "document_id": "43",
+          "score": 0.49420297145843506
+        },
+        {
+          "chunk_id": "56#4",
+          "document_id": "56",
+          "score": 0.47989383339881897
+        }
+      ],
+      "scope": [
+        "6",
+        "43",
+        "56"
+      ],
+      "term": "revmeta:producesOutputArtifact.ConceptualModelArtifact",
+      "variant_id": "producesOutputArtifact.ConceptualModelArtifact.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "51#43",
+          "document_id": "51",
+          "score": 0.5570435523986816
+        },
+        {
+          "chunk_id": "52#43",
+          "document_id": "52",
+          "score": 0.5230140686035156
+        },
+        {
+          "chunk_id": "42#4",
+          "document_id": "42",
+          "score": 0.5212925672531128
+        }
+      ],
+      "scope": [
+        "42",
+        "51",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.DesignArtifact",
+      "variant_id": "producesOutputArtifact.DesignArtifact.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "42#4",
+          "document_id": "42",
+          "score": 0.538361668586731
+        },
+        {
+          "chunk_id": "51#68",
+          "document_id": "51",
+          "score": 0.5254955291748047
+        },
+        {
+          "chunk_id": "52#7",
+          "document_id": "52",
+          "score": 0.5203126668930054
+        }
+      ],
+      "scope": [
+        "42",
+        "51",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.DesignArtifact",
+      "variant_id": "producesOutputArtifact.DesignArtifact.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "51#68",
+          "document_id": "51",
+          "score": 0.5606213212013245
+        },
+        {
+          "chunk_id": "42#5",
+          "document_id": "42",
+          "score": 0.5426961779594421
+        },
+        {
+          "chunk_id": "52#7",
+          "document_id": "52",
+          "score": 0.4757547378540039
+        }
+      ],
+      "scope": [
+        "42",
+        "51",
+        "52"
+      ],
+      "term": "revmeta:producesOutputArtifact.DesignArtifact",
+      "variant_id": "producesOutputArtifact.DesignArtifact.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "54#77",
+          "document_id": "54",
+          "score": 0.6006908416748047
+        },
+        {
+          "chunk_id": "76#19",
+          "document_id": "76",
+          "score": 0.5824806690216064
+        },
+        {
+          "chunk_id": "6#13",
+          "document_id": "6",
+          "score": 0.5512621998786926
+        }
+      ],
+      "scope": [
+        "6",
+        "54",
+        "76"
+      ],
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact",
+      "variant_id": "producesOutputArtifact.BenchmarkArtifact.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "54#77",
+          "document_id": "54",
+          "score": 0.6289408206939697
+        },
+        {
+          "chunk_id": "6#13",
+          "document_id": "6",
+          "score": 0.5890650749206543
+        },
+        {
+          "chunk_id": "76#35",
+          "document_id": "76",
+          "score": 0.5483758449554443
+        }
+      ],
+      "scope": [
+        "6",
+        "54",
+        "76"
+      ],
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact",
+      "variant_id": "producesOutputArtifact.BenchmarkArtifact.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "54#77",
+          "document_id": "54",
+          "score": 0.590798020362854
+        },
+        {
+          "chunk_id": "76#35",
+          "document_id": "76",
+          "score": 0.562670111656189
+        },
+        {
+          "chunk_id": "6#13",
+          "document_id": "6",
+          "score": 0.5616432428359985
+        }
+      ],
+      "scope": [
+        "6",
+        "54",
+        "76"
+      ],
+      "term": "revmeta:producesOutputArtifact.BenchmarkArtifact",
+      "variant_id": "producesOutputArtifact.BenchmarkArtifact.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#35",
+          "document_id": "57",
+          "score": 0.551641583442688
+        },
+        {
+          "chunk_id": "56#7",
+          "document_id": "56",
+          "score": 0.5475459694862366
+        },
+        {
+          "chunk_id": "5#46",
+          "document_id": "5",
+          "score": 0.5374248027801514
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "57"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchResource",
+      "variant_id": "producesOutputArtifact.ResearchResource.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#35",
+          "document_id": "57",
+          "score": 0.5725943446159363
+        },
+        {
+          "chunk_id": "56#7",
+          "document_id": "56",
+          "score": 0.5505729913711548
+        },
+        {
+          "chunk_id": "5#45",
+          "document_id": "5",
+          "score": 0.5385528206825256
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "57"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchResource",
+      "variant_id": "producesOutputArtifact.ResearchResource.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "57#35",
+          "document_id": "57",
+          "score": 0.5549854636192322
+        },
+        {
+          "chunk_id": "5#38",
+          "document_id": "5",
+          "score": 0.530285120010376
+        },
+        {
+          "chunk_id": "56#7",
+          "document_id": "56",
+          "score": 0.5229900479316711
+        }
+      ],
+      "scope": [
+        "5",
+        "56",
+        "57"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchResource",
+      "variant_id": "producesOutputArtifact.ResearchResource.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "6#3",
+          "document_id": "6",
+          "score": 0.549338161945343
+        },
+        {
+          "chunk_id": "58#35",
+          "document_id": "58",
+          "score": 0.5363624095916748
+        },
+        {
+          "chunk_id": "59#7",
+          "document_id": "59",
+          "score": 0.5092253088951111
+        }
+      ],
+      "scope": [
+        "6",
+        "58",
+        "59"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda",
+      "variant_id": "producesOutputArtifact.ResearchAgenda.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "6#5",
+          "document_id": "6",
+          "score": 0.5623723268508911
+        },
+        {
+          "chunk_id": "58#10",
+          "document_id": "58",
+          "score": 0.542976975440979
+        },
+        {
+          "chunk_id": "59#11",
+          "document_id": "59",
+          "score": 0.5076058506965637
+        }
+      ],
+      "scope": [
+        "6",
+        "58",
+        "59"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda",
+      "variant_id": "producesOutputArtifact.ResearchAgenda.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "58#42",
+          "document_id": "58",
+          "score": 0.5677494406700134
+        },
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5632687211036682
+        },
+        {
+          "chunk_id": "59#10",
+          "document_id": "59",
+          "score": 0.5519375801086426
+        }
+      ],
+      "scope": [
+        "6",
+        "58",
+        "59"
+      ],
+      "term": "revmeta:producesOutputArtifact.ResearchAgenda",
+      "variant_id": "producesOutputArtifact.ResearchAgenda.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.6115355491638184
+        },
+        {
+          "chunk_id": "78#4",
+          "document_id": "78",
+          "score": 0.5799863338470459
+        },
+        {
+          "chunk_id": "61#24",
+          "document_id": "61",
+          "score": 0.48458123207092285
+        }
+      ],
+      "scope": [
+        "4",
+        "61",
+        "78"
+      ],
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.NarrativeReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6267529129981995
+        },
+        {
+          "chunk_id": "78#6",
+          "document_id": "78",
+          "score": 0.5789674520492554
+        },
+        {
+          "chunk_id": "61#72",
+          "document_id": "61",
+          "score": 0.4609321653842926
+        }
+      ],
+      "scope": [
+        "4",
+        "61",
+        "78"
+      ],
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.NarrativeReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.5936135649681091
+        },
+        {
+          "chunk_id": "78#23",
+          "document_id": "78",
+          "score": 0.5590797662734985
+        },
+        {
+          "chunk_id": "61#72",
+          "document_id": "61",
+          "score": 0.4671427309513092
+        }
+      ],
+      "scope": [
+        "4",
+        "61",
+        "78"
+      ],
+      "term": "revmeta:hasReviewDesign.NarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.NarrativeReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "71#3",
+          "document_id": "71",
+          "score": 0.6393371820449829
+        },
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.6355409622192383
+        },
+        {
+          "chunk_id": "63#8",
+          "document_id": "63",
+          "score": 0.5419881343841553
+        }
+      ],
+      "scope": [
+        "4",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign",
+      "variant_id": "hasReviewDesign.IntegrativeReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "71#3",
+          "document_id": "71",
+          "score": 0.6624106764793396
+        },
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.6314123868942261
+        },
+        {
+          "chunk_id": "63#8",
+          "document_id": "63",
+          "score": 0.5674103498458862
+        }
+      ],
+      "scope": [
+        "4",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign",
+      "variant_id": "hasReviewDesign.IntegrativeReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "71#3",
+          "document_id": "71",
+          "score": 0.6647833585739136
+        },
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.6279416084289551
+        },
+        {
+          "chunk_id": "63#8",
+          "document_id": "63",
+          "score": 0.5606765151023865
+        }
+      ],
+      "scope": [
+        "4",
+        "63",
+        "71"
+      ],
+      "term": "revmeta:hasReviewDesign.IntegrativeReviewDesign",
+      "variant_id": "hasReviewDesign.IntegrativeReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "9#6",
+          "document_id": "9",
+          "score": 0.5865165591239929
+        },
+        {
+          "chunk_id": "64#13",
+          "document_id": "64",
+          "score": 0.5595046877861023
+        },
+        {
+          "chunk_id": "6#15",
+          "document_id": "6",
+          "score": 0.5339385867118835
+        }
+      ],
+      "scope": [
+        "6",
+        "9",
+        "64"
+      ],
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign",
+      "variant_id": "hasReviewDesign.QualitativeEvidenceSynthesisDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "9#3",
+          "document_id": "9",
+          "score": 0.5735906958580017
+        },
+        {
+          "chunk_id": "64#59",
+          "document_id": "64",
+          "score": 0.568606436252594
+        },
+        {
+          "chunk_id": "6#15",
+          "document_id": "6",
+          "score": 0.5431845188140869
+        }
+      ],
+      "scope": [
+        "6",
+        "9",
+        "64"
+      ],
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign",
+      "variant_id": "hasReviewDesign.QualitativeEvidenceSynthesisDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "64#59",
+          "document_id": "64",
+          "score": 0.5731465816497803
+        },
+        {
+          "chunk_id": "9#3",
+          "document_id": "9",
+          "score": 0.5609024167060852
+        },
+        {
+          "chunk_id": "6#15",
+          "document_id": "6",
+          "score": 0.5176364779472351
+        }
+      ],
+      "scope": [
+        "6",
+        "9",
+        "64"
+      ],
+      "term": "revmeta:hasReviewDesign.QualitativeEvidenceSynthesisDesign",
+      "variant_id": "hasReviewDesign.QualitativeEvidenceSynthesisDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "77#30",
+          "document_id": "77",
+          "score": 0.625311553478241
+        },
+        {
+          "chunk_id": "65#5",
+          "document_id": "65",
+          "score": 0.5351287126541138
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.4454140067100525
+        }
+      ],
+      "scope": [
+        "20",
+        "65",
+        "77"
+      ],
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign",
+      "variant_id": "hasReviewDesign.RealistReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "77#30",
+          "document_id": "77",
+          "score": 0.6532040238380432
+        },
+        {
+          "chunk_id": "65#12",
+          "document_id": "65",
+          "score": 0.5539448261260986
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.4836002290248871
+        }
+      ],
+      "scope": [
+        "20",
+        "65",
+        "77"
+      ],
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign",
+      "variant_id": "hasReviewDesign.RealistReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "77#30",
+          "document_id": "77",
+          "score": 0.6621078848838806
+        },
+        {
+          "chunk_id": "65#12",
+          "document_id": "65",
+          "score": 0.5667222738265991
+        },
+        {
+          "chunk_id": "20#3",
+          "document_id": "20",
+          "score": 0.5068307518959045
+        }
+      ],
+      "scope": [
+        "20",
+        "65",
+        "77"
+      ],
+      "term": "revmeta:hasReviewDesign.RealistReviewDesign",
+      "variant_id": "hasReviewDesign.RealistReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.7254847288131714
+        },
+        {
+          "chunk_id": "66#11",
+          "document_id": "66",
+          "score": 0.5821695923805237
+        },
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5452061295509338
+        }
+      ],
+      "scope": [
+        "4",
+        "6",
+        "66"
+      ],
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.MetaNarrativeReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.7368293404579163
+        },
+        {
+          "chunk_id": "66#11",
+          "document_id": "66",
+          "score": 0.5844724178314209
+        },
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.532866895198822
+        }
+      ],
+      "scope": [
+        "4",
+        "6",
+        "66"
+      ],
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.MetaNarrativeReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.7324628233909607
+        },
+        {
+          "chunk_id": "66#11",
+          "document_id": "66",
+          "score": 0.6023305654525757
+        },
+        {
+          "chunk_id": "6#7",
+          "document_id": "6",
+          "score": 0.5376619100570679
+        }
+      ],
+      "scope": [
+        "4",
+        "6",
+        "66"
+      ],
+      "term": "revmeta:hasReviewDesign.MetaNarrativeReviewDesign",
+      "variant_id": "hasReviewDesign.MetaNarrativeReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6027579307556152
+        },
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5811039209365845
+        },
+        {
+          "chunk_id": "5#38",
+          "document_id": "5",
+          "score": 0.5495777130126953
+        }
+      ],
+      "scope": [
+        "1",
+        "4",
+        "5"
+      ],
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign",
+      "variant_id": "hasReviewDesign.UmbrellaReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.6497452259063721
+        },
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5616185069084167
+        },
+        {
+          "chunk_id": "5#46",
+          "document_id": "5",
+          "score": 0.5535902976989746
+        }
+      ],
+      "scope": [
+        "1",
+        "4",
+        "5"
+      ],
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign",
+      "variant_id": "hasReviewDesign.UmbrellaReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.5854820609092712
+        },
+        {
+          "chunk_id": "1#32",
+          "document_id": "1",
+          "score": 0.5730739831924438
+        },
+        {
+          "chunk_id": "5#46",
+          "document_id": "5",
+          "score": 0.5572600364685059
+        }
+      ],
+      "scope": [
+        "1",
+        "4",
+        "5"
+      ],
+      "term": "revmeta:hasReviewDesign.UmbrellaReviewDesign",
+      "variant_id": "hasReviewDesign.UmbrellaReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "5#38",
+          "document_id": "5",
+          "score": 0.5639453530311584
+        },
+        {
+          "chunk_id": "79#9",
+          "document_id": "79",
+          "score": 0.5383456349372864
+        },
+        {
+          "chunk_id": "45#7",
+          "document_id": "45",
+          "score": 0.5007724165916443
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "79"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign",
+      "variant_id": "hasReviewDesign.SystematizedReviewDesign.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "5#46",
+          "document_id": "5",
+          "score": 0.5620310306549072
+        },
+        {
+          "chunk_id": "79#9",
+          "document_id": "79",
+          "score": 0.5376123785972595
+        },
+        {
+          "chunk_id": "45#31",
+          "document_id": "45",
+          "score": 0.5046302080154419
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "79"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign",
+      "variant_id": "hasReviewDesign.SystematizedReviewDesign.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "5#5",
+          "document_id": "5",
+          "score": 0.5418065786361694
+        },
+        {
+          "chunk_id": "79#9",
+          "document_id": "79",
+          "score": 0.5205836892127991
+        },
+        {
+          "chunk_id": "45#7",
+          "document_id": "45",
+          "score": 0.48636701703071594
+        }
+      ],
+      "scope": [
+        "5",
+        "45",
+        "79"
+      ],
+      "term": "revmeta:hasReviewDesign.SystematizedReviewDesign",
+      "variant_id": "hasReviewDesign.SystematizedReviewDesign.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#11",
+          "document_id": "50",
+          "score": 0.5215753316879272
+        },
+        {
+          "chunk_id": "2#14",
+          "document_id": "2",
+          "score": 0.5108965039253235
+        },
+        {
+          "chunk_id": "43#17",
+          "document_id": "43",
+          "score": 0.4756053686141968
+        }
+      ],
+      "scope": [
+        "2",
+        "43",
+        "50"
+      ],
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction",
+      "variant_id": "hasPublicationFunction.StateOfTheArtFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#22",
+          "document_id": "50",
+          "score": 0.5339064598083496
+        },
+        {
+          "chunk_id": "2#15",
+          "document_id": "2",
+          "score": 0.5297738909721375
+        },
+        {
+          "chunk_id": "43#20",
+          "document_id": "43",
+          "score": 0.46775275468826294
+        }
+      ],
+      "scope": [
+        "2",
+        "43",
+        "50"
+      ],
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction",
+      "variant_id": "hasPublicationFunction.StateOfTheArtFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "50#21",
+          "document_id": "50",
+          "score": 0.5452750325202942
+        },
+        {
+          "chunk_id": "2#32",
+          "document_id": "2",
+          "score": 0.5323454737663269
+        },
+        {
+          "chunk_id": "43#34",
+          "document_id": "43",
+          "score": 0.5228242874145508
+        }
+      ],
+      "scope": [
+        "2",
+        "43",
+        "50"
+      ],
+      "term": "revmeta:hasPublicationFunction.StateOfTheArtFunction",
+      "variant_id": "hasPublicationFunction.StateOfTheArtFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.5409792065620422
+        },
+        {
+          "chunk_id": "51#68",
+          "document_id": "51",
+          "score": 0.515576958656311
+        },
+        {
+          "chunk_id": "37#105",
+          "document_id": "37",
+          "score": 0.4943836033344269
+        }
+      ],
+      "scope": [
+        "37",
+        "49",
+        "51"
+      ],
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction",
+      "variant_id": "hasPublicationFunction.CriticalSynthesisFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.5566158294677734
+        },
+        {
+          "chunk_id": "51#68",
+          "document_id": "51",
+          "score": 0.5275242328643799
+        },
+        {
+          "chunk_id": "37#5",
+          "document_id": "37",
+          "score": 0.5045192837715149
+        }
+      ],
+      "scope": [
+        "37",
+        "49",
+        "51"
+      ],
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction",
+      "variant_id": "hasPublicationFunction.CriticalSynthesisFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "49#4",
+          "document_id": "49",
+          "score": 0.6007019877433777
+        },
+        {
+          "chunk_id": "51#53",
+          "document_id": "51",
+          "score": 0.5800004005432129
+        },
+        {
+          "chunk_id": "37#72",
+          "document_id": "37",
+          "score": 0.5681004524230957
+        }
+      ],
+      "scope": [
+        "37",
+        "49",
+        "51"
+      ],
+      "term": "revmeta:hasPublicationFunction.CriticalSynthesisFunction",
+      "variant_id": "hasPublicationFunction.CriticalSynthesisFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "52#7",
+          "document_id": "52",
+          "score": 0.5180159211158752
+        },
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.46359461545944214
+        },
+        {
+          "chunk_id": "75#0",
+          "document_id": "75",
+          "score": 0.4535970091819763
+        }
+      ],
+      "scope": [
+        "49",
+        "52",
+        "75"
+      ],
+      "term": "revmeta:hasPublicationFunction.TutorialFunction",
+      "variant_id": "hasPublicationFunction.TutorialFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "52#7",
+          "document_id": "52",
+          "score": 0.5285765528678894
+        },
+        {
+          "chunk_id": "49#4",
+          "document_id": "49",
+          "score": 0.4769488573074341
+        },
+        {
+          "chunk_id": "75#0",
+          "document_id": "75",
+          "score": 0.4623222053050995
+        }
+      ],
+      "scope": [
+        "49",
+        "52",
+        "75"
+      ],
+      "term": "revmeta:hasPublicationFunction.TutorialFunction",
+      "variant_id": "hasPublicationFunction.TutorialFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "52#7",
+          "document_id": "52",
+          "score": 0.533922553062439
+        },
+        {
+          "chunk_id": "49#26",
+          "document_id": "49",
+          "score": 0.4778990149497986
+        },
+        {
+          "chunk_id": "75#1",
+          "document_id": "75",
+          "score": 0.45307669043540955
+        }
+      ],
+      "scope": [
+        "49",
+        "52",
+        "75"
+      ],
+      "term": "revmeta:hasPublicationFunction.TutorialFunction",
+      "variant_id": "hasPublicationFunction.TutorialFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.4921833574771881
+        },
+        {
+          "chunk_id": "58#10",
+          "document_id": "58",
+          "score": 0.47569242119789124
+        },
+        {
+          "chunk_id": "43#56",
+          "document_id": "43",
+          "score": 0.4667956829071045
+        }
+      ],
+      "scope": [
+        "43",
+        "56",
+        "58"
+      ],
+      "term": "revmeta:hasPublicationFunction.PositionFunction",
+      "variant_id": "hasPublicationFunction.PositionFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5054523348808289
+        },
+        {
+          "chunk_id": "43#20",
+          "document_id": "43",
+          "score": 0.48700690269470215
+        },
+        {
+          "chunk_id": "58#42",
+          "document_id": "58",
+          "score": 0.47546103596687317
+        }
+      ],
+      "scope": [
+        "43",
+        "56",
+        "58"
+      ],
+      "term": "revmeta:hasPublicationFunction.PositionFunction",
+      "variant_id": "hasPublicationFunction.PositionFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.509864330291748
+        },
+        {
+          "chunk_id": "43#20",
+          "document_id": "43",
+          "score": 0.5003681182861328
+        },
+        {
+          "chunk_id": "58#10",
+          "document_id": "58",
+          "score": 0.49196380376815796
+        }
+      ],
+      "scope": [
+        "43",
+        "56",
+        "58"
+      ],
+      "term": "revmeta:hasPublicationFunction.PositionFunction",
+      "variant_id": "hasPublicationFunction.PositionFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#4",
+          "document_id": "4",
+          "score": 0.577651858329773
+        },
+        {
+          "chunk_id": "54#77",
+          "document_id": "54",
+          "score": 0.5276746153831482
+        },
+        {
+          "chunk_id": "62#15",
+          "document_id": "62",
+          "score": 0.49533072113990784
+        }
+      ],
+      "scope": [
+        "4",
+        "54",
+        "62"
+      ],
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction",
+      "variant_id": "hasPublicationFunction.PerspectiveFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#6",
+          "document_id": "4",
+          "score": 0.5925389528274536
+        },
+        {
+          "chunk_id": "54#16",
+          "document_id": "54",
+          "score": 0.5540407299995422
+        },
+        {
+          "chunk_id": "62#23",
+          "document_id": "62",
+          "score": 0.5222874879837036
+        }
+      ],
+      "scope": [
+        "4",
+        "54",
+        "62"
+      ],
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction",
+      "variant_id": "hasPublicationFunction.PerspectiveFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "4#49",
+          "document_id": "4",
+          "score": 0.574871838092804
+        },
+        {
+          "chunk_id": "54#16",
+          "document_id": "54",
+          "score": 0.5437158346176147
+        },
+        {
+          "chunk_id": "62#23",
+          "document_id": "62",
+          "score": 0.5407893657684326
+        }
+      ],
+      "scope": [
+        "4",
+        "54",
+        "62"
+      ],
+      "term": "revmeta:hasPublicationFunction.PerspectiveFunction",
+      "variant_id": "hasPublicationFunction.PerspectiveFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "17#11",
+          "document_id": "17",
+          "score": 0.5046324729919434
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.5029277205467224
+        },
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.49647706747055054
+        }
+      ],
+      "scope": [
+        "17",
+        "49",
+        "56"
+      ],
+      "term": "revmeta:hasPublicationFunction.VisionFunction",
+      "variant_id": "hasPublicationFunction.VisionFunction.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "49#2",
+          "document_id": "49",
+          "score": 0.5659371018409729
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.49919968843460083
+        },
+        {
+          "chunk_id": "17#2",
+          "document_id": "17",
+          "score": 0.49611324071884155
+        }
+      ],
+      "scope": [
+        "17",
+        "49",
+        "56"
+      ],
+      "term": "revmeta:hasPublicationFunction.VisionFunction",
+      "variant_id": "hasPublicationFunction.VisionFunction.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "17#2",
+          "document_id": "17",
+          "score": 0.5351870656013489
+        },
+        {
+          "chunk_id": "49#24",
+          "document_id": "49",
+          "score": 0.4578690230846405
+        },
+        {
+          "chunk_id": "56#1",
+          "document_id": "56",
+          "score": 0.4541068375110626
+        }
+      ],
+      "scope": [
+        "17",
+        "49",
+        "56"
+      ],
+      "term": "revmeta:hasPublicationFunction.VisionFunction",
+      "variant_id": "hasPublicationFunction.VisionFunction.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "55#4",
+          "document_id": "55",
+          "score": 0.6072653532028198
+        },
+        {
+          "chunk_id": "59#10",
+          "document_id": "59",
+          "score": 0.5855411887168884
+        },
+        {
+          "chunk_id": "45#5",
+          "document_id": "45",
+          "score": 0.5753299593925476
+        }
+      ],
+      "scope": [
+        "45",
+        "55",
+        "59"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicLiteratureCorpus.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "59#10",
+          "document_id": "59",
+          "score": 0.6330767869949341
+        },
+        {
+          "chunk_id": "55#52",
+          "document_id": "55",
+          "score": 0.5992388129234314
+        },
+        {
+          "chunk_id": "45#7",
+          "document_id": "45",
+          "score": 0.5676264762878418
+        }
+      ],
+      "scope": [
+        "45",
+        "55",
+        "59"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicLiteratureCorpus.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "59#10",
+          "document_id": "59",
+          "score": 0.5982310175895691
+        },
+        {
+          "chunk_id": "55#50",
+          "document_id": "55",
+          "score": 0.5788387060165405
+        },
+        {
+          "chunk_id": "45#5",
+          "document_id": "45",
+          "score": 0.5443387627601624
+        }
+      ],
+      "scope": [
+        "45",
+        "55",
+        "59"
+      ],
+      "term": "revmeta:hasCorpusComposition.AcademicLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.AcademicLiteratureCorpus.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "55#24",
+          "document_id": "55",
+          "score": 0.6007468700408936
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5735617876052856
+        },
+        {
+          "chunk_id": "61#24",
+          "document_id": "61",
+          "score": 0.5407984256744385
+        }
+      ],
+      "scope": [
+        "14",
+        "55",
+        "61"
+      ],
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.GreyLiteratureCorpus.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "55#10",
+          "document_id": "55",
+          "score": 0.5996503233909607
+        },
+        {
+          "chunk_id": "14#37",
+          "document_id": "14",
+          "score": 0.5553275942802429
+        },
+        {
+          "chunk_id": "61#4",
+          "document_id": "61",
+          "score": 0.5181090235710144
+        }
+      ],
+      "scope": [
+        "14",
+        "55",
+        "61"
+      ],
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.GreyLiteratureCorpus.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "55#6",
+          "document_id": "55",
+          "score": 0.5645647644996643
+        },
+        {
+          "chunk_id": "14#23",
+          "document_id": "14",
+          "score": 0.5136992335319519
+        },
+        {
+          "chunk_id": "61#68",
+          "document_id": "61",
+          "score": 0.5068064332008362
+        }
+      ],
+      "scope": [
+        "14",
+        "55",
+        "61"
+      ],
+      "term": "revmeta:hasCorpusComposition.GreyLiteratureCorpus",
+      "variant_id": "hasCorpusComposition.GreyLiteratureCorpus.q3"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "82#51",
+          "document_id": "82",
+          "score": 0.5422115325927734
+        },
+        {
+          "chunk_id": "62#23",
+          "document_id": "62",
+          "score": 0.4953295886516571
+        },
+        {
+          "chunk_id": "50#1",
+          "document_id": "50",
+          "score": 0.460882306098938
+        }
+      ],
+      "scope": [
+        "50",
+        "62",
+        "82"
+      ],
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered",
+      "variant_id": "hasRegistrationStatus.ExplicitlyNotRegistered.q1"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "82#51",
+          "document_id": "82",
+          "score": 0.5152311325073242
+        },
+        {
+          "chunk_id": "62#12",
+          "document_id": "62",
+          "score": 0.4622632563114166
+        },
+        {
+          "chunk_id": "50#1",
+          "document_id": "50",
+          "score": 0.4440888464450836
+        }
+      ],
+      "scope": [
+        "50",
+        "62",
+        "82"
+      ],
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered",
+      "variant_id": "hasRegistrationStatus.ExplicitlyNotRegistered.q2"
+    },
+    {
+      "ranking": [
+        {
+          "chunk_id": "82#51",
+          "document_id": "82",
+          "score": 0.5103360414505005
+        },
+        {
+          "chunk_id": "62#23",
+          "document_id": "62",
+          "score": 0.4542664587497711
+        },
+        {
+          "chunk_id": "50#2",
+          "document_id": "50",
+          "score": 0.4225890338420868
+        }
+      ],
+      "scope": [
+        "50",
+        "62",
+        "82"
+      ],
+      "term": "revmeta:hasRegistrationStatus.ExplicitlyNotRegistered",
+      "variant_id": "hasRegistrationStatus.ExplicitlyNotRegistered.q3"
+    }
+  ],
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "schema_version": 2,
+  "scientific_lock": {
+    "codebook": {
+      "path": "docs/development/semantics/proposals/rev3/revmeta-codebook-102-consolidated-candidate.md",
+      "revision": "ea49afd319532417fbc0ed70b4da10afa5a87a78",
+      "sha256": "4224214fc10ab430502612ad6110114d8ed1e65ca27dd9f7917777f4f7ea627e"
+    },
+    "contract": {
+      "path": "resources/retrieval/experiments/RET-013-scale97-pilot/inputs/engine-contract.json",
+      "revision": "4fe68e84be522c231653dc513cd7547eda9c5a44",
+      "sha256": "3fc5c1c3867986db45972936a4c57bdb9f60603919788c30765feae9eced7f8d"
+    },
+    "registry": {
+      "path": "resources/vocabulary/inputs/registry.json",
+      "revision": "f47f05eea9d4a9e6987e23b051cb103dfb4fb707",
+      "sha256": "352f832524975847b000ef097bcb2da98406791a511b5d6eecbb1491ab6b2e4e"
+    },
+    "vocabulary_version": "0008_revmeta_2; SCALE-97 pinned Rev3 candidate Codebook"
+  },
+  "scoring": "float16 stored vectors upcast to float32; dot product; max over chunks",
+  "variant_warnings": []
+}
