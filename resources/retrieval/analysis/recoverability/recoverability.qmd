@@ -1,0 +1,672 @@
+---
+title: "Can RevMeta concepts be recovered from publication text?"
+subtitle: "A diagnostic study on SCALE-97 — exploratory analysis report"
+format:
+  html:
+    from: markdown-smart-fancy_lists-raw_tex
+    embed-resources: true
+    html-math-method: mathml
+    toc: true
+    toc-location: left
+    toc-depth: 3
+    fig-width: 6.4
+    fig-height: 4.8
+    fig-dpi: 100
+jupyter: python3
+execute:
+  echo: false
+  cache: false
+  daemon: false
+  error: false
+keep-ipynb: false
+---
+
+```{python}
+#| label: load-and-compute
+from pathlib import Path
+import sys
+import subprocess
+import pandas as pd
+from IPython.display import display, Code, Image
+ROOT = next(p for p in (Path.cwd(), *Path.cwd().parents) if (p / 'pyproject.toml').is_file() and (p / 'src/revmeta').is_dir())
+sys.path.insert(0, str(ROOT / 'src'))
+from revmeta.retrieval.analysis.data import load_report_inputs, EXPERIMENT
+from revmeta.retrieval.analysis.report_tables import compute_tables, METHODS, MODEL_IDS, WORDINGS, concept_name, report_facts, design_flow
+from revmeta.retrieval.analysis.report import (display_table, p_value, display_label, figure_png, figure_image,
+    figure1, figure2, figure3, figure4, figure5, figure6, figure7, figure8, figure9, plot_terms, SLUGS)
+from revmeta.retrieval.metrics import expected_random_ap
+CODE_COMMIT = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
+inputs = load_report_inputs(ROOT)
+tables = compute_tables(inputs)
+derived = tables
+pngs = {}
+```
+
+```{python}
+#| label: formatting-and-figures
+import inspect
+```
+
+```{python}
+#| label: facts-and-guards
+F = report_facts(inputs, tables)
+derived['s01-design-flow'] = design_flow(F)
+```
+
+## Summary
+
+**Question.** When two independent profiling runs agree that a RevMeta concept applies to a publication, can a text search that knows only the concept's definition find that publication among a few close alternatives?
+
+**Data.** `{python} F["evaluable"]` RevMeta concepts, each with one agreed publication and `{python} F["judged_min"]` or `{python} F["judged_max"]` candidate publications in total, from the SCALE-97 profiling study of `{python} F["pdfs"]` publications; three queries per concept written from the definition; three retrieval methods (BM25, Qwen3, bge-m3).
+
+**Findings.**
+
+- All three methods achieve a higher mean AP than a random order of the judged publications: mean AP `{python} F["ap_bm25"]` (BM25), `{python} F["ap_qwen"]` (Qwen3) and `{python} F["ap_bge"]` (bge-m3), against `{python} F["random_ap"]` for a random order, a difference of `{python} F["d_min"]` to `{python} F["d_max"]`.
+- The advantage is clearest for BM25 and holds in both checks for bge-m3; for Qwen3 the evidence is mixed (Section 5).
+- No systematic effect of query wording was shown. The embedding methods more often keep the agreed positive at the same position across the three wordings; with BM25 its position changes for `{python} F["unstable_bm25"]` of `{python} F["evaluable"]` concepts (Section 6).
+- Recovery is concept-specific: depending on the method, the agreed publication is ranked first for every query in `{python} F["strict_min"]` to `{python} F["strict_max"]` of `{python} F["evaluable"]` concepts, and for every query with every method in `{python} F["strict_all"]` (Section 7).
+- Only `{python} F["evaluable"]` of `{python} F["scale_concepts"]` concepts could be evaluated. For `{python} F["fate_rejected"]` of the other `{python} F["not_evaluable"]`, the publication planned as the match was rejected by the structural validator in at least one profiling run (Section 4).
+
+**What this means.** Text retrieval reproduces the distinctions RevMeta encodes only in part. This indicates potential complementarity between explicit concept assignments and text search. It does not show that the assignments are correct or that they help searchers (Section 9).
+
+All statistical analyses are exploratory: they were chosen after the overall results were seen.
+
+## 1. Why this study
+
+RevMeta describes review publications with controlled concepts: what kind of review a publication is, what it analyses, what it contributes and what sources it draws on. A natural objection is that such metadata is redundant: if a search engine can already find, for example, scoping reviews from their text, explicit concept assignments add little. If, on the other hand, text retrieval cannot reliably reproduce these distinctions under the tested conditions, explicit and evidence-linked concept assignments may provide complementary information.
+
+This report applies a diagnostic protocol to that question. Retrieval serves as a probe of recoverability: we do not evaluate search engines, and we do not compare them with each other.
+
+**Questions**
+
+- **RQ1.** Do retrieval methods achieve a higher mean AP for the publication assigned to a concept than a random order would?
+- **RQ2.** Does the wording of the query (definition, paraphrase or plain language) change the result?
+- **RQ3.** Which concept assignments are recovered consistently, and which are not?
+
+Experiments 1–3 (Sections 5–7) address RQ1–RQ3 in turn. The query formulations are labelled q1–q3 (definition, paraphrase, plain language) and are distinct from the research questions.
+
+**Status of the analyses.** The data, queries and retrieval settings were frozen on 2026-12-03, before the retrieval run. The statistical analyses were chosen after the overall results were seen and are exploratory. Appendix D records the plan and every later change.
+
+## 2. What was done
+
+Figure 1 shows the path from the vocabulary to the scored rankings.
+
+1. **Concepts and publications.** The RevMeta vocabulary has `{python} F["vocab_concepts"]` concepts in `{python} F["vocab_facets"]` facets. SCALE-97, an earlier profiling study, covered `{python} F["scale_concepts"]` of them in `{python} F["scale_facets"]` facets on `{python} F["pdfs"]` publications; the other `{python} F["uncovered_concepts"]` concepts, in `{python} F["uncovered_facets"]` facets, were not part of it. For each concept SCALE-97 planned three publications: a *matched* publication expected to have the concept, a *boundary* publication close to it and a *contrast* publication, giving `{python} F["pairs"]` concept–publication pairs in total.
+2. **Reference.** Two independent profiling series, run with language models from two different families, decided for every pair whether the concept applies. A pair enters the reference only when both series agree and both outputs passed validation. This gives `{python} F["pos"]` *agreed positives* and `{python} F["nonpos"]` *consensus non-candidates*. `{python} F["excluded"]` pairs were excluded: `{python} F["rejected"]` rejected by the structural validator, `{python} F["discordant"]` on which the series disagreed and `{python} F["unresolved"]` unresolved.
+3. **Evaluable concepts.** A concept can be scored only if it has at least one agreed positive and one consensus non-candidate. This holds for `{python} F["evaluable"]` concepts in `{python} F["evaluable_facets"]` facets. Each has exactly one agreed positive and `{python} F["judged_min"]` or `{python} F["judged_max"]` judged publications in total.
+4. **Queries.** Each concept has three queries, written before any retrieval. The first is the vocabulary definition itself; the paraphrase and the plain-language version were produced by a language model with a fixed prompt that received only the definition. No query author saw profiles, rankings or results.
+5. **Retrieval.** Each query was run with three methods: BM25 (lexical matching), Qwen3-Embedding-0.6B (dense embeddings, primary) and bge-m3 (dense embeddings, sensitivity check). Each method ranked the concept's three planned publications by their extracted text; only the judged publications are scored. This gives `{python} F["rankings"]` rankings.
+6. **Score.** Each ranking is scored by average precision (AP) and compared with the AP that a random order would obtain on the same publications (Section 3).
+
+**Figure 1.** From the vocabulary to the scored rankings
+
+```{python}
+#| label: figure-1
+pngs[SLUGS[0]] = figure_png(figure1(tables['s01-design-flow'], F))
+display(figure_image(pngs[SLUGS[0]], alt='Flow diagram connecting the vocabulary, planned concept-publication pairs, reference classes, evaluable scope, queries, methods and AP scoring.'))
+```
+
+How to read: each box is one step; numbers are counts at that step. The scored part of the study is the lower row.
+
+**Key terms**
+
+- **Concept:** a controlled RevMeta category, for example *Scoping review design*. Concepts are grouped into **facets**, for example *Review design*.
+- **Agreed positive:** a publication that both profiling series assigned to the concept.
+- **Consensus non-candidate:** a publication that both series examined for the concept and did not assign to it. It is not verified to lack the characteristic; both series agree that it does not qualify.
+- **Judged publications:** the agreed positive and the consensus non-candidates of a concept; only these are scored.
+- **AP (average precision):** with one agreed positive, 1 divided by its position among the judged publications.
+- **Random-order AP:** the AP expected if the judged publications were put in a random order.
+- **Reference:** the set of agreed positives and consensus non-candidates. It comes from language-model profiles, not from human experts.
+
+## 3. A worked example: Scoping review design
+
+The concept *Scoping review design* (facet *Review design*) has three judged publications: D`{python} F["ex_pos"]`, the matched publication and its agreed positive; D`{python} F["ex_boundary"]`, the boundary publication; and D`{python} F["ex_contrast"]`, the contrast publication. Both series agree that D`{python} F["ex_boundary"]` and D`{python} F["ex_contrast"]` are consensus non-candidates. The table lists the three queries, and Figure 2 shows where each method placed D`{python} F["ex_pos"]` for each of them.
+
+Table. The three queries for *Scoping review design*.
+
+```{python}
+#| label: example-queries
+display(display_table(pd.DataFrame({'Wording': WORDINGS, 'Query': [F['q1_text'], F['q2_text'], F['q3_text']]}), 'example-queries'))
+```
+
+**Figure 2.** Worked example: where each method placed the agreed positive of *Scoping review design*
+
+```{python}
+#| label: figure-2
+pngs[SLUGS[1]] = figure_png(figure2(tables['s03-example-positions'], F))
+display(figure_image(pngs[SLUGS[1]], alt='Panels for BM25, Qwen3 and bge-m3 show where the agreed-positive Scoping review design publication appears for each query wording; the positive is highlighted.'))
+```
+
+How to read: the coloured box is the publication both series assigned to the concept; higher is better.
+
+**How a ranking is scored.** With a single agreed positive, AP is 1 divided by the position of that positive among the judged publications: 1.00 at position 1, 0.50 at position 2 and 0.33 at position 3. The order of the non-candidates does not matter. A concept's score for a method is the mean AP over its three queries.
+
+**The random reference.** If n judged publications with one positive are put in a random order, the expected AP is H_n / n, where H_n = 1 + 1/2 + … + 1/n. This is `{python} F["rand3"]` for three judged publications and `{python} F["rand2"]` for two. Every concept is compared with its own random value. Appendix B gives the general formula.
+
+**Three criteria per concept.** *Strict*: the agreed positive is first for all three queries. *Lenient*: it is first for at least two. *Definition query first*: it is first for the definition query, whatever the other two queries return.
+
+**In the example**, BM25 places D`{python} F["ex_pos"]` at positions `{python} F["ex_pos_bm25"]` (definition, paraphrase, plain language), a mean AP of `{python} F["ex_ap_bm25"]`, below the random value of `{python} F["ex_rand"]`; it meets none of the criteria. Qwen3 places it first for all three queries (mean AP `{python} F["ex_ap_qwen"]`; Strict). bge-m3 places it at positions `{python} F["ex_pos_bge"]` (mean AP `{python} F["ex_ap_bge"]`; Lenient, but not Definition query first).
+
+## 4. How many concepts could be tested
+
+Of the `{python} F["scale_concepts"]` SCALE-97 concepts, `{python} F["evaluable"]` could be evaluated. The other `{python} F["not_evaluable"]` lack an agreed positive (`{python} F["no_pos"]`) or a consensus non-candidate (`{python} F["no_nonpos"]`). To see why, Figure 3 follows the publication that SCALE-97 planned as the match for each non-evaluable concept.
+
+**Figure 3.** Why `{python} F["not_evaluable"]` concepts could not be evaluated: what happened to the planned matched publication
+
+```{python}
+#| label: figure-3
+pngs[SLUGS[2]] = figure_png(figure3(tables['s04e-matched-fate-counts'], F))
+display(figure_image(pngs[SLUGS[2]], alt='Horizontal bars show the fate of the planned matched publication for non-evaluable concepts, with structural rejection as the largest category.'))
+```
+
+How to read: each concept is counted once, by the fate of its planned matched publication.
+
+For `{python} F["fate_rejected"]` of the `{python} F["not_evaluable"]` concepts, the matched publication was rejected by the structural validator in at least one series. In SCALE-97 every rejected output, in both series, failed the same check, reported as “`{python} F["rule_error"]`” (`{python} F["rej_A"]` rejected outputs in series A and `{python} F["rej_B"]` in series B). Only `{python} F["fate_discordant"]` concepts were lost because the two series disagreed, and for `{python} F["fate_both_non"]` both series judged that the concept does not apply to its matched publication.
+
+**Reading.** Structural rejection is the dominant observed reason for the missing evaluations. This does not exclude semantic difficulties: a concept whose matched publication was rejected might still have been judged negatively. Relaxing the rule would require re-profiling and would not by itself guarantee that more concepts become evaluable. All results below concern the `{python} F["evaluable"]` evaluable concepts only.
+
+## 5. Experiment 1 — Do the methods recover concepts better than a random order? (RQ1)
+
+**Why.** If the queries carry the meaning of a concept, a retrieval method should rank the agreed positive above the consensus non-candidates more reliably than a random order. If it does not, the experiment provides no clear evidence that the method can recover the distinction under the tested conditions.
+
+**Method.** For each concept and method we take the mean AP over the three queries and subtract the concept's random-order AP. A one-sided Wilcoxon signed-rank test asks whether these `{python} F["evaluable"]` differences are shifted above zero. The test assumes that the differences are distributed symmetrically about their centre, so it is read as a test of a location shift. P-values are Holm-adjusted across the three methods. A 95% bootstrap interval for the mean difference resamples concepts (10,000 resamples).
+
+**Dependence check.** The `{python} F["evaluable"]` agreed positives come from only `{python} F["pos_docs"]` publications, so the concepts are not independent. As a check we average the differences per agreed-positive publication, repeat the test on these `{python} F["pos_docs"]` values and compute a bootstrap interval that resamples publications. The check groups concepts only by their agreed positive; publications that recur as non-candidates still introduce some dependence. The test and the interval answer slightly different questions: the test weights each publication equally, while the interval estimates the concept-level mean with publications resampled as clusters.
+
+**Figure 4.** Experiment 1: mean AP of each method compared with a random order
+
+```{python}
+#| label: figure-4
+pngs[SLUGS[3]] = figure_png(figure4(tables['s07-summary'], F))
+display(figure_image(pngs[SLUGS[3]], alt='Dumbbell chart compares each method mean AP with the random-order reference; the gap is the mean AP advantage.'))
+```
+
+How to read: the gap between the grey and the coloured point is the average advantage over a random order; the x-axis spans the full range of AP.
+
+**Figure 5.** Advantage over a random ranking, with 95% intervals
+
+```{python}
+#| label: figure-5
+pngs[SLUGS[4]] = figure_png(figure5(tables['s07-summary'], F))
+display(figure_image(pngs[SLUGS[4]], alt='Forest plot shows concept-level and publication-cluster intervals for each method AP advantage, alongside Holm-adjusted p-values and a zero reference line.'))
+```
+
+How to read: an interval entirely to the right of the zero line indicates an advantage over a random order; the per-publication row accounts for concepts that share their agreed positive.
+
+Table 1. Experiment 1 per method. Difference: mean AP minus random-order AP, with a 95% bootstrap interval over concepts. Publication level: test and interval over the `{python} F["pos_docs"]` agreed-positive publications.
+
+```{python}
+#| label: table-one
+display(display_table(tables['t1-experiment1'], 'table-one'))
+```
+
+**Result.** Mean AP exceeds the random reference for all three methods: by `{python} F["d_bm25"]` for BM25, `{python} F["d_qwen"]` for Qwen3 and `{python} F["d_bge"]` for bge-m3. At the concept level all three differences are significant after Holm adjustment (p = `{python} F["p_bm25"]`, `{python} F["p_qwen"]` and `{python} F["p_bge"]`). In the publication-level check, BM25 and bge-m3 stay above zero in both the test and the bootstrap interval. For Qwen3 the test remains significant (Holm p = `{python} F["pd_qwen"]`), but the bootstrap interval includes zero (`{python} F["cl_qwen_lo"]` to `{python} F["cl_qwen_hi"]`).
+
+**Interpretation.** All three methods achieve a higher mean AP than expected under a random ordering of the judged publications, so the concept definitions carry a signal that the tested retrieval methods can partly use. The difference is `{python} F["d_min"]` to `{python} F["d_max"]` against a random-order AP of `{python} F["random_ap"]`: with only two or three candidates, a random order already places the positive high, which leaves little room above it. For BM25, the concept-level and publication-level analyses agree on an advantage over random ordering; for bge-m3 they agree as well, with a publication-level lower bound close to zero. For Qwen3, the publication-level signed-rank test remains significant, but the cluster-bootstrap interval includes zero. No test compares the methods with each other, so these results do not rank the methods.
+
+**Limitations.** The reference comes from language-model profiles, not from human experts. Each concept has one agreed positive and two or three judged publications, so AP can take only a few values per query. The test was chosen after the overall results were seen.
+
+## 6. Experiment 2 — Does the wording of the query matter? (RQ2)
+
+**Why.** Two of the three queries were generated from the definition. If the result depended strongly on wording, a conclusion about a concept would partly be a conclusion about how its query was written.
+
+**Method.** Figure 6 shows mean AP for each wording with 95% bootstrap intervals over concepts. Figure 7 counts, for each method, the concepts in which the agreed positive keeps the same position for all three wordings. A Friedman test per method compares the three wordings over the `{python} F["evaluable"]` concepts, with Holm adjustment across methods.
+
+**Figure 6.** Experiment 2: mean AP by query wording
+
+```{python}
+#| label: figure-6
+pngs[SLUGS[5]] = figure_png(figure6(tables['s05d-formulation-ci'], F))
+display(figure_image(pngs[SLUGS[5]], alt='Lines and bootstrap intervals show mean AP for Definition, Paraphrase and Plain language queries for BM25, Qwen3 and bge-m3.'))
+```
+
+How to read: the lines show how mean AP varies across query formulations. The intervals describe uncertainty in each mean; they do not directly test differences between formulations.
+
+**Figure 7.** Does the position of the agreed positive change with the wording?
+
+```{python}
+#| label: figure-7
+pngs[SLUGS[6]] = figure_png(figure7(tables['s05e-position-patterns'], F))
+display(figure_image(pngs[SLUGS[6]], alt='Stacked bars separate concepts whose positive stays first, stays at another position, or changes position across wordings, for each method.'))
+```
+
+How to read: the longer the coloured part, the more often the agreed positive keeps its position across the three wordings.
+
+**Result.** Mean AP by wording ranges from `{python} F["fm_min"]` to `{python} F["fm_max"]`. The spread is largest for BM25: `{python} F["fm_bm25_q1"]` for the definition, `{python} F["fm_bm25_q2"]` for the paraphrase and `{python} F["fm_bm25_q3"]` for plain language. After Holm adjustment the Friedman test detects no difference for any method (BM25 p = `{python} F["f_bm25"]`, Qwen3 p = `{python} F["f_qwen"]`, bge-m3 p = `{python} F["f_bge"]`). The agreed positive keeps the same position for all three wordings in `{python} F["stable_qwen"]` of `{python} F["evaluable"]` concepts for Qwen3, `{python} F["stable_bge"]` for bge-m3 and `{python} F["stable_bm25"]` for BM25.
+
+**Interpretation.** No systematic advantage of any wording was shown. With `{python} F["evaluable"]` concepts a moderate effect could go undetected, so this is not evidence that the wordings are equivalent. For these three wordings, the embedding methods kept the agreed positive at the same position more often than BM25. This descriptive difference suggests greater robustness to the tested wording variations; its mechanism was not investigated. With BM25, which matches shared words, the position of the agreed positive changes between wordings for most concepts. These counts concern the position of the agreed positive, not the whole ranking.
+
+**Limitations.** The paraphrase and plain-language queries come from one language model with one prompt. Queries written by searchers were not tested. The Friedman test does not account for concepts that share publications.
+
+## 7. Experiment 3 — Which concepts are recovered? (RQ3)
+
+**Why.** An average over concepts can hide that some concepts are recovered reliably and others not at all.
+
+**Method.** Figure 8 counts the concepts that meet each criterion (Section 3). Figure 9 shows, for every concept and method, how many of the three queries ranked the agreed positive first.
+
+**Figure 8.** Experiment 3: how many concepts are recovered?
+
+```{python}
+#| label: figure-8
+pngs[SLUGS[7]] = figure_png(figure8(tables['s06-criterion-counts'], tables['s06-chance-definition'], F))
+display(figure_image(pngs[SLUGS[7]], alt='Grouped bars show concept counts meeting Strict, Lenient and Definition query first; the definition group includes the random-order expectation.'))
+```
+
+How to read: taller bars mean more concepts whose agreed positive is ranked first.
+
+**Figure 9.** Concept by concept: how many of the three queries ranked the agreed positive first
+
+```{python}
+#| label: figure-9
+pngs[SLUGS[8]] = figure_png(figure9(tables['s06-concept-heatmap'], tables['s09-facets'], F))
+display(figure_image(pngs[SLUGS[8]], alt='Heatmap groups concepts by facet and shows each method positive-position triple; shading indicates how many queries place the positive first.'))
+```
+
+How to read: dark rows are concepts recovered by every method; light cells show where a non-candidate was ranked first.
+
+**Result.** The agreed positive is first for all three queries (Strict) in `{python} F["s_bm25"]`, `{python} F["s_qwen"]` and `{python} F["s_bge"]` of `{python} F["evaluable"]` concepts for BM25, Qwen3 and bge-m3, and for at least two queries (Lenient) in `{python} F["l_bm25"]`, `{python} F["l_qwen"]` and `{python} F["l_bge"]`. For the definition query alone the counts are `{python} F["q_bm25"]`, `{python} F["q_qwen"]` and `{python} F["q_bge"]`, against `{python} F["chance_q1"]` expected from a random order. `{python} F["strict_all"]` concepts meet Strict with all three methods: `{python} F["strict_all_names"]`.
+
+**Interpretation.** Recoverability is concept-specific. A few concepts are recovered by every method and wording; for many others at least one method or wording ranks a non-candidate first. A single concept's result rests on one agreed positive and two or three judged publications and should not be read as a general property of the concept.
+
+**Limitations.** No random-order value is given for Strict and Lenient, because the three queries of a concept are not independent of one another.
+
+## 8. Facets (descriptive)
+
+The table averages the evaluable concepts within each facet. Facets contain between `{python} F["facet_min"]` and `{python} F["facet_max"]` evaluable concepts, so facet means describe a few cases. In `{python} F["facets_below"]` of `{python} F["facets_n"]` facets the mean AP of at least one method is below the facet's random-order AP; with so few concepts this is not read as a property of the facets.
+
+```{python}
+#| label: facet-table
+display(display_table(tables['s09-facets'], 'body-facets'))
+```
+
+## 9. What this means for RevMeta
+
+**What the results support**
+
+- The concept definitions carry a signal that the tested retrieval methods can partly use: every method achieves a higher mean AP than a random order of the judged publications.
+- The signal is weak and uneven across concepts. Even when only two or three candidates are ranked, a consensus non-candidate is often ranked above the publication that both profiling series assigned to the concept.
+- The results are consistent with the concepts referring to content present in the texts: queries written only from the definitions recover the assignments better than a random order, and the embedding methods keep the agreed positive at the same position across wordings more often than BM25. Because the reference itself comes from language models reading the same texts, this is not an independent validation.
+- Under the tested conditions, text retrieval reproduces the concept assignments only in part. This indicates potential complementarity between explicit, evidence-linked concept assignments and text search.
+
+**What the results do not show**
+
+- That RevMeta assignments are correct: the reference is model-derived.
+- That RevMeta helps searchers: that requires a task-based evaluation with users.
+- That one retrieval method is better than another: no comparison between methods was tested.
+- Why the non-evaluable concepts failed, beyond the observed categories in Section 4.
+- That information is absent from the texts where retrieval failed: a failure may reflect the method, the query, text extraction or the document representation.
+
+**Next step.** Review the own-publication citation rule, or confirm whether the calibrated profiling specification already changes it, and apply the same protocol to a larger, fully judged set of publications (Section 10). This would make more concepts testable and give per-concept results statistical weight.
+
+## 10. Limitations and how the protocol scales
+
+**Limitations of this application**
+
+1. The reference comes from two language-model profiling series, not from human experts.
+2. SCALE-97 used the profiling specification as it stood before its later calibration revisions.
+3. Each evaluable concept has one agreed positive and two or three judged publications, so AP takes only a few values.
+4. `{python} F["evaluable"]` of `{python} F["scale_concepts"]` concepts could be evaluated (Section 4).
+5. Concepts share publications: the `{python} F["evaluable"]` agreed positives come from `{python} F["pos_docs"]` publications.
+6. All tests are exploratory: they were chosen after the overall results were seen.
+7. The evaluable concepts are a selected subset of SCALE-97. Their recoverability may differ systematically from that of the non-evaluable concepts, and the direction of this possible selection bias is unknown.
+
+**How the protocol scales.** With several agreed positives per concept, AP no longer equals the reciprocal rank; the code already handles this. Precision and recall at k become informative once a concept has more than k judged publications. A test per concept becomes meaningful when a concept has many judged publications. Judged sets that do not overlap across concepts reduce the dependence that comes from shared publications, although other dependence between concepts may remain. A larger, fully judged set, in which every publication is assessed for every concept, turns the same protocol into a standard ranking evaluation.
+
+## Appendix A — Full results
+
+The tables below are the complete outputs behind the figures and statements in Sections 2–8. Six of these tables are also saved as CSV files (concept results, method tests, wording tests and means, non-evaluable concepts, facets); the process notebook recomputes every table from the inputs, and a single run receipt records the inputs and outputs (Appendix C).
+
+### Reference D_ref
+
+```{python}
+#| label: appendix-table-s02a-reference-documents
+display(display_table(tables['s02a-reference-documents'], 's02a-reference-documents'))
+```
+
+```{python}
+#| label: appendix-table-s02a-reference-orders
+display(display_table(tables['s02a-reference-orders'], 's02a-reference-orders'))
+```
+
+### What BM25 returned
+
+```{python}
+#| label: appendix-table-s02b-bm25-orders
+display(display_table(tables['s02b-bm25-orders'], 's02b-bm25-orders'))
+```
+
+### Fictitious illustration
+
+```{python}
+#| label: appendix-table-s02c-fictitious-orders
+display(display_table(tables['s02c-fictitious-orders'], 's02c-fictitious-orders'))
+```
+
+### How AP and random AP are computed
+
+```{python}
+#| label: appendix-table-s03-reciprocal-rank
+display(display_table(tables['s03-reciprocal-rank'], 's03-reciprocal-rank'))
+```
+
+```{python}
+#| label: appendix-table-s03-random-ap-formula
+display(display_table(tables['s03-random-ap-formula'], 's03-random-ap-formula'))
+```
+
+```{python}
+#| label: appendix-table-s03-success-categories
+display(display_table(tables['s03-success-categories'], 's03-success-categories'))
+```
+
+### Score ties
+
+```{python}
+#| label: appendix-table-s04a-ties
+display(display_table(tables['s04a-ties'], 's04a-ties'))
+```
+
+### Judged-set size
+
+```{python}
+#| label: appendix-table-s04b-judged-set-sizes
+display(display_table(tables['s04b-judged-set-sizes'], 's04b-judged-set-sizes'))
+```
+
+```{python}
+#| label: appendix-table-s04b-difference-by-size
+display(display_table(tables['s04b-difference-by-size'], 's04b-difference-by-size'))
+```
+
+### Coverage
+
+```{python}
+#| label: appendix-table-s04c-coverage
+display(display_table(tables['s04c-coverage'], 's04c-coverage'))
+```
+
+```{python}
+#| label: appendix-table-s04c-not-evaluable-reasons
+display(display_table(tables['s04c-not-evaluable-reasons'], 's04c-not-evaluable-reasons'))
+```
+
+```{python}
+#| label: appendix-table-s04c-terms-per-facet
+display(display_table(tables['s04c-terms-per-facet'], 's04c-terms-per-facet'))
+```
+
+```{python}
+#| label: appendix-table-s04c-coverage-levels
+display(display_table(tables['s04c-coverage-levels'], 's04c-coverage-levels'))
+```
+
+```{python}
+#| label: appendix-table-s04c-uncovered-facets
+display(display_table(tables['s04c-uncovered-facets'], 's04c-uncovered-facets'))
+```
+
+**Why concepts are not evaluable: fate of the matched publication**
+
+```{python}
+#| label: appendix-table-s04c-matched-fate
+display(display_table(tables['s04c-matched-fate'], 's04c-matched-fate'))
+```
+
+### Positive positions and stability
+
+```{python}
+#| label: appendix-table-s05a-positive-positions
+display(display_table(tables['s05a-positive-positions'], 's05a-positive-positions'))
+```
+
+```{python}
+#| label: appendix-table-s05a-stable-counts
+display(display_table(tables['s05a-stable-counts'], 's05a-stable-counts'))
+```
+
+**Friedman test**
+
+```{python}
+#| label: appendix-table-s05b-friedman
+display(display_table(tables['s05b-friedman'], 's05b-friedman'))
+```
+
+**Mean AP by formulation**
+
+```{python}
+#| label: appendix-table-s05c-formulation-means
+display(display_table(tables['s05c-formulation-means'], 's05c-formulation-means'))
+```
+
+### Per-term recoverability
+
+```{python}
+#| label: appendix-table-s06-term-recoverability
+display(display_table(tables['s06-term-recoverability'], 's06-term-recoverability'))
+```
+
+```{python}
+#| label: appendix-table-s06-term-wide
+display(display_table(tables['s06-term-wide'], 's06-term-wide'))
+```
+
+```{python}
+#| label: appendix-table-s06-criterion-counts
+display(display_table(tables['s06-criterion-counts'], 's06-criterion-counts'))
+```
+
+```{python}
+#| label: appendix-table-s06-strict-all-models
+display(display_table(tables['s06-strict-all-models'], 's06-strict-all-models'))
+```
+
+### Model-versus-random summary
+
+**BM25**
+
+```{python}
+#| label: appendix-table-s07-M1
+display(display_table(tables['s07-M1'], 's07-M1'))
+```
+
+**Qwen3**
+
+```{python}
+#| label: appendix-table-s07-M2
+display(display_table(tables['s07-M2'], 's07-M2'))
+```
+
+**bge-m3**
+
+```{python}
+#| label: appendix-table-s07-M3
+display(display_table(tables['s07-M3'], 's07-M3'))
+```
+
+```{python}
+#| label: appendix-table-s07-dependence-check
+display(display_table(tables['s07-dependence-check'], 's07-dependence-check'))
+```
+
+```{python}
+#| label: appendix-table-s07-summary
+display(display_table(tables['s07-summary'], 's07-summary'))
+```
+
+### Facets (descriptive)
+
+```{python}
+#| label: appendix-table-s09-facets
+display(display_table(tables['s09-facets'], 's09-facets'))
+```
+
+### Mean AP per term
+
+```{python}
+#| label: appendix-image-s08a-mean-ap
+pngs['s08a-mean-ap'] = figure_png(plot_terms(tables['s06-term-recoverability'], differences=False), legacy=True)
+display(figure_image(pngs['s08a-mean-ap'], alt='Boxplots and concept points show the distribution of mean AP for BM25, Qwen3 and bge-m3; a dashed line marks mean random-order AP.'))
+```
+
+How to read: each point is one concept mean AP; the boxes summarize the distribution, and the dashed line marks mean random-order AP.
+
+### Difference from random AP
+
+```{python}
+#| label: appendix-image-s08b-difference
+pngs['s08b-difference'] = figure_png(plot_terms(tables['s06-term-recoverability'], differences=True), legacy=True)
+display(figure_image(pngs['s08b-difference'], alt='Boxplots and concept points show mean AP minus each concept random-order AP for BM25, Qwen3 and bge-m3; the horizontal line marks zero.'))
+```
+
+How to read: each point is a concept mean AP minus its own random-order AP; the horizontal line marks zero.
+
+## Appendix B — Methods and statistical details
+
+### 1 — Glossary
+
+These definitions describe the units in the committed reference and saved rankings. They explain what each later table counts or scores.
+
+- **Facet:** a methodological dimension containing controlled terms.
+- **Term (concept):** a controlled concept assessed within its planned document scope.
+- **Query variant:** one wording for a term: q1 is the definition, q2 a paraphrase, q3 plain language. The suffix of `variant_id` supplies this type in code.
+- **Judged documents:** documents retained in the term's cross-series reference; other planned documents are removed before ranking is scored.
+- **Agreed positive:** a scoped document-concept pair classified positive in both series.
+- **Consensus non-candidate:** under SEM-0087, a pair admitted in both series with no uncertain Gate and at least one unmet positive Gate in each series. Both names denote agreement of the two series on their respective states. This operational model-agreement reference does not establish expert relevance, concept applicability or verified absence; the Gate-only engine does not assess DO NOT CODE WHEN exclusions.
+- **D_ref:** the reference ordering requirement: put the agreed positive first; the order of the non-candidates is not scored.
+- **D_ret:** a model's saved ordering after restricting it to the judged documents.
+- **AP / reciprocal rank / MRR:** AP is Average Precision. With one positive, AP is its reciprocal rank. Averaging these query values gives mean reciprocal rank (MRR); a term mean averages its three query formulations, and method summaries average the term means without weights.
+- **Random AP:** expected AP of a uniform random ordering of the judged documents, not prevalence.
+- **Evaluable concept:** a term with both agreed reference classes present.
+
+The definitions of the prose class names are accepted in SEM-0087; technical identifiers remain unchanged.
+
+Input: `resources/retrieval/analysis/recoverability/data/experiment/reference/reference.json` — SHA-256 `a49ff4062fbe821e367f7da12d29d7f223041319b6e24ef9c33fd6534dd06299`.
+
+Input: judged positions recomputed in memory from `data/experiment/reference/reference.json`, the three saved runs in `data/experiment/runs/` and the planned strata in `data/profiles/series-A.json` and `series-B.json`; not stored as a file.
+
+### 3 — How AP and random AP are computed
+
+AP means Average Precision. With one positive it equals reciprocal rank, and the mean of these query values is MRR. The small tables below compute explanatory values from the supplied positions and the registered formula; they do not add study observations.
+
+For r positives among n judged documents, the existing code uses
+\(E[AP] = [((r-1)/(n-1))(n-H_n) + H_n]/n\), where \(H_n=\sum_{i=1}^{n}1/i\), with r=n giving one. With one positive this reduces to \(H_n/n\). Both judged-set sizes are checked numerically below; this explanatory random-AP table uses three decimals as specified.
+
+**Strict (3/3):** the positive is first for all queries. **Lenient (at least 2/3):** it is first for at least two queries. **Definition query first (q1):** it is first for q1. The category table shows supplied illustrative position combinations and their computed means.
+
+Input: `resources/retrieval/analysis/recoverability/data/experiment/reference/reference.json` — SHA-256 `a49ff4062fbe821e367f7da12d29d7f223041319b6e24ef9c33fd6534dd06299`.
+
+Input: `resources/retrieval/analysis/recoverability/data/experiment/tables/recoverability-concepts.csv` — SHA-256 `3f94ab3cedf8b5b127bd8fdda5ffe8ff63ee7fb9cdf8692d7f8de32d2fd33939`.
+
+```{python}
+#| label: general-ap-formula
+display(Code(inspect.getsource(expected_random_ap), language="python"))
+```
+
+For each method, let d be the concept mean AP minus the concept's random-order AP. H0: the distribution of d over the `{python} F["evaluable"]` concepts is symmetric about zero. H1: it is shifted above zero. Under the symmetry assumption this is equivalent to a test of the median of d.
+
+### 7 — Is each model better than random?
+
+The call is `scipy.stats.wilcoxon(d, alternative="greater", zero_method="wilcox", method="auto")`; zeros are excluded by that convention. The table records the requested and resolved methods for the pinned SciPy version. Differences are formed from exact reciprocal-rank fractions before float conversion so mathematical zeros do not become numerical artefacts. See [SciPy's Wilcoxon documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html).
+
+Effects are the mean and median difference, the share above random, and a 95% percentile bootstrap interval for the mean difference from 10,000 resamples of terms using seed 20261204. The three model p-values form a separate Holm family. The generated conclusion is “better than random” only when the unrounded Holm p-value is below 0.05; otherwise it is “not shown”.
+
+Input: `resources/retrieval/analysis/recoverability/data/experiment/tables/recoverability-concepts.csv` — SHA-256 `3f94ab3cedf8b5b127bd8fdda5ffe8ff63ee7fb9cdf8692d7f8de32d2fd33939`.
+
+Input: judged positions recomputed in memory from `data/experiment/reference/reference.json`, the three saved runs in `data/experiment/runs/` and the planned strata in `data/profiles/series-A.json` and `series-B.json`; not stored as a file.
+
+Input: `resources/retrieval/analysis/recoverability/data/experiment/reference/reference.json` — SHA-256 `a49ff4062fbe821e367f7da12d29d7f223041319b6e24ef9c33fd6534dd06299`.
+
+### Dependence between terms
+
+The same agreed-positive document can support several terms. Wilcoxon now uses one average term difference per positive document, with a separate three-model Holm family. The cluster bootstrap samples positive documents with replacement and retains all their terms. Its point estimate and interval target the original term-level mean, not the unweighted mean of the document means; each replicate divides its sampled cluster sums by its sampled term count.
+
+Input: `resources/retrieval/analysis/recoverability/data/experiment/tables/recoverability-concepts.csv` — SHA-256 `3f94ab3cedf8b5b127bd8fdda5ffe8ff63ee7fb9cdf8692d7f8de32d2fd33939`.
+
+Input: judged positions recomputed in memory from `data/experiment/reference/reference.json`, the three saved runs in `data/experiment/runs/` and the planned strata in `data/profiles/series-A.json` and `series-B.json`; not stored as a file.
+
+Input: `resources/retrieval/analysis/recoverability/data/experiment/reference/reference.json` — SHA-256 `a49ff4062fbe821e367f7da12d29d7f223041319b6e24ef9c33fd6534dd06299`.
+
+### How to read
+
+For each model the data form a table of 35 terms × 3 query types (q1 definition, q2 paraphrase, q3 plain language).
+Each cell is the AP of that single query for that term, i.e. 1 / position of the agreed positive (1, 0.5 or 0.33);
+nothing is averaged. Fictitious illustration:
+| Term | q1 | q2 | q3 | Ranks within the row (q1, q2, q3) |
+| t1 | 1.00 | 0.50 | 1.00 | 2.5 · 1 · 2.5 |
+| t2 | 0.33 | 0.50 | 1.00 | 1 · 2 · 3 |
+| t3 | 1.00 | 1.00 | 1.00 | 2 · 2 · 2 (no information) |
+The Friedman test ranks the three values within each term (ties get average ranks), sums the ranks per query type
+and asks whether one type is systematically better than chance would give.
+
+## Appendix C — Data and provenance
+
+One run receipt (`report/run.receipt.json`) records the code commit, the source commit, every input file with its SHA-256, the parameters, the software versions and every output file with its SHA-256. The table lists every input file once.
+
+Code commit: <code>`{python} CODE_COMMIT`</code>. Source commit: <code>`{python} inputs.source_commit`</code>.
+
+```{python}
+#| label: provenance-manifest
+display(display_table(pd.DataFrame([{'path':p,'sha256':h} for p,h in sorted(inputs.input_sha256.items())]), 'input-manifest'))
+```
+
+## Appendix D — Analysis plan and changes
+
+### 0 — Analysis plan
+
+Analysis plan — exploratory analyses decided on 2026-12-03, after the overall results were seen; notebook specification from the owner and RET-LEAD dated 2026-12-04. All tests below are exploratory. The unit is the 35 evaluable terms, each with one agreed positive and two or three judged documents. BM25 = BM25; Qwen3 = Embeddings (Qwen3, primary); bge-m3 = Embeddings (sensitivity, bge-m3).
+
+Structure: glossary; worked example; AP and random AP; sanity checks; query-formulation stability; per-term recoverability; each model versus random; two figures; descriptive facets. The seed is 20261204; bootstrap intervals use 10,000 resamples of terms. Holm adjustment is applied separately within each question across the three models. Tables retain full precision in CSV; displayed values use two decimals and p-values three. No between-model hypothesis test is run.
+
+**Parked:**
+
+- graded order matched > boundary > contrast;
+- combined queries;
+- role contrasts;
+- between-concept variance decomposition;
+- formal BM25-versus-embeddings test (pending owner decision; descriptive only for now);
+- “do embeddings reduce differences”;
+- complementarity of methods;
+- which document beats the positive.
+
+Q4 remains unaddressed: there is no a-priori grouping of explicit versus role-dependent concepts. The notebook reads the five committed, SHA-verified analysis files listed in Appendix C plus the vocabulary registry pinned by the freeze (Section 4c). This establishes the analysis scope before the results below.
+
+Input paths and SHA-256 values are listed in Appendix C.
+
+### 0a — Protocol
+
+This notebook applies a diagnostic protocol for the recoverability of vocabulary concepts from publication text.
+   SCALE-97 is its first, small application on known cases. Steps:
+   (1) Reference: agreement of two independent profile series; agreed positives and consensus non-candidates, with
+   missing, rejected, unresolved and discordant pairs excluded (RET-010).
+   (2) Queries: a fixed, blind procedure from the vocabulary definition only (definition, paraphrase, plain language).
+   (3) Ranking: any retrieval method; only the judged documents of each concept are scored.
+   (4) Measure: AP with the exact expected AP of a random order as the reference point.
+   (5) Per-concept criteria: Strict (positive first for all queries), Lenient (first for at least two), Definition query first (q1).
+   (6) Stability of the result across query formulations.
+   (7) Per-method test against random, with a check for dependence between concepts that share documents.
+   Retrieval serves here as a probe of recoverability; this notebook does not evaluate retrieval systems.
+
+### Changes to the plan
+
+2026-12-04: Added Section 0a (protocol), the document-level dependence check in Section 7, and Sections 10–11, after the first execution; reason: terms share documents.
+
+2026-12-04: Added the matched-publication breakdown in 4c after review; descriptive.
+
+2026-12-07: Restructured into a report (RET-019): narrative sections, nine figures, technical material moved to appendices. Added descriptive displays only: 95% bootstrap intervals for mean AP by wording; position-pattern counts; the expected number of first places for the definition query under a random order; matched-publication fate counts; rejection-reason counts in both series. No test, metric, reference or run output changed.
+
+2026-12-07: Simplified under D028 (RET-019, RET-019a): one run receipt instead of per-output receipts; prose in notebook cells; HTML as the single human-readable output; facts computed in the statistics module. CSV and PNG outputs byte-identical. The analysis plan is recorded as RET-018.
+
+2026-12-07 (RET-021): research questions renumbered RQ1–RQ3 to follow the experiment order; wording revised for precision after external review; no analysis changed.
+
+2026-12-09 (RET-029): RQ1 and the Experiment 1 and 2 interpretations reworded to state an AP advantage and to leave the mechanism of wording robustness open; no analysis changed.
+
+2026-12-09: Summary report moved from Jupyter to Quarto (RET-030); rendered text unchanged except the reproduction commands in Appendix E.
+
+2026-12-09: Inputs copied into data/ for a self-contained analysis folder (RET-032); results unchanged.
+
+## Appendix E — How to reproduce
+
+```powershell
+python -m pip install -e ".[retrieval-analysis]"
+python -m revmeta.retrieval.analysis.report
+```

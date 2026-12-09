@@ -10,6 +10,7 @@ import numpy as np
 import pandas as pd
 from .statistics import (
     dependence_check,
+    exact_scores,
     formulation_ci,
     friedman_test,
     random_comparison,
@@ -58,6 +59,36 @@ def query_data(inputs: AnalysisInputs) -> pd.DataFrame:
     return merged
 
 
+def term_row(key: tuple, group: pd.DataFrame, labels: dict) -> dict:
+    """Aggregate one visible facet/term/model group with exact-fraction differences."""
+    facet, term, model = key
+    by_query = group.set_index("query")
+    assert set(by_query.index) == set(VARIANTS) and len(group) == 3
+    positions = [int(by_query.loc[q, "position"]) for q in VARIANTS]
+    n = int(group["judged_count"].iloc[0])
+    mean, random = exact_scores(positions, n)
+    assert float(random) == expected_random_ap(n, 1)
+    np.testing.assert_allclose(
+        group["random_ap"], float(random), rtol=5e-12, atol=5e-13
+    )
+    return {
+        "facet": labels[facet],
+        "term": term,
+        "model": model,
+        "positions": "(" + ",".join(map(str, positions)) + ")",
+        "q1": positions[0],
+        "q2": positions[1],
+        "q3": positions[2],
+        "judged_count": n,
+        "mean_ap": float(mean),
+        "random_ap": float(random),
+        "difference": float(mean - random),
+        "strict_3_of_3": all(p == 1 for p in positions),
+        "lenient_2_of_3": sum(p == 1 for p in positions) >= 2,
+        "definition_only_q1": positions[0] == 1,
+    }
+
+
 def term_data(inputs: AnalysisInputs, queries: pd.DataFrame) -> pd.DataFrame:
     "Compute term data."
     labels = {
@@ -67,35 +98,7 @@ def term_data(inputs: AnalysisInputs, queries: pd.DataFrame) -> pd.DataFrame:
     for (facet, term, model), group in queries.groupby(
         ["facet", "term", "model"], sort=True
     ):
-        by_query = group.set_index("query")
-        assert set(by_query.index) == set(VARIANTS) and len(group) == 3
-        positions = [int(by_query.loc[q, "position"]) for q in VARIANTS]
-        n = int(group["judged_count"].iloc[0])
-        mean = sum((Fraction(1, p) for p in positions), Fraction()) / len(positions)
-        random = sum((Fraction(1, r) for r in range(1, n + 1)), Fraction()) / n
-        assert float(random) == expected_random_ap(n, 1)
-        np.testing.assert_allclose(
-            group["random_ap"], float(random), rtol=5e-12, atol=5e-13
-        )
-        rows.append(
-            {
-                "facet": labels[facet],
-                "term": term,
-                "model": model,
-                "positions": "(" + ",".join(map(str, positions)) + ")",
-                "q1": positions[0],
-                "q2": positions[1],
-                "q3": positions[2],
-                "judged_count": n,
-                "mean_ap": float(mean),
-                "random_ap": float(random),
-                # Subtract exact reciprocals before conversion, retaining genuine zero differences.
-                "difference": float(mean - random),
-                "strict_3_of_3": all(p == 1 for p in positions),
-                "lenient_2_of_3": sum(p == 1 for p in positions) >= 2,
-                "definition_only_q1": positions[0] == 1,
-            }
-        )
+        rows.append(term_row((facet, term, model), group, labels))
     result = pd.DataFrame(rows)
     assert result.groupby("model").size().to_dict() == {m: 35 for m in MODEL_LABELS}
     return result
@@ -270,7 +273,7 @@ def sanity_tables(
 
 def coverage_levels(inputs: AnalysisInputs) -> tuple:
     """Vocabulary, observed query/test scope, and evaluable scope; no new grouping."""
-    from .data import EXPERIMENT
+    from .data import EXPERIMENT, VOCABULARY
 
     registry = {r["term"]: r["property"] for r in inputs.registry["terms"]}
     vocabulary = set(registry)
@@ -285,7 +288,7 @@ def coverage_levels(inputs: AnalysisInputs) -> tuple:
                 "level": "Vocabulary",
                 "facets": len(facets(vocabulary)),
                 "concepts": len(vocabulary),
-                "source_paths": "resources/vocabulary/inputs/registry.json",
+                "source_paths": f"{VOCABULARY}/registry.json",
             },
             {
                 "level": "SCALE-97 query and test scope",
@@ -314,13 +317,13 @@ def coverage_levels(inputs: AnalysisInputs) -> tuple:
         .sort_values("facet")
     )
     uncovered["source_paths"] = (
-        f"resources/vocabulary/inputs/registry.json; {EXPERIMENT}/reference/reference.json"
+        f"{VOCABULARY}/registry.json; {EXPERIMENT}/reference/reference.json"
     )
     return levels, uncovered.reset_index(drop=True)
 
 
-def stability_tables(queries: pd.DataFrame, terms: pd.DataFrame) -> tuple:
-    "Compute stability tables."
+def position_stability(terms: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Describe positive-position stability without invoking a statistical test."""
     positions = terms[["facet", "term", "model", "q1", "q2", "q3"]].copy()
     positions["stable"] = positions[["q1", "q2", "q3"]].nunique(axis=1).eq(1)
     counts = (
@@ -328,13 +331,23 @@ def stability_tables(queries: pd.DataFrame, terms: pd.DataFrame) -> tuple:
         .agg(terms=("term", "size"), stable_terms=("stable", "sum"))
         .reset_index()
     )
-    friedman = friedman_test(queries, tuple(VARIANTS))
+    return positions, counts
+
+
+def formulation_means(queries: pd.DataFrame) -> pd.DataFrame:
+    """Average query reciprocal ranks by model, suffix and formulation type."""
     means = (
         queries.groupby(["model", "query", "variant_type"])
         .agg(terms=("term", "size"), mean_ap=("reciprocal_rank", "mean"))
         .reset_index()
     )
-    return positions, counts, friedman, means
+    return means
+
+
+def stability_tables(queries: pd.DataFrame, terms: pd.DataFrame) -> tuple:
+    """Build the established summary tables from the same analytical stages."""
+    positions, counts = position_stability(terms)
+    return positions, counts, friedman_test(queries, tuple(VARIANTS)), formulation_means(queries)
 
 
 MAIN_COLUMNS = [
@@ -597,6 +610,13 @@ def example_positions(inputs: AnalysisInputs) -> pd.DataFrame:
     )
 
 
+def definition_chance(reference: dict) -> pd.DataFrame:
+    """Return the existing sum of first-place expectations for the definition query."""
+    refs = [c for c in reference["concepts"] if c["evaluable"]]
+    chance = float(sum((Fraction(1, len(c["judged"])) for c in refs), Fraction()))
+    return pd.DataFrame([{"expected_first": chance, "concepts": len(refs)}])
+
+
 def descriptive_data(inputs: AnalysisInputs) -> dict:
     """Compute descriptive data."""
     t = inputs.tables
@@ -637,8 +657,6 @@ def descriptive_data(inputs: AnalysisInputs) -> dict:
                 "position_changes": changes,
             }
         )
-    refs = [c for c in inputs.reference["concepts"] if c["evaluable"]]
-    chance = float(sum((Fraction(1, len(c["judged"])) for c in refs), Fraction()))
     heatmap = t["s06-term-recoverability"][
         ["facet", "term", "model", "positions"]
     ].copy()
@@ -679,9 +697,7 @@ def descriptive_data(inputs: AnalysisInputs) -> dict:
         "s04e-matched-fate-counts": fate,
         "s05d-formulation-ci": formulation_ci(inputs, METHODS, MODEL_IDS, WORDINGS),
         "s05e-position-patterns": pd.DataFrame(patterns),
-        "s06-chance-definition": pd.DataFrame(
-            [{"expected_first": chance, "concepts": len(refs)}]
-        ),
+        "s06-chance-definition": definition_chance(inputs.reference),
         "s06-concept-heatmap": heatmap,
         "t1-experiment1": pd.DataFrame(table1),
     }
@@ -692,9 +708,13 @@ def claim_guards(inputs: AnalysisInputs, derived: dict) -> None:
     t = inputs.tables
     summary = t["s07-summary"].set_index("model").loc[list(MODEL_IDS)]
     assert (summary.mean_difference.gt(0) & summary.holm_p.lt(0.05)).all(), "G1"
-    for model, guard in [("M1", "G2"), ("M3", "G3")]:
-        r = summary.loc[model]
-        assert r.document_holm_p < 0.05 and r.cluster_ci_lower > 0, guard
+    r = summary.loc["M1"]
+    assert r.document_holm_p < 0.05 and r.cluster_ci_lower > 0, "G2"
+    r = summary.loc["M3"]
+    assert r.document_holm_p < 0.05 and 0 < r.cluster_ci_lower < 0.01, (
+        "G3: bge-m3 publication-level lower bound close to zero requires "
+        "0 < cluster_ci_lower < 0.01"
+    )
     r = summary.loc["M2"]
     assert r.document_holm_p < 0.05 and r.cluster_ci_lower < 0 < r.cluster_ci_upper, (
         "G4"

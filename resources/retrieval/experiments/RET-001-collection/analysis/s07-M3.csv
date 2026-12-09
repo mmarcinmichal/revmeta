@@ -1,2 +1,0 @@
-model,mean_ap,random_ap,mean_difference,median_difference,ci_lower,ci_upper,share_above_random,n,nonzero_n,statistic,method_requested,method_used,scipy_version,p,holm_p,conclusion
-M3,0.7412698412698413,0.6428571428571429,0.098412698412698424,0.16666666666666666,0.0126984126984127,0.18253968253968256,0.62857142857142856,35,34,421,auto,asymptotic,1.18.1,0.016843712616326775,0.033687425232653549,better than random

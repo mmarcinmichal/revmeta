@@ -1,3 +1,0 @@
-facet,concepts_not_covered,source_paths
-revmeta:hasAgentConfiguration,4,resources/vocabulary/inputs/registry.json; resources/retrieval/experiments/RET-001-collection/reference/reference.json
-revmeta:hasOrganizingLens,1,resources/vocabulary/inputs/registry.json; resources/retrieval/experiments/RET-001-collection/reference/reference.json
