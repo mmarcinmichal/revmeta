@@ -11,11 +11,11 @@ import sys
 import pytest
 
 pd = pytest.importorskip("pandas")
-for dependency in ("scipy", "matplotlib", "nbformat", "nbclient", "nbconvert", "jinja2"):
+for dependency in ("scipy", "matplotlib", "nbformat", "nbclient", "jinja2"):
     pytest.importorskip(dependency)
 
-from revmeta.retrieval.analysis import load_inputs, judged_ranks, write_judged_ranks
-from revmeta.retrieval.analysis.data import EXPERIMENT, PILOT
+from revmeta.retrieval.analysis import load_inputs, judged_ranks
+from revmeta.retrieval.analysis.data import EXPERIMENT, PROFILES, ANALYSIS, TABLE_FILES, original_path
 from revmeta.retrieval.io import sha256
 
 
@@ -85,9 +85,9 @@ def snapshot(tmp_path):
     ]
     exports = {}
     for series in ("A", "B"):
-        name = f"{PILOT}/profiles/series-{series}.json"
+        name = f"{PROFILES}/series-{series}.json"
         exports[series] = {
-            "path": name,
+            "path": original_path(name),
             "sha256": put(tmp_path, name, {"records": records}),
         }
     values = {
@@ -130,8 +130,8 @@ def snapshot(tmp_path):
         for name, value in values.items()
     }
     pins = {f"{EXPERIMENT}/{name}": pin for name, pin in index.items()}
-    pins.update({pin["path"]: pin["sha256"] for pin in exports.values()})
-    put(tmp_path, f"{EXPERIMENT}/analysis/report/run.receipt.json", {
+    pins.update({f"{PROFILES}/series-{s}.json": pin["sha256"] for s, pin in exports.items()})
+    put(tmp_path, f"{ANALYSIS}/run.receipt.json", {
         "source_commit": "a" * 40, "inputs": pins,
     })
     return tmp_path
@@ -158,7 +158,7 @@ def test_loader_reads_receipt_pinned_tree_files_without_git(snapshot):
     "name",
     [
         f"{EXPERIMENT}/tables/recoverability-concepts.csv",
-        f"{PILOT}/profiles/series-A.json",
+        f"{PROFILES}/series-A.json",
     ],
 )
 def test_loader_rejects_tree_hash_mismatch(snapshot, name):
@@ -169,10 +169,10 @@ def test_loader_rejects_tree_hash_mismatch(snapshot, name):
 
 
 def test_loader_rejects_input_missing_from_run_receipt(snapshot):
-    path = snapshot / EXPERIMENT / "analysis/report/run.receipt.json"
+    path = snapshot / ANALYSIS / "run.receipt.json"
     receipt = json.loads(path.read_bytes())
     del receipt["inputs"][f"{EXPERIMENT}/tables/recoverability-results.csv"]
-    put(snapshot, f"{EXPERIMENT}/analysis/report/run.receipt.json", receipt)
+    put(snapshot, f"{ANALYSIS}/run.receipt.json", receipt)
     with pytest.raises(ValueError, match="missing from run receipt"):
         load_inputs(snapshot)
 
@@ -197,20 +197,7 @@ def test_judged_ranks_condense_exclusions_preserve_pair_strata_and_repeat_bytes(
     assert not b["evaluable"].any()
     assert set(b[b["document_id"] == "1"]["pilot_stratum"]) == {"boundary"}
     assert frame.groupby(["method", "evaluable"]).size().tolist() == [2, 6, 2, 6, 2, 6]
-    first, second = (
-        snapshot / "first/judged-ranks.csv",
-        snapshot / "second/judged-ranks.csv",
-    )
-    receipt = write_judged_ranks(inputs, first, code_commit="a" * 40)
-    write_judged_ranks(inputs, second, code_commit="a" * 40)
-    assert first.read_bytes() == second.read_bytes()
-    assert (
-        first.with_suffix(".receipt.json").read_bytes()
-        == second.with_suffix(".receipt.json").read_bytes()
-    )
-    assert receipt["inputs"] == inputs.input_sha256
-    assert receipt["output"]["sha256"] == sha256(first.read_bytes())
-    assert receipt["statistical_tests_run"] is False
+    pd.testing.assert_frame_equal(frame, judged_ranks(inputs))
 
 
 def test_judged_ranks_reject_inconsistent_stratum_instead_of_choosing_a_series(
@@ -304,7 +291,14 @@ def test_statistics_and_claim_guards(scientific_report_inputs):
     ] = 0.01
     with pytest.raises(AssertionError, match="G4"):
         claim_guards(modified, modified.tables)
-    assert not any("/analysis/" in path for path in inputs.input_sha256)
+    for lower in (-0.01, 0, 0.01, 0.02):
+        modified = copy.deepcopy(inputs)
+        modified.tables["s07-summary"].loc[
+            lambda d: d.model.eq("M3"), "cluster_ci_lower"
+        ] = lower
+        with pytest.raises(AssertionError, match="G3.*0 < cluster_ci_lower < 0.01"):
+            claim_guards(modified, modified.tables)
+    assert all(path.startswith(f"{ANALYSIS}/data/") for path in inputs.input_sha256)
 
 
 def test_report_facts_match_the_committed_run_receipt(scientific_report_inputs):
@@ -312,11 +306,42 @@ def test_report_facts_match_the_committed_run_receipt(scientific_report_inputs):
 
     inputs, tables = scientific_report_inputs
     root = Path(__file__).resolve().parents[2]
-    committed = (root / EXPERIMENT / "analysis/report/run.receipt.json").read_bytes()
+    committed = (root / ANALYSIS / "run.receipt.json").read_bytes()
     expected = json.loads(committed)["facts"]
     actual = report_facts(inputs, tables)
     assert len(actual) == 116
     assert actual == expected
+
+
+def test_process_answers_use_computed_facts_and_reject_receipt_difference(scientific_report_inputs):
+    from revmeta.retrieval.analysis.report_tables import MODEL_IDS
+
+    inputs, tables = scientific_report_inputs
+    source = (Path(__file__).resolve().parents[2] / ANALYSIS / "recoverability-analysis.qmd").read_text(encoding="utf-8")
+    cell = re.search(r"```\{python\}\n#\| label: research-question-answers\n(.*?)\n```", source, re.S).group(1)
+    rendered = []
+
+    def run(recorded_inputs):
+        namespace = {
+            "term_results": tables["s07-summary"],
+            "criterion_counts": tables["s06-criterion-counts"],
+            "strict_all": tables["s06-strict-all-models"],
+            "evaluable": range(tables["s06-term-recoverability"].term.nunique()),
+            "MODEL_IDS": MODEL_IDS, "inputs": recorded_inputs, "F": {},
+        }
+        namespace["narrative"] = lambda text: rendered.append(text.format(**namespace["F"]))
+        exec(compile(cell, "research-question-answers", "exec"), namespace)
+        return namespace["F"]
+
+    computed = run(inputs)
+    assert len(computed) == 8
+    assert computed == {name: inputs.facts[name] for name in computed}
+    for name in computed:
+        changed = copy.deepcopy(inputs)
+        changed.facts[name] = "altered receipt fact"
+        with pytest.raises(AssertionError, match="Research-question facts differ.*" + name):
+            run(changed)
+    assert len(rendered) == 1
 
 
 def test_analysis_import_chain_contains_only_analysis_and_pure_retrieval_helpers():
@@ -324,27 +349,38 @@ def test_analysis_import_chain_contains_only_analysis_and_pure_retrieval_helpers
     env = os.environ.copy()
     env["PYTHONPATH"] = str(root / "src")
     loaded = json.loads(subprocess.check_output(
-        [sys.executable, "-c", "import json,sys; import revmeta.retrieval.analysis.report; "
+        [sys.executable, "-c", "import json,sys; import revmeta.retrieval.analysis.report; import revmeta.retrieval.assessment; "
          "print(json.dumps({n:m.__file__ for n,m in sys.modules.items() if n.startswith('revmeta')}))"],
         cwd=root, env=env, text=True,
     ))
     assert set(loaded) == {
-        "revmeta", "revmeta.retrieval", "revmeta.retrieval.io", "revmeta.retrieval.metrics",
+        "revmeta", "revmeta.retrieval", "revmeta.retrieval.io", "revmeta.retrieval.metrics", "revmeta.retrieval.assessment",
         "revmeta.retrieval.analysis", "revmeta.retrieval.analysis.data",
         "revmeta.retrieval.analysis.judged_ranks", "revmeta.retrieval.analysis.statistics",
         "revmeta.retrieval.analysis.report_tables", "revmeta.retrieval.analysis.report",
     }
     assert all(Path(path).resolve().is_relative_to(root / "src") for path in loaded.values())
+    import ast
+    forbidden = {"dense", "lexical", "text", "cli", "adapters", "path_b"}
+    for name, path in loaded.items():
+        if not name.startswith("revmeta.retrieval"):
+            continue
+        for node in ast.walk(ast.parse(Path(path).read_text(encoding="utf-8"))):
+            names = ([node.module or ""] if isinstance(node, ast.ImportFrom)
+                     else [a.name for a in node.names] if isinstance(node, ast.Import) else [])
+            assert not any(forbidden.intersection(n.split(".")) for n in names), (name, names)
 
 
 def test_public_analysis_artifacts_exclude_private_paths_secrets_and_publication_fields():
     import csv
 
     root = Path(__file__).resolve().parents[2]
-    analysis = root / EXPERIMENT / "analysis"
-    csvs = list(analysis.glob("*.csv"))
-    paths = csvs + [analysis / "report/run.receipt.json", analysis / "report/recoverability.html",
-                    root / "src/revmeta/retrieval/analysis/recoverability.ipynb"]
+    analysis = root / ANALYSIS
+    csvs = list((analysis / "tables").glob("*.csv"))
+    paths = csvs + [analysis / "run.receipt.json", analysis / "recoverability.html",
+                    analysis / "recoverability-analysis.html",
+                    analysis / "recoverability.qmd",
+                    analysis / "recoverability-analysis.qmd"]
     private = re.compile(
         r"(?i)(?<![a-z0-9])(?:[a-z]:[\\/]|/Users/|/home/)"
         r"|docs/development/|resources/history/|resources/evidence/|resources/profiles/"
@@ -407,22 +443,47 @@ def test_p_values_and_display_labels(scientific_report_inputs):
 
 
 @pytest.mark.parametrize("state", ["unstaged", "staged", "untracked"])
-def test_report_refuses_uncommitted_retrieval_source(tmp_path, state):
+@pytest.mark.parametrize("relative", ["src/revmeta/retrieval/example.py", f"{ANALYSIS}/recoverability.qmd", f"{ANALYSIS}/recoverability-analysis.qmd"])
+def test_report_refuses_uncommitted_retrieval_source(tmp_path, state, relative):
     from revmeta.retrieval.analysis.report import run_report
 
     subprocess.check_call(["git", "init", "-q", str(tmp_path)])
-    source = tmp_path / "src/revmeta/retrieval/example.py"
+    source = tmp_path / relative
     source.parent.mkdir(parents=True)
-    source.write_text("value = 1\n", encoding="utf-8")
+    (tmp_path / "README.md").write_text("synthetic committed root\n", encoding="utf-8")
+    if state != "untracked":
+        source.write_text("value = 1\n", encoding="utf-8")
     commit(tmp_path)
-    if state == "untracked":
-        source = source.with_name("new.py")
     source.write_text("value = 2\n", encoding="utf-8")
     if state == "staged":
         subprocess.check_call(["git", "add", "."], cwd=tmp_path)
     with pytest.raises(ValueError, match="Report requires committed retrieval source"):
         run_report(tmp_path)
-    assert not (tmp_path / EXPERIMENT).exists()
+    assert not (tmp_path / ANALYSIS / "run.receipt.json").exists()
+
+
+@pytest.mark.parametrize("other", [None, "src/revmeta/retrieval/analysis/notes.txt"])
+def test_report_source_check_ignores_untracked_bytecode_only(tmp_path, other):
+    from revmeta.retrieval.analysis.report import run_report
+
+    subprocess.check_call(["git", "init", "-q", str(tmp_path)])
+    (tmp_path / "README.md").write_text("synthetic committed root\n", encoding="utf-8")
+    commit(tmp_path)
+    bytecode = ["src/revmeta/retrieval/__pycache__/io.cpython-312.pyc",
+                "src/revmeta/retrieval/analysis/__pycache__/data.cpython-312.pyc",
+                "src/revmeta/retrieval/analysis/stray.pyc"]
+    for name in bytecode + ([other] if other else []):
+        (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / name).write_bytes(b"synthetic")
+    if other:
+        with pytest.raises(ValueError, match="Report requires committed retrieval source") as error:
+            run_report(tmp_path)
+        assert other in str(error.value) and ".pyc" not in str(error.value)
+    else:
+        # The source check passes; the synthetic tree then lacks the report sources.
+        with pytest.raises(FileNotFoundError):
+            run_report(tmp_path)
+    assert not (tmp_path / ANALYSIS / "run.receipt.json").exists()
 
 
 def test_figure5_keeps_expanded_intervals_and_labels_visible(scientific_report_inputs):
@@ -448,41 +509,89 @@ def test_figure5_keeps_expanded_intervals_and_labels_visible(scientific_report_i
         plt.close(figure)
 
 
-def test_run_receipt_lists_every_analysis_payload(tmp_path):
+def test_run_receipt_lists_exactly_the_lean_outputs(tmp_path):
     from types import SimpleNamespace
     from revmeta.retrieval.analysis.report import write_outputs, finish_run
 
-    inputs = SimpleNamespace(
-        source_commit="a" * 40, input_sha256={"frozen/input": "b" * 64}
-    )
+    inputs = SimpleNamespace(source_commit="a" * 40, input_sha256={"frozen/input": "b" * 64})
     frame = pd.DataFrame({"value": [0.25, 0.75]})
-    context = write_outputs(
-        tmp_path,
-        inputs,
-        {"example": frame},
-        {"example": b"png"},
-        {"count": "2"},
-        "c" * 40,
-    )
-    out = tmp_path / EXPERIMENT / "analysis"
-    (out / "report").mkdir()
-    (out / "report/recoverability.html").write_text(
-        "<html>report</html>", encoding="utf-8"
-    )
-    (out / "judged-ranks.receipt.json").write_text("{}", encoding="utf-8")
-    (out.parent / "index.json").write_text(
-        json.dumps(
-            {"files": {"inputs/frozen.json": "pin", "analysis/removed.csv": "old"}}
-        )
-    )
+    context = write_outputs(tmp_path, inputs, {name: frame for name in TABLE_FILES}, {"count": "2"}, "c" * 40)
+    out = tmp_path / ANALYSIS
+    for name in ("recoverability.html", "recoverability-analysis.html"):
+        (out / name).write_text("<html>report</html>", encoding="utf-8")
     receipt = finish_run(tmp_path, context)
-    paths = {p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()} - {
-        "report/run.receipt.json"
-    }
+    paths = {"recoverability.html", "recoverability-analysis.html", *["tables/" + name for name in TABLE_FILES.values()]}
     assert set(receipt["outputs"]) == paths
     for name in paths:
         assert receipt["outputs"][name]["sha256"] == sha256((out / name).read_bytes())
-    assert receipt["outputs"]["example.csv"]["rows"] == 2
-    index = json.loads((out.parent / "index.json").read_bytes())["files"]
-    assert "analysis/removed.csv" not in index
-    assert index["inputs/frozen.json"] == "pin"
+        assert receipt["outputs"][name]["rows"] == (2 if name.endswith(".csv") else None)
+    assert {p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()} == paths | {"run.receipt.json"}
+
+
+def test_lean_analysis_folder_has_only_declared_files():
+    root = Path(__file__).resolve().parents[2]
+    receipt = json.loads((root / ANALYSIS / "run.receipt.json").read_bytes())
+    data = {name.removeprefix(ANALYSIS + "/") for name in receipt["inputs"]}
+    assert len(data) == 12 and all(name.startswith("data/") for name in data)
+    expected = {"README.md", "recoverability.qmd", "recoverability-analysis.qmd", "run.receipt.json",
+                "recoverability.html", "recoverability-analysis.html", *["tables/" + name for name in TABLE_FILES.values()],
+                *data}
+    actual = {p.relative_to(root / ANALYSIS).as_posix() for p in (root / ANALYSIS).rglob("*") if p.is_file()}
+    assert actual == expected
+    assert not list((root / "src/revmeta/retrieval/analysis").glob("*.ipynb"))
+    assert not (root / original_path(EXPERIMENT + "/analysis")).exists()
+
+
+def test_data_copies_equal_their_private_originals():
+    root = Path(__file__).resolve().parents[2]
+    receipt = json.loads((root / ANALYSIS / "run.receipt.json").read_bytes())
+    # Compare every copy whose original is in this tree; the public tree holds only the vocabulary registry.
+    present = {name: path for name in receipt["inputs"] if (path := root / original_path(name)).is_file()}
+    if not present:
+        pytest.skip("No original of a data/ copy is part of this tree")
+    for name, path in present.items():
+        assert sha256(path.read_bytes()) == sha256((root / name).read_bytes()) == receipt["inputs"][name], name
+
+
+@pytest.mark.parametrize("column,changed", [("position", 3), ("count", 36), ("class", "non_positive"), ("ap", 0.6)])
+def test_process_checkpoint_comparison_reports_a_changed_value(column, changed):
+    from revmeta.retrieval.analysis.report import comparison
+
+    expected = pd.DataFrame([{"key": "term", "position": 2, "count": 35, "class": "positive", "ap": 0.5}])
+    actual = expected.copy()
+    assert comparison(actual, expected, keys=["key"]).empty
+    actual.loc[0, column] = changed
+    differences = comparison(actual, expected, keys=["key"])
+    assert differences.column.tolist() == [column]
+    actual = expected.copy()
+    actual.loc[0, "ap"] += 1e-14
+    assert comparison(actual, expected, keys=["key"]).empty
+
+
+@pytest.mark.parametrize("report", ["recoverability.qmd", "recoverability-analysis.qmd"])
+def test_report_reproduces_from_a_clean_kernel_without_writes(tmp_path, report):
+    import nbformat
+    from nbclient import NotebookClient
+
+    root = Path(__file__).resolve().parents[2]
+    sources = root / "src/revmeta/retrieval"
+    experiment = root / ANALYSIS
+    before = {p: sha256(p.read_bytes()) for area in (sources, experiment)
+              for p in area.rglob("*") if p.is_file() and "__pycache__" not in p.parts}
+    from revmeta.retrieval.analysis.report import quarto_command
+    path = root / ANALYSIS / report
+    converted = tmp_path / "report.ipynb"
+    subprocess.check_call([*quarto_command(), "convert", str(path), "--output", str(converted)], cwd=root)
+    notebook = nbformat.read(converted, as_version=4)
+    assert b"\r" not in path.read_bytes()
+    assert all(not c.get("outputs") and c.get("execution_count") is None
+               for c in notebook.cells if c.cell_type == "code")
+    client = NotebookClient(notebook, timeout=180, record_timing=False, kernel_name="python3",
+                            resources={"metadata": {"path": str(root)}})
+    client.km = client.create_kernel_manager()
+    client.km.kernel_spec.argv = [sys.executable, "-m", "ipykernel_launcher", "-f", "{connection_file}"]
+    client.execute()
+    assert not any(o.output_type == "error" for c in notebook.cells if c.cell_type == "code" for o in c.outputs)
+    after = {p: sha256(p.read_bytes()) for area in (sources, experiment)
+             for p in area.rglob("*") if p.is_file() and "__pycache__" not in p.parts}
+    assert after == before

@@ -2,13 +2,9 @@
 
 from __future__ import annotations
 
-from pathlib import Path
-
 import pandas as pd
 
-from ..io import commit_sha, sha256, write_json
 from ..metrics import METHODS
-from ..io import csv_bytes as _csv
 from .data import AnalysisInputs
 
 COLUMNS = [
@@ -68,28 +64,3 @@ def judged_ranks(inputs: AnalysisInputs) -> pd.DataFrame:
                     }
                 )
     return pd.DataFrame.from_records(rows, columns=COLUMNS)
-
-
-def write_judged_ranks(inputs: AnalysisInputs, out: Path, *, code_commit: str) -> dict:
-    """Write new deterministic CSV and receipt; never modify a source artifact."""
-    code = commit_sha(code_commit)
-    frame = judged_ranks(inputs)
-    rows = frame.to_dict("records")
-    for row in rows:
-        row["evaluable"] = str(row["evaluable"]).lower()
-    data = _csv(COLUMNS, rows)
-    out = Path(out)
-    out.parent.mkdir(parents=True, exist_ok=True)
-    with out.open("xb") as stream:
-        stream.write(data)
-    receipt = {
-        "kind": "judged-ranks",
-        "code_commit": code,
-        "source_commit": inputs.source_commit,
-        "inputs": dict(sorted(inputs.input_sha256.items())),
-        "output": {"file": out.name, "sha256": sha256(data), "rows": len(frame)},
-        "unit": "concept x variant x method x judged document",
-        "statistical_tests_run": False,
-    }
-    write_json(out.with_suffix(".receipt.json"), receipt)
-    return receipt

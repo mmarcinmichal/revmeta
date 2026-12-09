@@ -1,0 +1,1031 @@
+---
+title: "Recoverability of RevMeta concepts"
+subtitle: "A reproducible computational analysis of SCALE-97"
+format:
+  html:
+    embed-resources: true
+    html-math-method: mathml
+    toc: true
+    toc-location: left
+    toc-depth: 3
+    code-copy: true
+    code-fold: false
+jupyter: python3
+execute:
+  echo: true
+  cache: false
+  daemon: false
+  error: false
+keep-ipynb: false
+---
+
+This analysis follows a study from the recorded profiling assessments and retrieval rankings
+to the reference, scores and statistical evidence. The companion `recoverability.qmd`
+presents the summary; here the intermediate observations and the decisions connecting them are visible.
+
+### How to run
+From the repository root, install the analysis environment and render both reports:
+
+```powershell
+python -m pip install -e ".[retrieval-analysis]"
+python -m revmeta.retrieval.analysis.report
+```
+
+In PyCharm, select that environment and run the Python cells of this `.qmd` in order, or use
+Run All. Interactive execution only computes and displays in memory. The report command writes
+the reports and requires source edits to have been committed.
+
+## 1. Research motivation and questions
+
+RevMeta represents methodological characteristics of review publications through structured, evidence-linked concept assignments. This study investigates whether these assignments can be reproduced by lexical and embedding-based text retrieval. The analysis uses the SCALE-97 profiling data and previously recorded retrieval rankings.
+
+### 1.1 Research objectives
+Can text retrieval recover the publication assignments represented by RevMeta concepts?
+RQ1 asks: Do retrieval methods achieve a higher mean AP for the publication assigned to a concept than a random order would?
+RQ2 asks whether query wording changes the result; RQ3 asks which assignments are recovered consistently.
+The labels q1-q3 identify query formulations, not research questions.
+
+### 1.2 Scope of the analysis
+**Status: evaluation protocol (fixed before the run)** for reference construction, queries,
+saved rankings, AP and aggregation. **Status: exploratory analysis plan (RET-018)** for the
+statistical analyses and recovery criteria: these were chosen after the overall results were seen.
+Later checks are labelled **consistency check**. No comparison between methods is tested.
+
+```{python}
+#| label: setup
+from pathlib import Path
+from dataclasses import replace
+from fractions import Fraction
+import json
+import subprocess
+from functools import partial
+import numpy as np
+import pandas as pd
+import scipy
+from IPython.display import display, Markdown, Code, Image
+from revmeta.retrieval.analysis.data import (
+    EXPERIMENT, load_report_inputs, rows_frame, load_checkpoints,
+)
+from revmeta.retrieval.assessment import (
+    series_states, reference_data, score_runs, result_rows, metrics, average_precision, _mean,
+)
+from revmeta.retrieval.metrics import METHODS as RUN_METHODS, expected_random_ap
+from revmeta.retrieval.analysis.judged_ranks import judged_ranks
+from revmeta.retrieval.analysis.report_tables import (
+    query_data, term_row, MODELS, MODEL_IDS, METHODS, VARIANTS,
+    recoverability_tables, position_stability, facet_table, p_value, WORDINGS, definition_chance,
+)
+from revmeta.retrieval.analysis.statistics import (
+    SEED, RESAMPLES, exact_scores, signed_rank, holm,
+    bootstrap_mean, positive_clusters, bootstrap_clusters, friedman_sample, formulation_ci,
+)
+from revmeta.retrieval.analysis.report import (
+    display_table, display_label, full_table, comparison, figure_png, plot_terms, figure4, figure6, figure8,
+)
+ROOT = next(p for p in (Path.cwd(), *Path.cwd().parents) if (p/'pyproject.toml').is_file())
+CODE_COMMIT = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
+EXAMPLE = 'revmeta:hasReviewDesign.ScopingReviewDesign'
+checks = {}
+F = {}
+pd.set_option('display.max_colwidth', None)
+display_table = partial(display_table, ci_decimals=3)
+def narrative(text):
+    display(Markdown(text.format(**F)))
+```
+
+## 2. Data sources and preparation
+### 2.1 Source files and their origin
+We need to distinguish observations made during the study from results derived from them.
+The two profiling series and the saved retrieval rankings are recorded observations; the
+reference and score files are previously recorded results against which we will check the
+reconstruction. The registry, query formulations and frozen design define what was studied.
+The shared loader checks all files against their recorded SHA-256 values before analysis.
+The inventory below gives their original paths; each dataset is examined when it enters the reasoning.
+
+```{python}
+#| label: load-inputs
+inputs = load_report_inputs(ROOT)
+source_roles = {
+    'registry.json': ('Approved vocabulary snapshot', 'Concept identifiers, facets and definitions', 'term, property, label, definition'),
+    'freeze.json': ('Design fixed before retrieval', 'Inventory, corpus and planned scopes', 'concepts, concept_scopes, selected_documents'),
+    'series-A.json': ('SCALE-97 profiling series A', 'Independent recorded pair assessments', 'term, document_id, pilot_stratum, mechanically_valid, gates'),
+    'series-B.json': ('SCALE-97 profiling series B', 'Independent recorded pair assessments', 'term, document_id, pilot_stratum, mechanically_valid, gates'),
+    'query-variants.json': ('Definition-only query-writing procedure', 'Fixed query inputs', 'term, variant_id, text, author'),
+    'bm25.json': ('Saved BM25 run', 'Returned orders and scores', 'term, variant_id, ranking.document_id, ranking.score'),
+    'dense-primary.json': ('Saved Qwen3 run', 'Returned orders and scores', 'term, variant_id, ranking.document_id, ranking.score'),
+    'dense-sensitivity.json': ('Saved bge-m3 run', 'Returned orders and scores', 'term, variant_id, ranking.document_id, ranking.score'),
+    'reference.json': ('Agreement of profiling series', 'Previously recorded reference', 'positive, non_positive, excluded, evaluable'),
+    'recoverability.json': ('Recorded evaluation', 'Fixed settings and query scores for comparison', 'settings, methods, variants'),
+    'recoverability-concepts.csv': ('Recorded evaluation', 'Query-method scores for comparison', 'term, variant_id, method, evaluable, ap, random_ap'),
+    'recoverability-results.csv': ('Recorded evaluation', 'Facet and Overall aggregates for comparison', 'facet, method, evaluable_concepts, agreed, planned, ap, random_ap'),
+}
+full_table(pd.DataFrame([
+    {'path': name, 'origin': source_roles[Path(name).name][0],
+     'role': source_roles[Path(name).name][1], 'key variables': source_roles[Path(name).name][2]}
+    for name in sorted(inputs.input_sha256)
+]), 'The twelve study files: origin, role and variables')
+
+display({'verified_input_files': len(inputs.input_sha256)})
+```
+
+The inventory separates the study inputs from previously recorded results. We begin with the vocabulary, because it defines the concept identifiers that connect all later observations.
+
+### 2.2 Loading the vocabulary
+The vocabulary identifies what a concept means before any retrieval result is examined.
+`resources/retrieval/analysis/recoverability/data/vocabulary/registry.json` is the approved vocabulary snapshot used by the
+study. `term` is the complete concept identifier, `property` its facet, and `label` and
+`definition` describe the category. We keep the full identifier as the join key because local
+names can recur in different facets. Scoping review design will connect the stages of the analysis.
+
+```{python}
+#| label: inspect-vocabulary
+vocabulary = pd.DataFrame(inputs.registry['terms'])
+display({'vocabulary_terms': len(vocabulary), 'vocabulary_facets': vocabulary['property'].nunique()})
+display(display_table(vocabulary.loc[vocabulary.term.eq(EXAMPLE), ['term', 'property', 'label', 'definition']], 'process-vocabulary-example'))
+```
+
+The example is linked to its facet and definition through a complete identifier. We can now use that same identifier to find the assessments in each profiling series.
+
+### 2.3 Loading the profiling results
+The reference requires two independently recorded assessments of the same concept-publication
+pair. `resources/retrieval/analysis/recoverability/data/profiles/series-A.json` and
+`resources/retrieval/analysis/recoverability/data/profiles/series-B.json` are the saved
+SCALE-97 profiling series. Their `term` and `document_id` identify the pair; `pilot_stratum`
+records whether the publication was planned as matched, boundary or contrast.
+`mechanically_valid` says whether the output passed structural validation; `gates` and
+`all_gates_met` record the assessment, and `errors` explains rejection. Rejection is not a
+negative concept assignment. We inspect admission counts and both series' records for the running example.
+
+```{python}
+#| label: inspect-profile-series
+exports = {series: pd.DataFrame(value['records']) for series, value in inputs.exports.items()}
+display(pd.DataFrame([
+    {'series': s, 'series_id': inputs.exports[s]['series_id'],
+     'model': inputs.exports[s]['provenance']['model_id'], 'records': len(frame),
+     'admitted': int(frame.mechanically_valid.sum()),
+     'rejected': int((~frame.mechanically_valid).sum())}
+    for s, frame in exports.items()
+]))
+for series, frame in exports.items():
+    display(Markdown(f'**Running example: series {series}.**'))
+    display(display_table(frame.loc[frame.term.eq(EXAMPLE),
+                      ['term', 'document_id', 'pilot_stratum', 'mechanically_valid', 'all_gates_met', 'gates', 'errors']], 'process-series-' + series))
+```
+
+The two series cover the same planned pairs, but structural admission differs between them. The example records expose both the assessment and its admission status. We next make the planned pair grid explicit so that agreement and missing observations can be evaluated on matching keys.
+
+### 2.4 Inspecting the data structure
+Agreement must be assessed within the design actually used, rather than a complete cross-product
+of concepts and publications. `resources/retrieval/analysis/recoverability/data/experiment/inputs/freeze.json`
+records the accepted study design before retrieval: `concepts` identifies the inventory,
+`concept_scopes` assigns the planned publications, and `selected_documents` identifies the corpus.
+Expanding those scopes makes one row per planned `(term, document_id)` pair. We check that the
+keys are unique before attaching the two assessments.
+
+```{python}
+#| label: planned-pairs
+planned = pd.DataFrame([
+    {'term': c['term'], 'facet': c['facet'], 'document_id': doc}
+    for c in inputs.freeze['concepts'] for doc in inputs.freeze['concept_scopes'][c['term']]
+])
+display({'planned_pairs': len(planned), 'terms': planned.term.nunique(),
+         'publications': len(inputs.freeze['selected_documents']),
+         'duplicate_pair_keys': int(planned.duplicated(['term', 'document_id']).sum())})
+display(display_table(planned.loc[planned.term.eq(EXAMPLE)], 'process-planned-example'))
+```
+
+The planned pair keys are unique. Each scope identifies a small set of publications for one concept; it is not evidence about every publication in the corpus. Joining the series on these keys will show which planned observations can contribute to the reference.
+
+## 3. Construction of the evaluation reference
+### 3.1 Cross-series agreement
+**Status: evaluation protocol (fixed before the run).** Agreement is informative only when the
+two assessments concern the same planned pair. We join each series by `(term, document_id)`
+and count unmatched keys. The reference construction procedure then applies structural admission
+and the recorded Gate assessments. Its previously recorded result is
+`resources/retrieval/analysis/recoverability/data/experiment/reference/reference.json`: `positive` and
+`non_positive` identify the two reference classes, `excluded` records omission reasons, and
+`evaluable` says whether both classes are present. We display its example record and check the
+reconstructed reference before using it.
+
+```{python}
+#| label: cross-series-reference
+state_frames = {}
+for series in ('A', 'B'):
+    states = series_states(inputs.exports[series], inputs.freeze)
+    state_frames[series] = pd.DataFrame([
+        {'document_id': doc, 'term': term, f'state_{series}': state}
+        for (doc, term), state in states.items()
+    ])
+state_pairs = planned.merge(state_frames['A'], on=['term', 'document_id'], how='left', validate='one_to_one')
+state_pairs = state_pairs.merge(state_frames['B'], on=['term', 'document_id'], how='left', validate='one_to_one')
+display({'pairs_before': len(planned), 'pairs_after_state_join': len(state_pairs),
+         'unmatched_A': int(state_pairs.state_A.isna().sum()),
+         'unmatched_B': int(state_pairs.state_B.isna().sum())})
+reference = reference_data(inputs.freeze, inputs.exports['A'], inputs.exports['B'])
+display(display_table(pd.DataFrame([{k: c[k] for k in ('term', 'positive', 'non_positive', 'judged', 'evaluable')}
+                                  for c in inputs.reference['concepts'] if c['term'] == EXAMPLE]), 'process-recorded-reference-example'))
+reference_differences = {key: {'reproduced': value, 'committed': inputs.reference.get(key)}
+                         for key, value in reference.items() if value != inputs.reference.get(key)}
+display({'reference_scientific_field_differences': reference_differences})
+assert not reference_differences
+```
+
+The joins retain the planned pairs without unmatched series keys, and the reconstructed reference agrees with the recorded result. Agreement alone is not enough to describe the usable dataset: we next separate retained reference classes from exclusions.
+
+### 3.2 Excluded observations
+We now separate agreement from the reasons a pair cannot enter the reference. Both admitted
+series must agree on either an agreed positive or a consensus non-candidate. The fixed exclusion
+order is missing assessment, rejected output, unresolved assessment, then disagreement.
+The filter below selects the classes already assigned by the reference construction procedure;
+it also keeps excluded pairs visible, so a missing judgement cannot silently become a non-candidate.
+
+```{python}
+#| label: classify-reference-pairs
+classified = []
+for concept in reference['concepts']:
+    excluded = {r['document_id']: r['reason'] for r in concept['excluded']}
+    for document in concept['series_states']['A']:
+        reference_class = ('positive' if document in concept['positive'] else
+                           'non_positive' if document in concept['non_positive'] else 'excluded')
+        classified.append({'term': concept['term'], 'document_id': document,
+                           'reference_class': reference_class, 'exclusion_reason': excluded.get(document)})
+classified = pd.DataFrame(classified)
+pairs = state_pairs.merge(classified, on=['term', 'document_id'], how='left', validate='one_to_one', indicator=True)
+display({'unmatched_classifications': int(pairs['_merge'].ne('both').sum())})
+retained = pairs.loc[pairs.reference_class.isin(['positive', 'non_positive'])].copy()
+excluded = pairs.loc[pairs.reference_class.eq('excluded')].copy()
+display(pd.DataFrame([{'stage': 'planned pairs', 'pairs': len(pairs)},
+                      {'stage': 'reference pairs', 'pairs': len(retained)},
+                      {'stage': 'excluded pairs', 'pairs': len(excluded)}]))
+display(retained.groupby('reference_class').size().rename('pairs').reset_index())
+display(excluded.groupby('exclusion_reason').size().rename('pairs').reset_index())
+display(display_table(pairs.loc[pairs.term.eq(EXAMPLE)].drop(columns='_merge'), 'process-reference-example'))
+assert retained.reference_class.value_counts().to_dict() == {'non_positive': 182, 'positive': 36}
+full_table(excluded.drop(columns='_merge'), 'All excluded pairs and their reasons')
+```
+
+Agreed positives are much less numerous than consensus non-candidates, and structural rejection is the largest exclusion category. Scoping review design retains both reference classes. We now ask which other concepts also retain the contrast needed for scoring.
+
+### 3.3 Selection of evaluable concepts
+To evaluate recovery as a distinction, we need both an agreed positive and a consensus
+non-candidate. The fixed evaluability rule requires both classes. We use the reference's evaluability
+flag and retain the recorded missing-class reasons. Non-evaluable concepts are excluded from
+scoring, rather than being assigned a score of zero.
+
+```{python}
+#| label: select-evaluable-concepts
+concepts = pd.DataFrame([{'term': c['term'], 'facet': c['facet'], 'evaluable': c['evaluable'],
+                         'positives': len(c['positive']), 'non_candidates': len(c['non_positive']),
+                         'judged': len(c['judged']), 'reasons': c['not_evaluable_reasons']}
+                        for c in reference['concepts']])
+evaluable = concepts.loc[concepts.evaluable].copy()
+display({'concepts_before': len(concepts), 'evaluable': len(evaluable),
+         'not_evaluable': int((~concepts.evaluable).sum())})
+display(display_table(concepts.loc[concepts.term.eq(EXAMPLE)], 'process-evaluable-example'))
+reason_counts = concepts.loc[~concepts.evaluable, 'reasons'].explode().value_counts()
+display(reason_counts.rename('concepts').reset_index())
+full_table(concepts.loc[~concepts.evaluable], 'All non-evaluable concepts')
+assert len(evaluable) == 35
+```
+
+```{python}
+#| label: interpret-evaluable-scope
+display(Markdown(f"""The main reason for non-evaluability is the absence of an agreed positive assignment
+({reason_counts['no_agreed_positives']} concepts). Only {reason_counts['no_consensus_non_candidates']} concept
+is excluded because no consensus non-candidate is available. The following analyses are therefore
+restricted to the {len(evaluable)} concepts for which both reference classes are represented."""))
+```
+
+### 3.4 Coverage and judged-set sizes
+Before multiplying observations by query or method, we count the concepts and their judged
+publications. Judged-set size determines the random-order AP used later. Facet counts describe
+coverage and delimit the scope of any facet average; they do not supply additional observations.
+
+```{python}
+#| label: scope-coverage
+display(evaluable.groupby('judged').size().rename('concepts').reset_index())
+coverage = concepts.groupby('facet').agg(inventory=('term', 'size'), evaluable=('evaluable', 'sum')).reset_index()
+display(display_table(coverage, 'process-coverage'))
+assert evaluable.positives.eq(1).all() and evaluable.judged.isin([2, 3]).all()
+```
+
+The evaluable concepts have a single agreed positive and small judged sets. Their random-order expectations will therefore differ by judged-set size. We next inspect the query formulations before attaching any retrieval score to these reference assignments.
+
+## 4. Retrieval data and evaluation metrics
+### 4.1 Query formulations
+**Status: evaluation protocol (fixed before the run).** To probe the concept rather than tune a
+query to known results, queries were written from the definition before retrieval.
+`resources/retrieval/analysis/recoverability/data/experiment/inputs/query-variants.json` records that fixed,
+blind definition/paraphrase/plain-language procedure. `term` links to the concept, `variant_id`
+identifies its wording, `text` is the actual query, and `author` records its origin. The suffixes
+q1, q2 and q3 determine the wording type. We show the actual queries for Scoping review design.
+
+```{python}
+#| label: query-formulations
+variant_lookup = {c['term']: c['variants'] for c in inputs.variants['concepts']}
+variants = {'variants': [{'term': c['term'], **v} for c in inputs.freeze['concepts']
+                         for v in variant_lookup[c['term']]],
+            'warnings': inputs.recoverability['variant_warnings']}
+query_plan = pd.DataFrame(variants['variants'])
+query_plan['query'] = query_plan.variant_id.str.rsplit('.', n=1).str[-1]
+query_plan['wording'] = query_plan['query'].map({'q1': 'Definition', 'q2': 'Paraphrase', 'q3': 'Plain language'})
+display({'query_inputs': len(query_plan), 'terms': query_plan.term.nunique(),
+         'queries_per_term': query_plan.groupby('term').size().value_counts().to_dict()})
+display(display_table(query_plan.loc[query_plan.term.eq(EXAMPLE), ['wording', 'text', 'author']], 'process-example-queries'))
+```
+
+The example has the three intended wordings of the same information need. Their text was fixed independently of the rankings; the next step examines the recorded orders returned for those queries.
+
+### 4.2 Loading the retrieval runs
+We examine saved orders rather than run retrieval again. The observations are in
+`resources/retrieval/analysis/recoverability/data/experiment/runs/bm25.json`,
+`resources/retrieval/analysis/recoverability/data/experiment/runs/dense-primary.json` (Qwen3), and
+`resources/retrieval/analysis/recoverability/data/experiment/runs/dense-sensitivity.json` (bge-m3).
+Each query record identifies `term` and `variant_id`; its `ranking` lists `document_id` and
+`score` in the returned order. A row below is one publication within one query-method ranking.
+The definition-query records illustrate all methods; the complete example orders remain expandable.
+
+```{python}
+#| label: saved-rankings
+raw_rows = []
+for key, method in RUN_METHODS:
+    for query in inputs.runs[key + '.json']['queries']:
+        for position, row in enumerate(query['ranking'], 1):
+            raw_rows.append({'term': query['term'], 'variant_id': query['variant_id'],
+                             'method': method, 'raw_rank': position, **row})
+raw = pd.DataFrame(raw_rows)
+ranking_keys = ['term', 'variant_id', 'method']
+display({'raw_document_slots': len(raw), 'raw_rankings': raw[ranking_keys].drop_duplicates().shape[0]})
+display(display_table(raw.loc[raw.term.eq(EXAMPLE) & raw.variant_id.str.endswith('.q1')], 'process-example-definition-rankings'))
+full_table(raw.loc[raw.term.eq(EXAMPLE)], 'All saved rankings for Scoping review design')
+```
+
+The saved orders associate each query and method with its planned publications. A returned publication need not have an admissible reference assessment, so we must restrict each order to judged publications before interpreting a position as AP.
+
+### 4.3 Restricting rankings to judged publications
+A saved ranking can contain a publication excluded from the reference. It must not count as
+either reference class when AP is calculated. We join by `(term, document_id)`, check unmatched
+keys and retain only agreed positives and consensus non-candidates. Relative order is preserved;
+positions are then counted again among judged publications. The example and complete expandable
+table show the resulting observations.
+
+```{python}
+#| label: judged-rankings
+joined = raw.merge(classified, on=['term', 'document_id'], how='left', validate='many_to_one', indicator=True)
+judged_slots = joined.loc[joined.reference_class.isin(['positive', 'non_positive'])].copy()
+display({'slots_before_join': len(raw), 'slots_after_join': len(joined),
+         'unmatched_pair_keys': int(joined['_merge'].ne('both').sum()),
+         'judged_slots': len(judged_slots), 'excluded_slots': len(joined) - len(judged_slots)})
+study = replace(inputs, reference={**inputs.reference, **reference}, tables={})
+judged = judged_ranks(study)
+assert set(map(tuple, judged[['term','variant_id','method','document_id']].to_numpy())) == set(
+    map(tuple, judged_slots[['term','variant_id','method','document_id']].to_numpy()))
+full_table(judged.loc[judged.term.eq(EXAMPLE)], 'All judged rankings for Scoping review design')
+full_table(judged, 'All judged document positions')
+positive_steps = judged.loc[judged.evaluable & judged.reference_class.eq('positive')].merge(
+    raw[ranking_keys + ['document_id', 'raw_rank']],
+    on=ranking_keys + ['document_id'], validate='one_to_one')
+condensed_example = positive_steps.loc[positive_steps.raw_rank.ne(positive_steps.judged_rank)].sort_values(
+    ['term', 'variant_id', 'method']).head(1)
+display(display_table(condensed_example[['term', 'variant_id', 'method', 'document_id', 'raw_rank', 'judged_rank']],
+                      'process-condensing-example'))
+```
+
+The join preserves the saved document slots, while the reference filter removes excluded pairs. The illustration shows why a positive can move upward after that restriction. The scoring step therefore uses its position among judged publications, not its original returned position.
+
+### 4.4 Worked example: AP and random-order AP
+Before applying the score to every concept, we follow Scoping review design through the
+calculation. It has one agreed positive, so each query's AP is the reciprocal of that positive's
+judged position. The metric function reads the actual saved orders. The mean over the three
+wordings and the random-order expectation are obtained with the same exact-fraction function
+used later for every concept. For one positive among n judged publications, its expected AP under a random order is
+
+$$
+E[AP] = \frac{1}{n}\sum_{k=1}^{n}\frac{1}{k}.
+$$
+
+For the example, n = 3 gives E[AP] = H_3/3 = (1 + 1/2 + 1/3)/3 = 11/18.
+The corresponding decimal value is computed below.
+The table makes the query contributions, method means and AP differences explicit.
+The previously recorded evaluation,
+`resources/retrieval/analysis/recoverability/data/experiment/results/recoverability.json`, supplies
+the fixed `settings` (cutoffs, aggregation and reference rule) shown here, not replacement scores.
+
+```{python}
+#| label: worked-example
+settings = inputs.recoverability['settings']
+display({'cutoffs': settings['cutoffs'], 'aggregation': settings['aggregation'],
+         'reference_rule': settings['reference_rule']})
+example_reference = next(c for c in reference['concepts'] if c['term'] == EXAMPLE)
+example_metrics = []
+for key, method in RUN_METHODS:
+    for query in inputs.runs[key + '.json']['queries']:
+        if query['term'] == EXAMPLE:
+            metric = metrics(query['ranking'], example_reference, cutoffs=settings['cutoffs'])
+            positive_position = next(i for i, d in enumerate(metric['condensed_document_ids'], 1)
+                                     if d in example_reference['positive'])
+            example_metrics.append({'method': method, 'query': query['variant_id'].rsplit('.',1)[-1],
+                                    'positive_position': positive_position,
+                                    'ap': metric['metrics']['ap'], 'random_ap': metric['metrics']['random_ap']})
+example_metrics = pd.DataFrame(example_metrics)
+display(display_table(example_metrics.assign(calculation=lambda d: '1 / ' + d.positive_position.astype(str)), 'process-example-query-ap'))
+display({'example_judged_documents': len(example_reference['judged']),
+         'exact_random_expectation': expected_random_ap(len(example_reference['judged']), len(example_reference['positive']))})
+example_means = []
+for method, group in example_metrics.groupby('method', sort=False):
+    mean, random = exact_scores(group.positive_position.tolist(), len(example_reference['judged']))
+    example_means.append({'method': method,
+                          'mean AP calculation': '(' + ' + '.join('1/' + str(p) for p in group.positive_position) + ') / ' + str(len(group)),
+                          'mean_ap': float(mean), 'random AP calculation': 'H_' + str(len(example_reference['judged'])) + '/' + str(len(example_reference['judged'])),
+                          'random_ap': float(random), 'difference': float(mean - random)})
+display(display_table(pd.DataFrame(example_means), 'process-example-method-means'))
+```
+
+For Scoping review design, BM25 places the positive below first for each wording, Qwen3 places it first throughout, and bge-m3 varies across wordings. Averaging the query AP values therefore produces different deviations from the same random-order expectation. We now apply this identical scoring procedure to the full inventory.
+
+### 4.5 Applying the same procedure to all concepts
+The worked example establishes what a score means. We now apply exactly that reference and
+scoring procedure to the saved rankings of the full inventory, retaining the fixed aggregation
+settings. `resources/retrieval/analysis/recoverability/data/experiment/results/recoverability.json` is the
+previously recorded scoring result: `settings` records the design, and `methods` contains the
+query-level scores and judged orders. The two recorded CSVs provide comparisons with previously recorded results:
+`resources/retrieval/analysis/recoverability/data/experiment/tables/recoverability-concepts.csv` contains
+one query-method observation (`term`, `variant_id`, `method`, evaluability and metrics), while
+`resources/retrieval/analysis/recoverability/data/experiment/tables/recoverability-results.csv` contains
+facet and Overall aggregates (`facet`, `method`, coverage and mean AP).
+**Status: consistency check.**
+The direct targets under `resources/retrieval/analysis/recoverability/tables/` are
+`concept-results.csv` (concept-by-method results), `method-tests.csv` (concept-level tests and
+intervals), `wording-tests.csv` (Friedman results), `wording-means.csv` (wording bootstrap
+intervals) and `facets.csv` (facet results). Views of `concept-results.csv` supply the positive
+position triples, stable-position counts and recovery-criterion counts. The wording-mean
+view takes means from `wording-means.csv`, maps the method and wording labels and takes
+concept counts from `concept-results.csv`. The publication-level test and cluster-interval
+view selects and renames the corresponding columns of `method-tests.csv`.
+The remaining saved CSV, `non-evaluable-concepts.csv`, records matched-publication fates;
+it is not a target of these comparisons.
+
+The frozen experiment targets under `resources/retrieval/analysis/recoverability/data/experiment/`
+are `tables/recoverability-concepts.csv` for query-level scores,
+`tables/recoverability-results.csv` for facet/Overall aggregates and
+`results/recoverability.json` for the reconstructed scoring fields. Expected judged positions
+are derived from the last file's saved `condensed_document_ids`, with classes and evaluability
+from `reference/reference.json` and planned strata from the pinned
+`resources/retrieval/analysis/recoverability/data/profiles/series-A.json`.
+These are consistency checks against previously recorded results, not an independent validation;
+none of the comparison targets replaces the reconstructed values.
+
+```{python}
+#| label: score-rankings
+display(display_table(pd.DataFrame([
+    {'term': row['term'], 'variant_id': row['variant_id'],
+     'ap': row['metrics']['ap'], 'random_ap': row['metrics']['random_ap']}
+    for row in inputs.recoverability['methods']['bm25']['variants']
+    if row['term'] == EXAMPLE
+]), 'process-recorded-json-example'))
+display(display_table(inputs.concepts.loc[
+    inputs.concepts.term.eq(EXAMPLE) & inputs.concepts.variant_id.str.endswith('.q1'),
+    ['term', 'variant_id', 'method', 'evaluable', 'ap', 'random_ap']], 'process-recorded-query-csv-example'))
+display(display_table(inputs.summary.loc[inputs.summary.facet.eq(example_reference['facet']),
+    ['facet', 'method', 'evaluable_concepts', 'agreed', 'planned', 'ap', 'random_ap']], 'process-recorded-facet-csv-example'))
+score = score_runs(inputs.freeze, reference,
+                  [inputs.runs[key + '.json'] for key, _ in RUN_METHODS], variants, settings,
+                  freeze_sha256=inputs.input_sha256[EXPERIMENT + '/inputs/freeze.json'],
+                  config_pin=inputs.recoverability['inputs']['config'],
+                  variants_pin=inputs.recoverability['inputs']['variants'])
+score_differences = {key: {'reproduced': value, 'committed': inputs.recoverability.get(key)}
+                     for key, value in score.items() if value != inputs.recoverability.get(key)}
+display({'recoverability_scientific_field_differences': score_differences})
+assert not score_differences
+header, summary_rows, concept_header, concept_rows, groups = result_rows(reference, variants, settings, score['methods'])
+reproduced_queries = rows_frame(concept_header, concept_rows)
+reproduced_summary = rows_frame(header, summary_rows)
+checks['query-level CSV'] = comparison(reproduced_queries, inputs.concepts,
+                                     keys=['term', 'variant_id', 'method'])
+checks['facet/Overall CSV'] = comparison(reproduced_summary, inputs.summary, keys=['facet', 'method'])
+display(pd.DataFrame([{'checkpoint': k, 'differences': len(v)} for k,v in checks.items()]))
+```
+
+The reconstructed scoring result and both recorded CSVs agree. We can therefore move from query-method rankings to concept-level observations without changing the established scores.
+
+## 5. Experiment 1 - Recoverability above chance
+### 5.1 Preparing concept-level data
+**Status: exploratory analysis plan (RET-018).** A query is not an independent concept observation.
+We keep the evaluable query scores, join each positive's position by `(term, variant_id, method)`,
+and average the three queries within `(facet, term, model)`. The existing aggregation function
+keeps mean AP and random AP as exact fractions until after subtraction. This preserves exact
+zero differences before statistical testing. Scoping review design now becomes one observation
+per method in the same data used for the tests.
+
+```{python}
+#| label: aggregate-query-scores
+study = replace(study, concepts=reproduced_queries, summary=reproduced_summary,
+                recoverability={**inputs.recoverability, **score}, judged=judged)
+selected_queries = reproduced_queries.loc[reproduced_queries.evaluable].copy()
+positive_positions = judged.loc[judged.evaluable & judged.reference_class.eq('positive')]
+position_join = selected_queries.merge(positive_positions[ranking_keys + ['judged_rank']],
+                                      on=ranking_keys, how='left', validate='one_to_one', indicator=True)
+display({'evaluable_concepts': len(evaluable), 'query_rankings_before': len(reproduced_queries),
+         'evaluable_query_rankings': len(selected_queries),
+         'unmatched_positive_positions': int(position_join['_merge'].ne('both').sum())})
+queries = query_data(study)
+group_keys = ['facet', 'term', 'model']
+facet_labels = {f['facet']: f['label'] for f in settings['facet_order']}
+terms = pd.DataFrame([term_row(key, group, facet_labels)
+                      for key, group in queries.groupby(group_keys, sort=True)])
+display({'query_rows': len(queries), 'concept_method_rows': len(terms),
+         'queries_per_concept_method': queries.groupby(group_keys).size().value_counts().to_dict()})
+display(display_table(terms.loc[terms.term.eq(EXAMPLE)], 'process-example-concept-means'))
+full_table(terms, 'All concept × method scores and criteria')
+```
+
+Every evaluable query has a matching positive position, and each concept-method observation combines the same three wordings. The running example now contributes one AP difference to each method-specific sample. We inspect those samples before inference.
+
+### 5.2 Exploring the differences
+The statistical sample is a vector of concept mean AP minus that concept's own random AP.
+We inspect its size, missing values, zeros and range before testing a shift above zero. Zeros
+remain zeros, and missing values are not imputed. The plot displays the same concept differences
+as the summary report; the running example locates one concept within that distribution.
+
+```{python}
+#| label: inspect-differences
+sample_description = terms.groupby('model').agg(
+    n=('difference','size'), missing=('difference', lambda x: int(x.isna().sum())),
+    zeros=('difference', lambda x: int(x.eq(0).sum())),
+    minimum=('difference','min'), median=('difference','median'), maximum=('difference','max'))
+display(display_table(sample_description.reset_index(), 'process-concept-sample-descriptives'))
+display(display_table(terms.loc[terms.term.eq(EXAMPLE), ['term','model','positions','difference']], 'process-example-sample-contribution'))
+```
+
+```{python}
+#| label: figure-concept-differences
+#| fig-alt: "Boxplots and concept points show mean AP minus each concept random-order AP for BM25, Qwen3 and bge-m3; the horizontal line marks zero."
+#| fig-cap: "How to read: each point is a concept mean AP minus its own random-order AP; the horizontal line marks zero."
+display(Image(data=figure_png(plot_terms(terms, differences=True), legacy=True)))
+```
+
+The samples contain both positive and negative AP differences and no missing values. Zero differences are kept explicit so that their treatment in the signed-rank call can be checked. The next step tests whether the differences show a positive location shift.
+
+### 5.3 Wilcoxon signed-rank test
+H0 is a distribution of concept AP differences symmetric about zero; H1 is a location shift
+above zero. Under that symmetry assumption, a one-sided signed-rank test addresses an AP
+advantage over the random-order reference. The call retains `alternative="greater"`,
+`zero_method="wilcox"` and `method="auto"`; zero differences are excluded by that zero method.
+The shared function calls SciPy and records which part of its fixed auto policy is used.
+
+```{python}
+#| label: concept-signed-rank
+term_tests = []
+for model, sample in terms.groupby('model', sort=True):
+    differences = sample.difference.to_numpy(dtype=float)
+    assert np.isfinite(differences).all()
+    result, used = signed_rank(differences, alternative='greater', zero_method='wilcox', method='auto')
+    term_tests.append({'model': model, 'n': len(differences),
+                       'nonzero_n': int((differences != 0).sum()), 'statistic': float(result.statistic),
+                       'p': float(result.pvalue), 'method_used': used})
+term_tests = pd.DataFrame(term_tests)
+display(display_table(term_tests, 'process-term-tests'))
+```
+
+The output records the non-zero sample size, signed-rank statistic, raw p-value and method used for each retrieval method. Because these tests address the same research question, the raw p-values are read together and adjusted as one family.
+
+### 5.4 Holm correction
+The three method-specific tests address one research question. We adjust their p-values together
+to account for that family of tests. This is not a comparison between methods: each is tested
+against its own random-order reference. The adjustment changes the evidence threshold, not the AP differences.
+
+```{python}
+#| label: concept-holm
+term_tests['holm_p'] = holm(term_tests['p'])
+display(display_table(term_tests, 'process-term-holm'))
+```
+
+Holm adjustment changes the p-values while leaving the score differences unchanged. To assess the scale of the advantage rather than only its statistical evidence, we next estimate uncertainty around the mean AP difference.
+
+### 5.5 Bootstrap confidence intervals
+A p-value alone does not describe the size or uncertainty of the AP advantage. We estimate the
+mean concept difference and its percentile interval by resampling concepts with replacement.
+For each method the existing bootstrap call receives that method's difference vector and the
+fixed seed and resample count shown below. The interval therefore concerns the mean across
+concepts, whereas the signed-rank test concerns a location shift under its symmetry assumption.
+
+```{python}
+#| label: concept-bootstrap
+display({'seed': SEED, 'resamples': RESAMPLES, 'unit': 'concept', 'interval': '95% percentile'})
+term_intervals = []
+for model, sample in terms.groupby('model', sort=True):
+    differences = sample.difference.to_numpy(dtype=float)
+    lower, upper = bootstrap_mean(differences, resamples=RESAMPLES, seed=SEED)
+    term_intervals.append({'model': model, 'mean_ap': sample.mean_ap.mean(),
+                           'random_ap': sample.random_ap.mean(), 'mean_difference': differences.mean(),
+                           'median_difference': float(np.median(differences)),
+                           'ci_lower': float(lower), 'ci_upper': float(upper),
+                           'share_above_random': float((differences > 0).mean())})
+term_intervals = pd.DataFrame(term_intervals)
+term_results = term_intervals.merge(term_tests, on='model', validate='one_to_one')
+display(display_table(term_results, 'process-term-intervals'))
+```
+
+The intervals describe uncertainty in the mean across concept observations. Those observations can share a positive publication, however, so we next examine whether grouping by that publication changes the assessment of uncertainty.
+
+### 5.6 Dependence between concepts
+Concepts that share their agreed-positive publication need not provide independent evidence:
+properties of the same text can affect several concept scores. Treating every concept as
+independent can therefore make uncertainty look smaller than it is.
+**Status: exploratory analysis plan (RET-018), dependence check.** We attach the agreed-positive
+publication to each concept and average exact differences within publication groups before the
+second signed-rank test. The cluster bootstrap resamples publications with all their concepts
+and estimates the original concept-level mean; it does not weight publication means equally.
+Dependence through recurring non-candidates remains. We inspect the grouped samples before
+reading this check alongside the concept-level result.
+
+```{python}
+#| label: publication-dependence
+positive_document = {c['term']: c['positive'][0] for c in reference['concepts'] if c['evaluable']}
+positive_map = pd.DataFrame([{'term': term, 'positive_document': doc} for term, doc in positive_document.items()])
+publication_join = terms.merge(positive_map, on='term', how='left', validate='many_to_one', indicator=True)
+display({'concept_method_rows': len(terms), 'joined_rows': len(publication_join),
+         'unmatched_terms': int(publication_join['_merge'].ne('both').sum()),
+         'positive_publications': publication_join.positive_document.nunique()})
+display(display_table(publication_join.loc[publication_join.term.eq(EXAMPLE), ['term','model','positive_document','difference']], 'process-example-publication-group'))
+cluster_frames, document_tests = {}, []
+cluster_descriptions = []
+for model, sample in terms.groupby('model', sort=True):
+    clusters = positive_clusters(sample, positive_document)
+    cluster_frames[model] = clusters
+    differences = clusters.difference.to_numpy(dtype=float)
+    result, used = signed_rank(differences, alternative='greater', zero_method='wilcox', method='auto')
+    lower, upper = bootstrap_clusters(clusters, resamples=RESAMPLES, seed=SEED)
+    document_tests.append({'model': model, 'n': len(differences),
+                           'nonzero_n': int((differences != 0).sum()), 'statistic': float(result.statistic),
+                           'method_requested': 'auto', 'method_used': used,
+                           'mean_difference': float(sum(clusters.sum_exact, Fraction()) / int(clusters.terms.sum())),
+                           'ci_lower': float(lower), 'ci_upper': float(upper), 'p': float(result.pvalue)})
+    full_table(clusters[['positive_document','terms','sum_exact','difference']], f'{model}: complete publication-level sample')
+    cluster_descriptions.append({'model': model, 'n': len(differences), 'missing': int(np.isnan(differences).sum()),
+                                 'zeros': int((differences == 0).sum()), 'minimum': differences.min(),
+                                 'median': np.median(differences), 'maximum': differences.max()})
+document_results = pd.DataFrame(document_tests)
+document_results['holm_p'] = holm(document_results['p'])
+display(display_table(pd.DataFrame(cluster_descriptions), 'process-publication-sample-descriptives'))
+display(display_table(document_results, 'process-document-check'))
+```
+
+The publication groups contain fewer observations than the concept samples because several concepts share a positive publication. The grouped descriptives make this change of unit visible. The test and cluster interval must be read alongside the concept-level results, with their different weighting kept in view.
+
+### 5.7 Results and interpretation
+The quantity of interest is an AP advantage: concept mean AP minus its random-order expectation,
+not an average change in position. We read the estimated differences and their intervals
+together with the signed-rank tests. Concept and publication tests use separate three-method
+Holm families. Their different weighting and the remaining shared non-candidates limit what
+the dependence check can establish. The interpretation below is the same as in the summary report.
+
+```{python}
+#| label: concept-result-guards
+#| fig-alt: "Dumbbell chart compares each method mean AP with the random-order reference; the gap is the mean AP advantage."
+#| fig-cap: "How to read: the gap between the grey and the coloured point is the average advantage over a random order; the x-axis spans the full range of AP."
+F['random_ap'] = f"{term_results.random_ap.iloc[0]:.2f}"
+F['d_min'] = f"{term_results.mean_difference.min():+.2f}"
+F['d_max'] = f"{term_results.mean_difference.max():+.2f}"
+display(Image(data=figure_png(figure4(term_results, F))))
+assert term_tests.holm_p.lt(0.05).all()
+```
+
+```{python}
+#| label: interpret-above-random
+narrative("""**Interpretation.** All three methods achieve a higher mean AP than expected under a random ordering of the judged publications, so the concept definitions carry a signal that the tested retrieval methods can partly use. The difference is {d_min} to {d_max} against a random-order AP of {random_ap}: with only two or three candidates, a random order already places the positive high, which leaves little room above it. For BM25, the concept-level and publication-level analyses agree on an advantage over random ordering; for bge-m3 they agree as well, with a publication-level lower bound close to zero. For Qwen3, the publication-level signed-rank test remains significant, but the cluster-bootstrap interval includes zero. No test compares the methods with each other, so these results do not rank the methods.""")
+```
+
+## 6. Experiment 2 - Query formulation sensitivity
+### 6.1 Preparing paired query data
+**Status: exploratory analysis plan (RET-018).** To study wording, we retain the three query
+scores separately. A row of each matrix is one concept and the columns q1, q2 and q3 are its
+reciprocal ranks for Definition, Paraphrase and Plain language. No wording is averaged before
+the test. The example shows one paired row; complete matrices are expandable.
+
+```{python}
+#| label: wording-samples
+matrices = {}
+for model, sample in queries.groupby('model', sort=True):
+    matrix = sample.pivot(index='term', columns='query', values='reciprocal_rank').loc[:, list(VARIANTS)]
+    matrices[model] = matrix
+    display({'method': display_label(model), 'query_rows_before': len(sample), 'terms_after_pivot': len(matrix),
+             'wordings': matrix.shape[1], 'missing_cells': int(matrix.isna().sum().sum())})
+    display(display_table(matrix.loc[[EXAMPLE]].reset_index(), 'process-paired-example-' + model))
+    full_table(matrix.reset_index(), f'{model}: complete paired query matrix')
+```
+
+The paired matrices contain the same concepts for all three wordings, with no missing cells. The example row shows why wording effects must be examined within a concept rather than by treating the queries as independent concepts.
+
+### 6.2 Position stability
+Before testing a systematic wording effect, we describe how often a concept's positive keeps
+the same position across all wordings. Stability concerns that positive's position, not the
+whole ranking, and does not by itself imply successful recovery. The counts and example
+positions come from the same concept-level observations as the summary report.
+
+```{python}
+#| label: position-stability
+positions, stable_counts = position_stability(terms)
+display(display_table(stable_counts, 'process-stable-counts'))
+display(display_table(positions.loc[positions.term.eq(EXAMPLE)], 'process-example-stability'))
+```
+
+The counts show that retaining the same positive position is more common for the embedding methods than for BM25. Stability can still mean consistently missing first place. We next examine the mean AP for each wording before testing a systematic effect.
+
+### 6.3 Descriptive statistics
+We next group by method, query suffix and wording type and calculate mean reciprocal rank
+across concepts. These means show the direction and size of descriptive differences between
+wordings. They are summaries of repeated measurements, not new independent observations.
+
+```{python}
+#| label: wording-means-bootstrap
+wording_groups = ['model', 'query', 'variant_type']
+displayed_means = queries.groupby(wording_groups).agg(terms=('term','size'), mean_ap=('reciprocal_rank','mean')).reset_index()
+display(display_table(displayed_means, 'process-wording-means'))
+```
+
+The wording means are close for the embedding methods; BM25 has a larger descriptive spread. A repeated-measures test is needed to distinguish a systematic wording effect from the variation between concepts.
+
+### 6.4 Friedman test and wording intervals
+H0: the three wordings have the same distribution of within-concept ranks. Each concept supplies
+all three measurements, so a paired test is appropriate: it compares wordings within the same
+concept rather than mixing differences between concepts with differences between wordings.
+The existing call uses `scipy.stats.friedmanchisquare`; Holm adjustment covers the three methods.
+Power is low here, and the test does not account for concepts sharing publications.
+A non-significant result is not evidence that wording is irrelevant.
+
+```{python}
+#| label: wording-friedman
+friedman_rows = []
+for model, matrix in matrices.items():
+    result = friedman_sample(matrix.loc[:, ['q1','q2','q3']])
+    friedman_rows.append({'model': model, 'terms': len(matrix), 'statistic': float(result.statistic),
+                          'df': matrix.shape[1] - 1, 'p': float(result.pvalue)})
+friedman = pd.DataFrame(friedman_rows)
+friedman['holm_p'] = holm(friedman['p'])
+display(display_table(friedman, 'process-friedman'))
+```
+
+The adjusted Friedman results address a systematic difference between wordings. To show the
+scale and uncertainty of their means as well, we use the existing wording bootstrap. Its sample
+is one reciprocal rank per evaluable concept for each method and wording. One shared matrix of
+concept indices is drawn with the fixed seed and resample count, then reused for every combination;
+each interval is the percentile interval of the resampled means. The call below receives the
+same query observations, judged positions and displayed means used above.
+
+```{python}
+#| label: wording-intervals
+display({'seed': SEED, 'resamples': RESAMPLES, 'unit': 'concept',
+         'concepts_per_wording': len(evaluable), 'index_matrix': (RESAMPLES, len(evaluable)),
+         'reuse': 'the same concept indices for every method and wording', 'interval': '95% percentile'})
+study.tables = {'recoverability-concepts': reproduced_queries, 'judged-ranks': judged,
+                's05c-formulation-means': displayed_means, 's07-summary': term_results}
+wording_intervals = formulation_ci(study, METHODS, MODEL_IDS, WORDINGS)
+F.update({'f_' + key: p_value(friedman.loc[friedman.model.eq(model), 'holm_p'].item())
+          for key, model in zip(('bm25','qwen','bge'), MODEL_IDS)})
+display(display_table(wording_intervals, 'process-wording-intervals'))
+```
+
+```{python}
+#| label: figure-wording-means
+#| fig-alt: "Lines and bootstrap intervals show mean AP for Definition, Paraphrase and Plain language queries for BM25, Qwen3 and bge-m3."
+#| fig-cap: "How to read: the lines show how mean AP varies across query formulations. The intervals describe uncertainty in each mean; they do not directly test differences between formulations."
+display(Image(data=figure_png(figure6(wording_intervals, F))))
+```
+
+The intervals quantify uncertainty in each wording mean; they do not directly test differences between wordings. We next read these descriptive results with the paired test and its limitations.
+
+### 6.5 Results and interpretation
+The paired matrices supply the test observations; the means and intervals describe their scale.
+The interpretation concerns the positive's position for these particular wordings and is
+unchanged from the summary report.
+
+```{python}
+#| label: wording-result-guards
+F['evaluable'] = str(len(evaluable))
+assert friedman.holm_p.ge(0.05).all()
+```
+
+```{python}
+#| label: interpret-wording
+narrative("""**Interpretation.** No systematic advantage of any wording was shown. With {evaluable} concepts a moderate effect could go undetected, so this is not evidence that the wordings are equivalent. For these three wordings, the embedding methods kept the agreed positive at the same position more often than BM25. This descriptive difference suggests greater robustness to the tested wording variations; its mechanism was not investigated. With BM25, which matches shared words, the position of the agreed positive changes between wordings for most concepts. These counts concern the position of the agreed positive, not the whole ranking.""")
+```
+
+## 7. Experiment 3 - Concept-level recoverability
+### 7.1 Constructing recovery criteria
+**Status: exploratory analysis plan (RET-018), descriptive criteria.** A mean can hide whether
+success recurs for the same concept. Strict requires the positive first for every query;
+Lenient requires it first for at least two; Definition query first concerns q1 regardless of
+the other wordings. The existing concept-level observations already contain these flags.
+We display them before counting how many concepts meet each criterion.
+
+```{python}
+#| label: recoverability-criteria
+main, wide, criterion_counts, strict_all = recoverability_tables(terms)
+display(display_table(main.loc[main.term.eq(EXAMPLE)], 'process-example-criteria'))
+display({'concept_method_rows': len(main), 'wide_concept_rows': len(wide)})
+```
+
+The example flags summarize the positions already seen, rather than adding a new score. The long and wide views retain the same concept observations. Counting the flags next shows how often recovery is consistent across the evaluable set.
+
+### 7.2 Strict and Lenient recovery
+Counts within each method describe the consistency of recovery across concepts. The random-order
+expectation is shown only for the definition query, as the sum of each concept's chance of a
+first-place positive. No random-order value is assigned to Strict or Lenient because the three
+queries are not independent. The figure presents these same descriptive counts.
+
+```{python}
+#| label: criteria-first-place-chance
+display(display_table(criterion_counts, 'process-criterion-counts'))
+chance_definition = definition_chance(reference)
+display(display_table(chance_definition, 'process-definition-chance'))
+```
+
+```{python}
+#| label: figure-recovery-criteria
+#| fig-alt: "Grouped bars show concept counts meeting Strict, Lenient and Definition query first; the definition group includes the random-order expectation."
+#| fig-cap: "How to read: taller bars mean more concepts whose agreed positive is ranked first."
+display(Image(data=figure_png(figure8(criterion_counts, chance_definition, F))))
+```
+
+The criteria expose a distinction hidden by the overall mean: first place for one wording is not the same as consistent first place. The complete concept tables retain which assignments contribute to each count.
+
+### 7.3 Concept-level results
+The full long table retains one observation per concept and method; the wide table presents
+the same observations side by side. These expandable results let a reader inspect individual
+concepts without turning their few judged publications into a general claim about the concept.
+
+```{python}
+#| label: full-concept-results
+full_table(main, 'All per-concept results')
+full_table(wide, 'The same results, one row per concept')
+```
+
+The full observations show that recovery varies across concepts and wordings. We next identify the small set already reported as satisfying Strict with every method.
+
+### 7.4 Cross-method observations
+The list below identifies the already reported concepts meeting Strict for every method.
+It describes those cases; it introduces neither a complementarity analysis nor a test comparing methods.
+
+```{python}
+#| label: cross-method-strict
+display(display_table(strict_all, 'process-strict-all'))
+```
+
+The listed concepts meet the strict criterion across the methods examined here. This result rests on their particular judged publications, which limits generalization beyond those cases.
+
+```{python}
+#| label: interpret-concept-recoverability
+narrative("""**Interpretation.** Recoverability is concept-specific. A few concepts are recovered by every method and wording; for many others at least one method or wording ranks a non-candidate first. A single concept's result rests on one agreed positive and two or three judged publications and should not be read as a general property of the concept.""")
+```
+
+## 8. Exploratory facet-level analysis
+### 8.1 Aggregation by facet
+**Status: exploratory analysis plan (RET-018), descriptive.** Facet means help locate the scope of
+the observed results, but the concepts within a facet remain the units being averaged.
+We first average query wordings within a concept, then take an unweighted mean of those concept
+scores within each facet and method. Publications do not become additional independent observations.
+
+```{python}
+#| label: facet-samples
+facet_aggregation = terms.groupby(['facet', 'model']).agg(
+    evaluable_terms=('term', 'size'), mean_ap=('mean_ap', lambda x: _mean(x.tolist())),
+    random_ap=('random_ap', lambda x: _mean(x.tolist()))).reset_index()
+full_table(facet_aggregation, 'All facet by method aggregates')
+```
+
+Facet averages retain the concept as the unit and expose how few evaluable concepts support some rows. We read those means with the corresponding coverage in the next table.
+
+### 8.2 Coverage and descriptive results
+The final facet display uses the reconstructed facet/Overall results. Facets without evaluable
+concepts are omitted, so coverage must be read with the scores. With few evaluable concepts per
+facet, the averages describe a small set of cases rather than properties of the facets.
+
+```{python}
+#| label: facet-results
+facets = facet_table(study)
+display(display_table(facets, 'process-facets'))
+```
+
+The facet display preserves the same descriptive aggregates as the summary report. Uneven coverage limits interpretation of differences between facets; the discussion therefore returns to the concept-level scope and the study limitations.
+
+## 9. Discussion and limitations
+### 9.1 Answers to the research questions
+```{python}
+#| label: research-question-answers
+answer_summary = term_results.set_index('model')
+F.update({
+    **{'ap_' + key: f"{answer_summary.loc[model, 'mean_ap']:.2f}"
+       for model, key in zip(MODEL_IDS, ('bm25', 'qwen', 'bge'))},
+    'random_ap': f"{term_results.random_ap.iloc[0]:.2f}",
+    'strict_min': str(int(criterion_counts.Strict.min())),
+    'strict_max': str(int(criterion_counts.Strict.max())),
+    'evaluable': str(len(evaluable)),
+    'strict_all': str(len(strict_all)),
+})
+fact_differences = {
+    name: {'computed': value, 'recorded': inputs.facts.get(name)}
+    for name, value in F.items() if value != inputs.facts.get(name)
+}
+assert not fact_differences, f'Research-question facts differ from run receipt: {fact_differences}'
+narrative("""| Question | Answer |
+| --- | --- |
+| RQ1 | All three methods achieved a higher mean AP than a random order ({ap_bm25}, {ap_qwen} and {ap_bge} against {random_ap}); the publication-level check leaves the Qwen3 advantage uncertain. |
+| RQ2 | No systematic advantage of any wording was shown after Holm adjustment. |
+| RQ3 | The agreed positive was first for all three queries in {strict_min} to {strict_max} of {evaluable} concepts, depending on the method; {strict_all} concepts met this with every method. |""")
+```
+
+### 9.2 Implications for RevMeta
+Under the tested conditions, text retrieval reproduces the concept assignments only in part.
+This indicates potential complementarity between explicit, evidence-linked concept assignments
+and text search. It does not show that assignments are correct or that they help searchers.
+
+### 9.3 Limitations
+The reference is model-derived. The evaluable concepts are a selected subset, concepts share
+publications, and the inferential analyses were chosen after the overall results were seen.
+A retrieval failure does not show that information is absent from the text. No test compares methods.
+The evaluable concepts may differ systematically from those that could not be evaluated;
+the direction of this possible selection bias is unknown.
+
+## 10. Reproducibility information
+### 10.1 Software environment
+The recorded data and software versions make the calculation inspectable and repeatable.
+Interactive execution computes in memory; the report command starts a clean kernel for each
+document and writes the HTML reports and shared run record. The summary notebook is saved without outputs.
+
+```{python}
+#| label: software-environment
+import platform
+display({'python': platform.python_version(), 'numpy': np.__version__, 'pandas': pd.__version__,
+         'scipy': scipy.__version__, 'seed': SEED, 'bootstrap_resamples': RESAMPLES})
+```
+
+The versions and resampling settings identify the computational environment used above. The final check connects the reproduced observations and statistics to the independently recorded study results.
+
+### 10.2 Recorded data and consistency checks
+**Status: consistency check.** We now compare the reconstruction with previously recorded results.
+The direct targets under `resources/retrieval/analysis/recoverability/tables/` are
+`concept-results.csv` (concept-by-method results), `method-tests.csv` (concept-level tests and
+intervals), `wording-tests.csv` (Friedman results), `wording-means.csv` (wording bootstrap
+intervals) and `facets.csv` (facet results). Views of `concept-results.csv` supply the positive
+position triples, stable-position counts and recovery-criterion counts. The wording-mean
+view takes means from `wording-means.csv`, maps the method and wording labels and takes
+concept counts from `concept-results.csv`. The publication-level test and cluster-interval
+view selects and renames the corresponding columns of `method-tests.csv`.
+The remaining saved CSV, `non-evaluable-concepts.csv`, records matched-publication fates;
+it is not a target of these comparisons.
+
+The frozen experiment targets under `resources/retrieval/analysis/recoverability/data/experiment/`
+are `tables/recoverability-concepts.csv` for query-level scores,
+`tables/recoverability-results.csv` for facet/Overall aggregates and
+`results/recoverability.json` for the reconstructed scoring fields. Expected judged positions
+are derived from the last file's saved `condensed_document_ids`, with classes and evaluability
+from `reference/reference.json` and planned strata from the pinned
+`resources/retrieval/analysis/recoverability/data/profiles/series-A.json`.
+These are consistency checks against previously recorded results, not an independent validation;
+none of the comparison targets replaces the reconstructed values.
+Classes, counts and positions must agree exactly.
+Floating values use the existing relative tolerance 5e-12 and absolute tolerance 5e-13, which
+accommodate CSV serialization. Every difference is shown and stops execution.
+
+```{python}
+#| label: provenance-comparisons
+display(Markdown(f'Code commit: `{CODE_COMMIT}`. Historical source commit: `{inputs.source_commit}`.'))
+full_table(pd.DataFrame([{'path': name, 'sha256': pin} for name, pin in sorted(inputs.input_sha256.items())]), 'Recorded data files and SHA-256 values')
+checkpoint_names = ('judged-ranks', 's06-term-recoverability', 's05a-positive-positions', 's05a-stable-counts',
+                    's05b-friedman', 's05c-formulation-means', 's06-criterion-counts',
+                    's05d-formulation-ci', 's07-summary', 's07-dependence-check', 's09-facets')
+checkpoints = load_checkpoints(ROOT, checkpoint_names)
+expected_judged = checkpoints['judged-ranks'].assign(document_id=lambda d: d.document_id.astype(str))
+checks['all judged positions'] = comparison(judged, expected_judged, keys=['term','variant_id','method','document_id'])
+checks['concept × method sample'] = comparison(main, checkpoints['s06-term-recoverability'], keys=['term','model'])
+checks['positive positions'] = comparison(positions, checkpoints['s05a-positive-positions'], keys=['term','model'])
+checks['stable counts'] = comparison(stable_counts, checkpoints['s05a-stable-counts'], keys=['model'])
+checks['Friedman'] = comparison(friedman, checkpoints['s05b-friedman'], keys=['model'])
+checks['wording means'] = comparison(displayed_means, checkpoints['s05c-formulation-means'], keys=['model','query','variant_type'])
+checks['wording bootstrap intervals'] = comparison(wording_intervals, checkpoints['s05d-formulation-ci'], keys=['method','wording'])
+checks['criteria counts'] = comparison(criterion_counts, checkpoints['s06-criterion-counts'], keys=['model'])
+expected_term = checkpoints['s07-summary']
+checks['concept tests and intervals'] = comparison(term_results, expected_term[term_results.columns], keys=['model'])
+checks['publication tests and cluster intervals'] = comparison(document_results, checkpoints['s07-dependence-check'], keys=['model'])
+checks['facets'] = comparison(facets, checkpoints['s09-facets'], keys=['facet'])
+comparison_summary = pd.DataFrame([{'checkpoint': name, 'differences': len(frame)} for name, frame in checks.items()])
+display(display_table(comparison_summary, 'process-consistency-summary'))
+for name, frame in checks.items():
+    if not frame.empty:
+        display(Markdown('**Differences: ' + name + '**'))
+        display(frame)
+assert all(frame.empty for frame in checks.values()), 'Differences require investigation; no automatic acceptance'
+```
+
+Every comparison reports zero differences. The reference classes, positions, scores, samples and inferential results therefore reproduce the recorded study within the stated numerical tolerance.
+
+### 10.3 Analysis plan and changes
+The exploratory analysis plan (RET-018) records the analysis choices and their history; the
+summary's Appendix D retains the original entries. The reference, saved rankings, metrics and
+statistical procedures are unchanged. This narrative makes their connections visible without
+adding another experiment.
+
+The narrative style follows the owner's R Markdown replication package:
+[Zenodo record 17141560](https://zenodo.org/records/17141560), DOI 10.5281/zenodo.17141560.
+No reference-package files are bundled here.
