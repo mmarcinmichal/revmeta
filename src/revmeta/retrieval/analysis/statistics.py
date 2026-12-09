@@ -13,6 +13,59 @@ SEED = 20261204
 RESAMPLES = 10_000
 
 
+def exact_scores(positions: list[int], judged_count: int) -> tuple[Fraction, Fraction]:
+    """Keep the existing one-positive mean and random AP exact until subtraction."""
+    mean = sum((Fraction(1, int(p)) for p in positions), Fraction()) / len(positions)
+    random = sum((Fraction(1, r) for r in range(1, judged_count + 1)), Fraction()) / judged_count
+    return mean, random
+
+
+def signed_rank(d: np.ndarray, *, alternative: str, zero_method: str, method: str) -> tuple:
+    """Apply the existing signed-rank call and record the pinned SciPy auto policy."""
+    test = stats.wilcoxon(d, alternative=alternative, zero_method=zero_method, method=method)
+    nonzero = d[d != 0]
+    ties = len(np.unique(np.abs(nonzero))) < len(nonzero)
+    used = "asymptotic" if ties or len(nonzero) != len(d) else "exact"
+    return test, used
+
+
+def bootstrap_mean(d: np.ndarray, *, resamples: int, seed: int) -> np.ndarray:
+    """Percentile interval for a mean, resampling the supplied observations."""
+    rng = np.random.default_rng(seed)
+    sampled = d[rng.integers(0, len(d), size=(resamples, len(d)))].mean(axis=1)
+    return np.quantile(sampled, [0.025, 0.975])
+
+
+def positive_clusters(group: pd.DataFrame, positive_document: dict) -> pd.DataFrame:
+    """Group exact term differences by their agreed-positive publication."""
+    clusters = {}
+    for row in group.itertuples():
+        mean, random = exact_scores([row.q1, row.q2, row.q3], int(row.judged_count))
+        clusters.setdefault(positive_document[row.term], []).append(mean - random)
+    rows = []
+    for document in sorted(clusters, key=int):
+        values = clusters[document]
+        total = sum(values, Fraction())
+        rows.append({"positive_document": document, "terms": len(values),
+                     "sum_exact": total, "difference": float(total / len(values))})
+    return pd.DataFrame(rows)
+
+
+def bootstrap_clusters(groups: pd.DataFrame, *, resamples: int, seed: int) -> np.ndarray:
+    """Resample publications with all their terms; estimate the original term mean."""
+    rng = np.random.default_rng(seed)
+    selected = rng.integers(0, len(groups), size=(resamples, len(groups)))
+    sums = np.array([float(value) for value in groups.sum_exact])
+    sizes = groups.terms.to_numpy(dtype=int)
+    boot = sums[selected].sum(axis=1) / sizes[selected].sum(axis=1)
+    return np.quantile(boot, [0.025, 0.975])
+
+
+def friedman_sample(matrix: pd.DataFrame) -> object:
+    """Apply the existing repeated-measures test to the visible term-by-query matrix."""
+    return stats.friedmanchisquare(*matrix.to_numpy().T)
+
+
 def holm(pvalues: object) -> np.ndarray:
     """Adjust a family of p-values using Holm's step-down procedure."""
     pvalues = np.asarray(pvalues, dtype=float)
@@ -35,7 +88,7 @@ def friedman_test(queries: pd.DataFrame, query_order: tuple[str, ...]) -> pd.Dat
         matrix = group.pivot(
             index="term", columns="query", values="reciprocal_rank"
         ).loc[:, list(query_order)]
-        test = stats.friedmanchisquare(*matrix.to_numpy().T)
+        test = friedman_sample(matrix)
         friedman.append(
             {
                 "model": model,
@@ -56,16 +109,11 @@ def random_comparison(terms: pd.DataFrame) -> pd.DataFrame:
     for model, group in terms.groupby("model", sort=True):
         d = group["difference"].to_numpy(dtype=float)
         assert len(d) == 35 and np.isfinite(d).all()
-        test = stats.wilcoxon(
+        test, used = signed_rank(
             d, alternative="greater", zero_method="wilcox", method="auto"
         )
         nonzero = d[d != 0]
-        ties = len(np.unique(np.abs(nonzero))) < len(nonzero)
-        # Pinned SciPy auto policy at n=35: ties/zeros -> asymptotic; otherwise exact.
-        used = "asymptotic" if ties or len(nonzero) != len(d) else "exact"
-        rng = np.random.default_rng(SEED)
-        sampled = d[rng.integers(0, len(d), size=(RESAMPLES, len(d)))].mean(axis=1)
-        lower, upper = np.quantile(sampled, [0.025, 0.975])
+        lower, upper = bootstrap_mean(d, resamples=RESAMPLES, seed=SEED)
         rows.append(
             {
                 "model": model,
@@ -106,33 +154,16 @@ def dependence_check(inputs: AnalysisInputs, terms: pd.DataFrame) -> tuple:
     assert tuple(counts.values()) == (97, 51, 35, 26)
     rows = []
     for model, group in terms.groupby("model", sort=True):
-        clusters = {}
-        for row in group.itertuples():
-            positions = (row.q1, row.q2, row.q3)
-            n = int(row.judged_count)
-            mean = sum((Fraction(1, int(p)) for p in positions), Fraction()) / len(
-                positions
-            )
-            random = sum((Fraction(1, r) for r in range(1, n + 1)), Fraction()) / n
-            clusters.setdefault(positive_document[row.term], []).append(mean - random)
-        ordered = [clusters[d] for d in sorted(clusters, key=int)]
-        sums_exact = [sum(values, Fraction()) for values in ordered]
-        sizes = np.array([len(values) for values in ordered], dtype=int)
-        d = np.array([float(total / size) for total, size in zip(sums_exact, sizes)])
+        groups = positive_clusters(group, positive_document)
+        sums_exact = groups.sum_exact.tolist()
+        sizes = groups.terms.to_numpy(dtype=int)
+        d = groups.difference.to_numpy(dtype=float)
         assert len(d) == counts["positive_documents"]
-        test = stats.wilcoxon(
+        test, used = signed_rank(
             d, alternative="greater", zero_method="wilcox", method="auto"
         )
         nonzero = d[d != 0]
-        ties = len(np.unique(np.abs(nonzero))) < len(nonzero)
-        # Pinned SciPy auto policy at n=26, as at n=35 in the term-level check.
-        used = "asymptotic" if ties or len(nonzero) != len(d) else "exact"
-        rng = np.random.default_rng(SEED)
-        selected = rng.integers(0, len(d), size=(RESAMPLES, len(d)))
-        sums = np.array([float(value) for value in sums_exact])
-        # Each sampled document brings all its terms; replicate term counts vary.
-        boot = sums[selected].sum(axis=1) / sizes[selected].sum(axis=1)
-        lower, upper = np.quantile(boot, [0.025, 0.975])
+        lower, upper = bootstrap_clusters(groups, resamples=RESAMPLES, seed=SEED)
         rows.append(
             {
                 "model": model,

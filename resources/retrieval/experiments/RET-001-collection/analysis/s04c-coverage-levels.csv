@@ -1,4 +1,0 @@
-level,facets,concepts,source_paths
-Vocabulary,14,102,resources/vocabulary/inputs/registry.json
-SCALE-97 query and test scope,12,97,resources/retrieval/experiments/RET-001-collection/tables/recoverability-concepts.csv; resources/retrieval/experiments/RET-001-collection/reference/reference.json
-Evaluable,10,35,resources/retrieval/experiments/RET-001-collection/reference/reference.json

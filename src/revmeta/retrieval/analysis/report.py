@@ -19,9 +19,9 @@ import pandas as pd
 import scipy
 
 from ..io import sha256
-from ..io import csv_bytes as _csv
-from .data import EXPERIMENT, AnalysisInputs
-from .report_tables import METHODS, MODEL_IDS, MODEL_LABELS, WORDINGS, concept_name, p_value
+from .data import ANALYSIS, TABLE_FILES, AnalysisInputs, load_report_inputs
+from .report_tables import (METHODS, MODEL_IDS, MODEL_LABELS, WORDINGS, compute_tables, concept_name,
+                            p_value, report_facts)
 from .statistics import SEED
 
 LABELS = {
@@ -95,10 +95,50 @@ LABELS = {
 }
 
 
+def comparison(actual: pd.DataFrame, expected: pd.DataFrame, *, keys: list[str]) -> pd.DataFrame:
+    """List every checkpoint difference; floats use the existing CSV tolerance."""
+    import numpy as np
+
+    left = actual.set_index(keys).sort_index()
+    right = expected.set_index(keys).sort_index()
+    if set(left.columns) != set(right.columns) or not left.index.equals(right.index):
+        return pd.DataFrame([{"key": "structure", "column": "rows/columns",
+                              "actual": repr((left.index.tolist(), left.columns.tolist())),
+                              "expected": repr((right.index.tolist(), right.columns.tolist()))}])
+    differences = []
+    for column in right:
+        a, b = left[column], right[column]
+        if pd.api.types.is_numeric_dtype(a) and pd.api.types.is_numeric_dtype(b):
+            floating = pd.api.types.is_float_dtype(a) or pd.api.types.is_float_dtype(b)
+            same = (np.isclose(a.astype(float), b.astype(float), rtol=5e-12, atol=5e-13, equal_nan=True)
+                    if floating else a.eq(b).to_numpy())
+        else:
+            same = (a.fillna("<NA>").eq(b.fillna("<NA>"))).to_numpy()
+        for key in left.index[~same]:
+            differences.append({"key": str(key), "column": column,
+                                "actual": a.loc[key], "expected": b.loc[key]})
+    return pd.DataFrame(differences, columns=["key", "column", "actual", "expected"])
+
+
+def full_table(frame: pd.DataFrame, title: str) -> None:
+    """Keep a complete intermediate table available without overwhelming the narrative."""
+    from html import escape
+    from IPython.display import HTML, display
+
+    shown = frame.copy()
+    for column in shown:
+        if pd.api.types.is_string_dtype(shown[column]) or shown[column].dtype == object:
+            shown[column] = shown[column].map(display_label)
+    shown = shown.rename(columns={c: header(c) for c in shown})
+    display(HTML("<details><summary>" + escape(display_label(title)) + "</summary>" +
+                 shown.to_html(index=False, escape=True) + "</details>"))
+
+
 def display_label(value: object) -> object:
     """Format display label."""
     if not isinstance(value, str):
         return value
+    value = {"Embeddings": "Qwen3", "Embeddings (sensitivity)": "bge-m3"}.get(value, value)
     for old, new in zip(MODEL_IDS, METHODS):
         value = re.sub(f"\\b{old}\\b", new, value)
     if value.startswith("revmeta:"):
@@ -130,8 +170,8 @@ def header(column: str) -> str:
     return display_label(LABELS.get(column, column))
 
 
-def display_table(frame: pd.DataFrame, name: str) -> DisplayTable:
-    """Format display table."""
+def display_table(frame: pd.DataFrame, name: str, *, ci_decimals: int = 2) -> DisplayTable:
+    """Format a table, with optional extra precision for confidence bounds."""
     shown = frame.copy()
     for column in shown:
         if pd.api.types.is_string_dtype(shown[column]) or shown[column].dtype == object:
@@ -148,6 +188,8 @@ def display_table(frame: pd.DataFrame, name: str) -> DisplayTable:
             formats[header(column)] = (
                 p_value
                 if low == "p" or low.endswith("_p") or "holm p" in low
+                else "{:." + str(ci_decimals) + "f}"
+                if low.endswith(("ci_lower", "ci_upper"))
                 else "{:+.2f}"
                 if "difference" in low
                 else "{:.2f}"
@@ -174,46 +216,34 @@ def figure_png(figure: plt.Figure, *, legacy: bool = False) -> bytes:
     return buffer.getvalue()
 
 
+def figure_image(png: bytes, *, alt: str) -> object:
+    """Display unchanged PNG bytes with alt text in notebook and HTML exports."""
+    from base64 import b64encode
+    from html import escape
+    from IPython.display import HTML
+
+    data = b64encode(png).decode("ascii")
+    return HTML('<img src="data:image/png;base64,' + data + '" alt="' + escape(alt) + '">')
+
+
 def write_outputs(
     root: Path,
     inputs: AnalysisInputs,
     tables: dict,
-    pngs: dict,
     facts: dict,
     code_commit: str,
 ) -> dict:
-    """Write in-memory results and return the metadata for the single run receipt."""
-    from .judged_ranks import COLUMNS
-
-    excluded = {
-        "recoverability-concepts",
-        "recoverability-results",
-        "s01-design-flow",
-        "s03-example-positions",
-        "s06-concept-heatmap",
-        "t1-experiment1",
-    }
-    out = Path(root) / EXPERIMENT / "analysis"
-    out.mkdir(parents=True, exist_ok=True)
+    """Write only the six retained tables; figures stay in the rendered reports."""
+    out = Path(root) / ANALYSIS
+    (out / "tables").mkdir(parents=True, exist_ok=True)
     rows = {}
-    for name, frame in tables.items():
-        if name in excluded:
-            continue
-        if name == "judged-ranks":
-            records = frame.to_dict("records")
-            for record in records:
-                record["evaluable"] = str(record["evaluable"]).lower()
-            payload = _csv(COLUMNS, records)
-        else:
-            payload = frame.to_csv(
-                index=False, lineterminator="\n", float_format="%.17g"
-            ).encode("utf-8")
-        (out / (name + ".csv")).write_bytes(payload)
-        rows[name + ".csv"] = len(frame)
-    for name, payload in pngs.items():
-        path = out / "figures" / (name + ".png")
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(payload)
+    for key, filename in TABLE_FILES.items():
+        frame = tables[key]
+        name = "tables/" + filename
+        (out / name).write_bytes(frame.to_csv(
+            index=False, lineterminator="\n", float_format="%.17g"
+        ).encode("utf-8"))
+        rows[name] = len(frame)
     return {
         "record": "RET-019",
         "code_commit": code_commit,
@@ -231,110 +261,90 @@ def write_outputs(
             "csv_float_format": "%.17g",
         },
         "versions": {
-            "numpy": np.__version__,
-            "pandas": pd.__version__,
-            "scipy": scipy.__version__,
-            "matplotlib": matplotlib.__version__,
+            "numpy": np.__version__, "pandas": pd.__version__,
+            "scipy": scipy.__version__, "matplotlib": matplotlib.__version__,
         },
     }
 
 
 def finish_run(root: Path, context: dict) -> dict:
-    """Hash every analysis payload and refresh the receipt and experiment index."""
-    out = Path(root) / EXPERIMENT / "analysis"
-    receipt_path = out / "report" / "run.receipt.json"
+    """Pin exactly two HTML reports and six CSVs in the single run receipt."""
+    out = Path(root) / ANALYSIS
     row_counts = context.pop("rows")
+    names = ["recoverability.html", "recoverability-analysis.html", *row_counts]
     context["outputs"] = {
-        path.relative_to(out).as_posix(): {
-            "sha256": sha256(path.read_bytes()),
-            "rows": row_counts.get(path.relative_to(out).as_posix()),
-        }
-        for path in sorted(out.rglob("*"))
-        if path.is_file() and path != receipt_path
+        name: {"sha256": sha256((out / name).read_bytes()), "rows": row_counts.get(name)}
+        for name in sorted(names)
     }
-    receipt_path.write_text(
+    (out / "run.receipt.json").write_text(
         json.dumps(context, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
-        encoding="utf-8",
-        newline="\n",
-    )
-    index_path = out.parent / "index.json"
-    index = json.loads(index_path.read_bytes()) if index_path.exists() else {"files": {}}
-    index["files"] = {
-        name: pin
-        for name, pin in index["files"].items()
-        if not name.startswith("analysis/")
-    }
-    index["files"].update(
-        {
-            "analysis/" + path.relative_to(out).as_posix(): sha256(path.read_bytes())
-            for path in sorted(out.rglob("*"))
-            if path.is_file()
-        }
-    )
-    index_path.write_text(
-        json.dumps(index, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
-        encoding="utf-8",
-        newline="\n",
+        encoding="utf-8", newline="\n",
     )
     return context
 
 
-def run_report(root: Path, executed_notebook: Path | None = None) -> dict:
-    """Execute in memory and export the report with nbconvert's built-in template."""
+def quarto_command() -> list[str]:
+    """Use the CLI entry point installed in this interpreter's pinned extra."""
+    import os
+    import sysconfig
+
+    return [str(Path(sysconfig.get_path("scripts")) / ("quarto.exe" if os.name == "nt" else "quarto"))]
+
+
+REPORTS = ("recoverability.qmd", "recoverability-analysis.qmd")
+
+
+def run_report(root: Path) -> dict:
+    """Render both Quarto reports in temporary storage, then write the tables and one receipt."""
+    import os
+    import sys
+    import tempfile
+    import shutil
+    import importlib.metadata
+    import platform
     import nbformat
     import nbclient
-    import nbconvert
-    import platform
-    from nbclient import NotebookClient
-    from nbconvert import HTMLExporter
 
     root = Path(root).resolve()
-    dirty = subprocess.check_output(
-        ["git", "status", "--porcelain", "--untracked-files=all", "--", "src/revmeta/retrieval"],
-        cwd=root,
-        text=True,
+    source_paths = ["src/revmeta/retrieval", *(f"{ANALYSIS}/{name}" for name in REPORTS)]
+    status = subprocess.check_output(
+        ["git", "status", "--porcelain", "--untracked-files=all", "--", *source_paths],
+        cwd=root, text=True,
+    )
+    # Python bytecode is not source; the public base has no .gitignore to hide it.
+    dirty = "".join(
+        line + "\n" for line in status.splitlines()
+        if not (line.startswith("?? ") and ("/__pycache__/" in "/" + line[3:] or line.endswith(".pyc")))
     )
     if dirty:
         raise ValueError("Report requires committed retrieval source; uncommitted changes:\n" + dirty)
-    notebook = nbformat.read(
-        root / "src/revmeta/retrieval/analysis/recoverability.ipynb", as_version=4
-    )
-    # Interactive execution only displays results; this command owns file writes.
-    notebook.cells.append(
-        nbformat.v4.new_code_cell(
-            "from revmeta.retrieval.analysis.report import write_outputs\n"
-            "context = write_outputs(ROOT, inputs, tables, pngs, F, CODE_COMMIT)\n"
-            "display({'application/json': context}, raw=True)",
-            id="run-context",
-            metadata={"tags": ["remove_cell"]},
-        )
-    )
-    NotebookClient(
-        notebook,
-        timeout=180,
-        record_timing=False,
-        resources={"metadata": {"path": str(root)}},
-    ).execute()
-    context = notebook.cells.pop().outputs[0].data["application/json"]
-    html, _ = HTMLExporter(
-        exclude_input=True, exclude_output_prompt=True, embed_images=True
-    ).from_notebook_node(notebook)
-    out = root / EXPERIMENT / "analysis" / "report"
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "recoverability.html").write_text(html, encoding="utf-8", newline="\n")
-    if executed_notebook is not None:
-        path = Path(executed_notebook)
-        path.parent.mkdir(parents=True, exist_ok=True)
-        nbformat.write(notebook, path)
-        path.write_bytes(path.read_bytes().replace(b"\r\n", b"\n"))
-    context["versions"].update(
-        {
-            "nbformat": nbformat.__version__,
-            "nbclient": nbclient.__version__,
-            "nbconvert": nbconvert.__version__,
-            "python": platform.python_version(),
-        }
-    )
+    out = root / ANALYSIS
+    env = os.environ.copy()
+    env["QUARTO_PYTHON"] = sys.executable
+    env["PYTHONPATH"] = str(root / "src")
+    env["PATH"] = str(Path(sys.executable).parent) + os.pathsep + env["PATH"]
+    rendered = {}
+    # Quarto may create intermediate notebooks and resource folders. They never enter the bundle.
+    with tempfile.TemporaryDirectory(prefix="revmeta-quarto-") as temporary:
+        for name in REPORTS:
+            qmd = Path(temporary) / name
+            shutil.copyfile(out / name, qmd)
+            subprocess.run([*quarto_command(), "render", str(qmd), "--to", "html",
+                            "--execute-dir", str(root), "--no-execute-daemon"],
+                           cwd=root, env=env, check=True)
+            rendered[qmd.with_suffix(".html").name] = qmd.with_suffix(".html").read_bytes()
+    inputs = load_report_inputs(root)
+    tables = compute_tables(inputs)
+    code_commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    context = write_outputs(root, inputs, tables, report_facts(inputs, tables), code_commit)
+    for name, html in rendered.items():
+        (out / name).write_bytes(html)
+    context["versions"].update({
+        "nbformat": nbformat.__version__, "nbclient": nbclient.__version__,
+        "python": platform.python_version(),
+        "quarto-cli": importlib.metadata.version("quarto-cli"),
+        "quarto": subprocess.check_output([*quarto_command(), "--version"], text=True).strip(),
+    })
     return finish_run(root, context)
 
 
@@ -596,12 +606,10 @@ def plot_terms(terms: pd.DataFrame, *, differences: bool=False) -> plt.Figure:
 if __name__ == "__main__":
     import argparse
 
-    parser = argparse.ArgumentParser(
-        description="Execute the recoverability report without saving notebook outputs."
-    )
-    parser.add_argument("--executed-notebook", type=Path)
-    arguments = parser.parse_args()
+    argparse.ArgumentParser(
+        description="Render both recoverability reports and write the tables and run receipt."
+    ).parse_args()
     root = next(
         p for p in (Path.cwd(), *Path.cwd().parents) if (p / "pyproject.toml").is_file()
     )
-    run_report(root, arguments.executed_notebook)
+    run_report(root)
