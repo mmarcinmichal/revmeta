@@ -227,7 +227,7 @@ Use the Codebook for annotation decisions and the complete SSSOM TSV for mapping
 
 ### Scope and version
 
-**Citation metadata:** Root [`CITATION.cff`](../../CITATION.cff) identifies *RevMeta — Review Metadata* as a dataset, names **Marcin Michał Mirończuk** as resource author, and records version `3.0.0` under Apache-2.0. The earlier public v1.0.0 has DOI [10.5281/zenodo.24743918](https://doi.org/10.5281/zenodo.24743918); that DOI does not identify version 3.0.0. Version changes are recorded in [CHANGELOG.md](../../CHANGELOG.md). Citation metadata alone is not publication authorization.
+**Citation metadata:** Root [`CITATION.cff`](../../CITATION.cff) identifies *RevMeta — Review Metadata* as a dataset, names **Marcin Michał Mirończuk** as resource author, and records version `3.0.0` under Apache-2.0 with its version DOI. To cite this version, use [10.5281/zenodo.25086877](https://doi.org/10.5281/zenodo.25086877); to cite RevMeta across all versions, use [10.5281/zenodo.24743917](https://doi.org/10.5281/zenodo.24743917). Version changes are recorded in [CHANGELOG.md](../../CHANGELOG.md). Citation metadata alone is not publication authorization.
 
 RevMeta (Review Metadata) is a **SKOS controlled vocabulary**, not an OWL reasoning ontology. `VERSION=3.0.0` is the version of the buildable resource; the version becomes a public release only when a matching tag and GitHub Release have been explicitly authorized and created. A version number is neither a DOI nor independent scientific certification.
 

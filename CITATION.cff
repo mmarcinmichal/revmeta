@@ -6,6 +6,8 @@ authors:
   - family-names: "Mirończuk"
     given-names: "Marcin Michał"
 version: "3.0.0"
+doi: "10.5281/zenodo.25086877"
+date-released: "2026-12-11"
 license: Apache-2.0
 abstract: >-
   Controlled SKOS vocabulary for describing methodological features of
