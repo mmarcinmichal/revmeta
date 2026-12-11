@@ -6,6 +6,7 @@ import io
 import hashlib
 import json
 import re
+import subprocess
 from pathlib import Path
 
 
@@ -56,11 +57,21 @@ def file_pin(path: Path, root: Path) -> dict:
             "sha256": sha256(path.read_bytes())}
 
 
-def verify_pin(pin: dict, root: Path) -> Path:
+def verify_pin(pin: dict, root: Path, *, git_blob: str | None = None) -> Path:
+    """Verify checkout bytes or an explicit historical blob; return its logical path."""
     path = (root / pin["path"]).resolve()
     if not path.is_relative_to(root.resolve()):
         raise ValueError("Pinned input must be inside the repository root")
-    if sha256(path.read_bytes()) != pin["sha256"]:
+    if git_blob is None:
+        raw = path.read_bytes()
+    else:
+        if not isinstance(git_blob, str) or not re.fullmatch(r"[0-9a-f]{40}", git_blob):
+            raise ValueError("An exact historical Git blob is required")
+        result = subprocess.run(["git", "cat-file", "blob", git_blob], cwd=root, capture_output=True)
+        if result.returncode:
+            raise ValueError(f"Historical source blob unavailable: {pin['path']}")
+        raw = result.stdout
+    if sha256(raw) != pin["sha256"]:
         raise ValueError(f"Source SHA-256 mismatch: {pin['path']}")
     return path
 

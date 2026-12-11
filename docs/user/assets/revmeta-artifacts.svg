@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 840" width="1420" height="840" role="img" aria-labelledby="title description">
-<title id="title">RevMeta sources, deterministic builder and eight machine-readable artifacts</title><desc id="description">Three frozen sources flow into the deterministic builder. The eight generated files include SKOS vocabulary with 102 concepts, 14 defined facet collections and 691 Codebook statements; seven decision states; 141 reviewed SSSOM mapping records, 107 SKOS alignments, HTML documentation and a checksum manifest. Outside this build, annotation profiles can be created by annotators or tools using controlled terms from the vocabulary, decision states and coding rules from the Codebook. The blue arrows point from profiles to these three resources; no profile generator or verified profile corpus is implemented.</desc>
+<title id="title">RevMeta sources, deterministic builder and eight machine-readable artifacts</title><desc id="description">Three frozen sources flow into the deterministic builder. The eight generated files include SKOS vocabulary with 102 concepts, 14 defined facet collections and 938 Codebook statements; seven decision states; 141 reviewed SSSOM mapping records, 107 SKOS alignments, HTML documentation and a checksum manifest. Outside this build, annotation profiles can be created by annotators or tools using controlled terms from the vocabulary, decision states and coding rules from the Codebook. The blue arrows point from profiles to these three resources; no profile generator or verified profile corpus is implemented.</desc>
 <defs>
  <style>
   .t{font-family:'TeX Gyre Termes','Times New Roman',serif;fill:#0b0b0b}
@@ -105,7 +105,7 @@
 <text class="s" x="620" y="468" font-size="18">1 scheme · 14 facet collections</text>
 <text class="s" x="620" y="492" font-size="18">102 concepts with definitions</text>
 <rect class="out" x="620" y="506" width="272" height="32" rx="6" style="fill:#ffffff"/>
-<text class="s" x="632" y="528" font-size="16">691 typed Codebook items</text>
+<text class="s" x="632" y="528" font-size="16">938 typed Codebook items</text>
 <rect class="out" x="926" y="412" width="208" height="140" rx="8"/>
 <text class="m" x="940" y="440" font-size="16" font-weight="bold">decision-states.ttl</text>
 <text class="s" x="940" y="468" font-size="18">7 decision states</text>

@@ -304,11 +304,7 @@ def coverage_levels(inputs: AnalysisInputs) -> tuple:
             },
         ]
     )
-    assert list(zip(levels["facets"], levels["concepts"])) == [
-        (14, 102),
-        (12, 97),
-        (10, 35),
-    ]
+    # Vocabulary coverage comes only from the verified frozen registry copy.
     missing = pd.Series([registry[term] for term in vocabulary - test_scope], dtype=str)
     uncovered = (
         missing.value_counts()

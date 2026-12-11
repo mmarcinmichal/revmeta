@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "revmeta"
-version = "1.0.0"
+version = "3.0.0"
 description = "Private RevMeta research vocabulary and reproducible data workflows"
 requires-python = ">=3.12"
 dependencies = ["rdflib==7.6.0"]
@@ -30,7 +30,7 @@ revmeta = "revmeta.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-"revmeta.vocabulary" = ["shapes/*.ttl"]
+"revmeta.semantics" = ["shapes/*.ttl"]
 
 [tool.pytest.ini_options]
 # Keep pytest's usual exclusions except `build`, which contains vocabulary tests.

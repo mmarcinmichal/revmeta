@@ -1,0 +1,21 @@
+{
+  "inputs_complete": true,
+  "output_sha256": {
+    "alignments.ttl": "a78a8f4b3f940f0eb295b38bae013bb0d94d93f8c5afa69ad3044c7a3637e0ba",
+    "decision-states.ttl": "bb0b89e27b632577f700c6ae8681fa5377f1cb7c79bbe1542edc5576a998d641",
+    "index.html": "49141d493ea61db827ba227e71ee2f7b10e27a6daa7e1af964a8cb12a5c52a43",
+    "mappings.sssom.tsv": "43c0f3bab8522e630ee4d325d052200533167cb7aee434f1c3f5dead2dd2da82",
+    "mappings.sssom.ttl": "b4f6d3de4b5b920b8902662db95aa5a756381fe067ab735a165aba8b1ee270fd",
+    "vocabulary.jsonld": "74cc2f9ee2168f624463fb178e60f064358cf541743e42a709cc3f44b96e3da5",
+    "vocabulary.ttl": "1ab62abfbb436d187ecb37cab0bc693d76805a9830d7cd8bfdbf88724b564e04"
+  },
+  "project": "RevMeta",
+  "source_identity_scheme": "logical-id-v1",
+  "source_sha256": {
+    "codebook": "59cd8ba5b85d8f1309bc38a0f9e17d849db754ecf3b2ebcc633439d311497c6a",
+    "mappings": "6032e9ee37ca70dd6e4aa550fb0093f3c5ead05fb42a1cf117192998f739257a",
+    "registry": "0c1cf33071fe62f65d291c8dd20ee5454f3e24e21284c82f0de03bc32b1be713"
+  },
+  "status": "build-output",
+  "version": "3.0.0"
+}
