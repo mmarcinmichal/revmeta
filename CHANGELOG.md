@@ -6,6 +6,9 @@ This changelog describes changes to RevMeta for vocabulary users: terms, coding 
 
 Version 3.0.0 follows 1.0.0; there is no 2.0.0.
 
+- Public release commit: [`ba1a00f27027d0f0f59e1cd86812325c40dca03b`](https://github.com/mmarcinmichal/revmeta/commit/ba1a00f27027d0f0f59e1cd86812325c40dca03b), tagged [`v3.0.0`](https://github.com/mmarcinmichal/revmeta/releases/tag/v3.0.0).
+- Version DOI: [10.5281/zenodo.25086877](https://doi.org/10.5281/zenodo.25086877), Zenodo record 25086877.
+
 ### Terms and facets
 
 - All 102 terms and 14 facets keep their identifiers, labels, definitions, depths and facet membership. Facet definitions and tiers are unchanged.

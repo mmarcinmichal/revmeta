@@ -92,7 +92,7 @@ def public_readme(outputs: Path) -> str:
   <img src="{README_ASSETS[0]}" alt="RevMeta — Review Metadata" width="640">
 </picture>
 
-[![Validate](https://github.com/mmarcinmichal/revmeta/actions/workflows/validate.yml/badge.svg)](https://github.com/mmarcinmichal/revmeta/actions/workflows/validate.yml) [![Latest tag](https://img.shields.io/github/v/tag/mmarcinmichal/revmeta?sort=semver)](https://github.com/mmarcinmichal/revmeta/tags) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24743918.svg)](https://doi.org/10.5281/zenodo.24743918) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![Python: >=3.12](https://img.shields.io/badge/Python-%3E%3D3.12-blue.svg)](pyproject.toml)
+[![Validate](https://github.com/mmarcinmichal/revmeta/actions/workflows/validate.yml/badge.svg)](https://github.com/mmarcinmichal/revmeta/actions/workflows/validate.yml) [![Latest tag](https://img.shields.io/github/v/tag/mmarcinmichal/revmeta?sort=semver)](https://github.com/mmarcinmichal/revmeta/tags) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25086877.svg)](https://doi.org/10.5281/zenodo.25086877) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![Python: >=3.12](https://img.shields.io/badge/Python-%3E%3D3.12-blue.svg)](pyproject.toml)
 
 # RevMeta — Review Metadata
 
