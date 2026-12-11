@@ -5,7 +5,7 @@ title: "RevMeta — Review Metadata"
 authors:
   - family-names: "Mirończuk"
     given-names: "Marcin Michał"
-version: "1.0.0"
+version: "3.0.0"
 license: Apache-2.0
 abstract: >-
   Controlled SKOS vocabulary for describing methodological features of

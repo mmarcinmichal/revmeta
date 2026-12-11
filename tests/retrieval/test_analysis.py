@@ -1,6 +1,7 @@
 """Synthetic file pins and analysis-only checks; no private history or model calls."""
 
 import copy
+import hashlib
 import json
 import os
 import re
@@ -542,13 +543,37 @@ def test_lean_analysis_folder_has_only_declared_files():
     assert not (root / original_path(EXPERIMENT + "/analysis")).exists()
 
 
+def test_registry_copy_requires_its_recorded_blob_without_private_history(tmp_path):
+    import shutil
+    from revmeta.retrieval.analysis.data import load_report_inputs
+    root = Path(__file__).resolve().parents[2]
+    receipt = json.loads((root / ANALYSIS / "run.receipt.json").read_bytes())
+    for name in receipt["inputs"]:
+        target = tmp_path / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(root / name, target)
+    freeze_path = f"{EXPERIMENT}/inputs/freeze.json"
+    freeze = json.loads((tmp_path / freeze_path).read_bytes())
+    freeze["accepted_scientific_lock"]["registry"]["revision"] = "0" * 40
+    receipt["inputs"][freeze_path] = put(tmp_path, freeze_path, freeze)
+    put(tmp_path, f"{ANALYSIS}/run.receipt.json", receipt)
+    with pytest.raises(ValueError, match="recorded source Git blob"):
+        load_report_inputs(tmp_path)
+
+
 def test_data_copies_equal_their_private_originals():
     root = Path(__file__).resolve().parents[2]
     receipt = json.loads((root / ANALYSIS / "run.receipt.json").read_bytes())
-    # Compare every copy whose original is in this tree; the public tree holds only the vocabulary registry.
-    present = {name: path for name in receipt["inputs"] if (path := root / original_path(name)).is_file()}
-    if not present:
-        pytest.skip("No original of a data/ copy is part of this tree")
+    # The vocabulary source is its recorded blob, not a mutable live registry.
+    from revmeta.retrieval.analysis.data import VOCABULARY
+    freeze = json.loads((root / EXPERIMENT / "inputs/freeze.json").read_bytes())
+    name = f"{VOCABULARY}/registry.json"
+    source = (root / name).read_bytes()
+    blob = hashlib.sha1(b"blob " + str(len(source)).encode("ascii") + b"\0" + source).hexdigest()
+    assert blob == freeze["accepted_scientific_lock"]["registry"]["revision"]
+    assert sha256(source) == receipt["inputs"][name]
+    present = {name: path for name in receipt["inputs"]
+               if not name.startswith(f"{VOCABULARY}/") and (path := root / original_path(name)).is_file()}
     for name, path in present.items():
         assert sha256(path.read_bytes()) == sha256((root / name).read_bytes()) == receipt["inputs"][name], name
 

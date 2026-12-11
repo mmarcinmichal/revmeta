@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import io
+import hashlib
 import json
 from dataclasses import dataclass, field
 from pathlib import Path, PurePosixPath
@@ -138,7 +139,11 @@ def load_inputs(root: Path, *, report: bool = False) -> AnalysisInputs:
         path = f"{VOCABULARY}/registry.json"
         if registry_pin["path"] != original_path(path):
             raise ValueError("Analysis requires the pinned vocabulary registry")
-        registry = json.loads(verified(path, registry_pin["sha256"]))
+        registry_bytes = verified(path, registry_pin["sha256"])
+        blob = hashlib.sha1(b"blob " + str(len(registry_bytes)).encode("ascii") + b"\0" + registry_bytes).hexdigest()
+        if blob != registry_pin["revision"]:
+            raise ValueError("Vocabulary copy differs from its recorded source Git blob")
+        registry = json.loads(registry_bytes)
         variants = json.loads(indexed("inputs/query-variants.json"))
         names = [
             name
